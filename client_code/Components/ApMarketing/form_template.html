@@ -1,0 +1,19 @@
+<div class="ap-ads">
+  <p class="ap-hint">Marketing kits for every app, with no product screenshots: posters, leave-behinds and cards for print, plus feed posts, stories, a LinkedIn banner and a link preview. Click a picture for full size or download it. Comment below an app's kit and Claude changes it and renders it again.</p>
+  <div class="ap-split">
+    <nav class="ap-list" aria-label="Marketing kits"><anvil-component type="RepeatingPanel" name="docs" prop:item_template="Addanapp.Items.ApListBtn" prop:role='["contents"]'></anvil-component></nav>
+    <section>
+      <div class="ap-links" anvil:dom-node="links"></div>
+      <div class="ap-md ad-page" anvil:dom-node="md"></div>
+      <div class="ad-comment" anvil:name="comment_part">
+        <h3 class="ap-pane-h">Change something</h3>
+        <p class="ap-hint">Pick a piece (or "Whole kit") and say what to change: the headline, colours, the picture, the price, the address. It goes to Claude as a request on this app.</p>
+        <div class="ap-log-form">
+          <div class="f"><span class="lbl">Which piece</span><anvil-component type="DropDown" name="piece_dd"></anvil-component></div>
+          <div class="f wide"><span class="lbl">What to change</span><anvil-component type="TextArea" name="comment_box" prop:placeholder="Poster: shorter headline, and use the warmer orange."></anvil-component></div>
+          <div class="wide"><anvil-component type="Button" name="send_button" prop:text="Send to Claude" prop:role='["aa-btn", "accent", "ic-plus"]'></anvil-component></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>

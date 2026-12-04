@@ -374,3 +374,19 @@
 .ad-tops { font-size: .85rem; } .ad-days { font-weight: 700; color: var(--accent); margin-right: 4px; }
 .ad-comment { margin-top: 24px; }
 @media (max-width: 900px) { .ad-concept, .ad-comp { grid-template-columns: 1fr; } }
+
+/* Marketing tab (#apps/marketing, api_marketing.py, 2026-12-04) */
+.mk-idea { font-size: 1.02rem; color: var(--text-2); max-width: 70ch; }
+.mk-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; margin-top: 14px; }
+.mk-tile { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: inherit; }
+.mk-tile img, .mk-none { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; background: var(--paper-2); }
+.mk-tile:hover img { outline: 3px solid color-mix(in srgb, var(--accent) 45%, transparent); }
+.mk-nm { font-weight: 700; font-size: .88rem; } .mk-sub { font-size: .76rem; color: var(--text-2); }
+.mk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; align-items: start; }
+.mk-fig { margin: 0; } .mk-fig img { width: 100%; display: block; border-radius: 6px; border: 1px solid var(--line); }
+.mk-fig.mk-linkedin, .mk-fig.mk-og { grid-column: span 2; }
+.mk-fig figcaption { display: flex; justify-content: space-between; gap: 8px; font-size: .78rem; margin-top: 6px; }
+.mk-pdfs { display: flex; flex-wrap: wrap; gap: 10px; }
+.mk-pdf { border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; text-decoration: none; font-weight: 600; font-size: .86rem; background: #fff; }
+.mk-pdf span { font-weight: 400; color: var(--text-2); margin-left: 4px; }
+@media (max-width: 600px) { .mk-fig.mk-linkedin, .mk-fig.mk-og { grid-column: auto; } }

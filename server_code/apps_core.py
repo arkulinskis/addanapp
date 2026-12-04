@@ -54,7 +54,7 @@ NOTE_ICONS = {'error': 'alert', 'schema': 'database', 'down': 'x', 'changes': 'e
               'legal': 'shield', 'seo': 'search', 'standard': 'ruler', 'guess': 'compass', 'video': 'play', 'moved': 'truck'}
 EXTRA_LANES = [{'id': 'launched', 'name': 'Launched', 'desc': 'Every step done or marked not needed.'},
                {'id': 'parked', 'name': 'Parked', 'desc': 'On hold. Open an app and choose Park to move it here or back.'}]
-MODULES = ('posts', 'bizdev', 'money', 'youtube')  # optional views; the board, grid, dossiers and notes always show
+MODULES = ('posts', 'bizdev', 'money', 'ads', 'marketing', 'youtube')  # optional views; the board, grid, dossiers and notes always show
 
 
 def esc(s):
