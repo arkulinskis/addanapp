@@ -412,6 +412,12 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['EdTech', 'Software testing', 'Certification'], 'color': '#14794A', 'bg': '#F1F6F1', 'art': 'shot',
   },
   {
+    'key': 'dealcraft', 'name': 'Dealcraft', 'domain': 'dealcraft.anvil.app', 'cat': 'learn',
+    'blurb': 'Free business development training for founders, reps and consultants. Eight programs go from finding the right clients and cold outreach to discovery, negotiation, contracts, partnerships and market expansion, with 288 drills, labs and verifiable certificates.',
+    'built': ['Eight programs, 32 modules and 288 drills', 'Labs for pipeline math, market sizing and negotiation', '24 sourced case files on deals, alliances and expansions'],
+    'tags': ['EdTech', 'Business development', 'Certification'], 'color': '#0B6E6E', 'bg': '#F2F6F6', 'art': 'shot',
+  },
+  {
     'key': 'salesobjections', 'name': 'Sales Objections Trainer', 'domain': 'salesobjections.anvil.app', 'cat': 'learn',
     'blurb': 'A practice gym for people who sell software, SaaS, engineering services and contracts. 1,000 researched buyer objections, each with a model answer written for its situation and medium, from a phone call to RFP redlines. Users hear the buyer in a natural AI voice made locally, answer out loud and record it, hear what works, rate themselves and keep notes, while spaced repetition brings back the ones they miss. Ten objections are free; the other 990 are a paid pack.',
     'built': ['1,000 B2B objections with model answers for six mediums', 'Record, compare and rate, with spaced repetition and notes', 'Every line voiced by a local AI model picked in a listening test'],
