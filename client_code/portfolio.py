@@ -237,6 +237,12 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['Marketplace', 'Mobile-first', 'Maps'], 'color': '#FF5A36', 'bg': '#FFF7EC', 'art': 'shot',
   },
   {
+    'key': 'hrplatform', 'name': 'HR Platform', 'domain': 'hr-platform.anvil.app', 'cat': 'business',
+    'blurb': 'An HR workspace for companies of 5 to 500 people. Employee records with effective-dated history, an org chart that draws itself, time off, hiring with a public careers page, onboarding and offboarding, reviews, goals, kudos, anonymous eNPS, policies and payroll-ready reports, with one-click full export.',
+    'built': ['HR admin, manager and employee views of one record per person', 'Hiring pipeline with a public careers page', 'Reviews, goals, kudos and anonymous eNPS'],
+    'tags': ['SaaS', 'HR', 'Role-based access'], 'color': '#2F6B4F', 'bg': '#F6F5F1', 'art': 'shot',
+  },
+  {
     'key': 'sheetsmith', 'name': 'Sheetsmith', 'domain': 'sheetsmith.anvil.app', 'cat': 'tools',
     'blurb': 'Turns an Excel workbook into a web app. Upload the file with its tables, formulas, validation rules and VBA macros, adjust the app in a studio, and download a one-file Python server the whole office can share over Wi-Fi.',
     'built': ['Formula engine and VBA runtime written from scratch', 'Studio with a live preview of the generated app', 'One-file Python server for the local network, no cloud needed'],
@@ -496,6 +502,7 @@ VIDEOS = {
   'productexpert': 'wPLbvs9qoKU',
   'qamastery': 'IpJGW0sR5jI',
   'dealcraft': '_32XRPkuZwM',
+  'hrplatform': 'C9M-e-trEo0',
 }
 
 # ------------------------------------------------------------------ illustrations
