@@ -495,6 +495,7 @@ VIDEOS = {
   'aiexpert': 'bZcM4sIz4kQ',
   'productexpert': 'wPLbvs9qoKU',
   'qamastery': 'IpJGW0sR5jI',
+  'dealcraft': '_32XRPkuZwM',
 }
 
 # ------------------------------------------------------------------ illustrations

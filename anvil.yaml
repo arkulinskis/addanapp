@@ -1902,6 +1902,32 @@ native_deps:
          "position": 43,
          "item": {
           "@type": "SoftwareApplication",
+          "name": "Dealcraft",
+          "url": "https://dealcraft.anvil.app",
+          "description": "Free business development training for founders, reps and consultants. Eight programs go from finding the right clients and cold outreach to discovery, negotiation, contracts, partnerships and market expansion, with 288 drills, labs and verifiable certificates.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "EdTech, Business development, Certification, Learning & guides",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Dealcraft in about a minute",
+           "description": "Dealcraft is free, deeply researched business development training and certification: finding clients, growing into new markets, building partnerships and signing deals. Eight programs, sourced briefings, \"Smart move or red flag?\" drills, browser labs, real case files and exams with certificates anyone can verify.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/_32XRPkuZwM/hqdefault.jpg",
+           "uploadDate": "2026-12-07T02:05:02+00:00",
+           "embedUrl": "https://www.youtube.com/embed/_32XRPkuZwM",
+           "url": "https://www.youtube.com/watch?v=_32XRPkuZwM",
+           "duration": "PT1M18S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 44,
+         "item": {
+          "@type": "SoftwareApplication",
           "name": "Sales Objections Trainer",
           "url": "https://salesobjections.anvil.app",
           "description": "A practice gym for people who sell software, SaaS, engineering services and contracts. 1,000 researched buyer objections, each with a model answer written for its situation and medium, from a phone call to RFP redlines. Users hear the buyer in a natural AI voice made locally, answer out loud and record it, hear what works, rate themselves and keep notes, while spaced repetition brings back the ones they miss. Ten objections are free; the other 990 are a paid pack.",
@@ -1915,7 +1941,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 44,
+         "position": 45,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Spoken Miles",
@@ -1931,7 +1957,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 45,
+         "position": 46,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Master Investor",
@@ -1947,7 +1973,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 46,
+         "position": 47,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Subsudo",
@@ -1973,7 +1999,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 47,
+         "position": 48,
          "item": {
           "@type": "SoftwareApplication",
           "name": "QuickyBricks",
@@ -1999,7 +2025,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 48,
+         "position": 49,
          "item": {
           "@type": "SoftwareApplication",
           "name": "ToonyLoony",
@@ -2025,7 +2051,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 49,
+         "position": 50,
          "item": {
           "@type": "SoftwareApplication",
           "name": "BusyBun",
@@ -2051,7 +2077,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 50,
+         "position": 51,
          "item": {
           "@type": "SoftwareApplication",
           "name": "DoremiRoad",
@@ -2077,7 +2103,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 51,
+         "position": 52,
          "item": {
           "@type": "SoftwareApplication",
           "name": "City Fun Time",
@@ -2103,7 +2129,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 52,
+         "position": 53,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Mafia Camp",
@@ -2129,7 +2155,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 53,
+         "position": 54,
          "item": {
           "@type": "SoftwareApplication",
           "name": "PhotoHunt",
@@ -2155,7 +2181,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 54,
+         "position": 55,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Campfire",
@@ -2171,7 +2197,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 55,
+         "position": 56,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Snackpuncher",
@@ -2197,7 +2223,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 56,
+         "position": 57,
          "item": {
           "@type": "SoftwareApplication",
           "name": "WallTracer",
@@ -2223,7 +2249,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 57,
+         "position": 58,
          "item": {
           "@type": "SoftwareApplication",
           "name": "MrBigStage",
@@ -2249,7 +2275,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 58,
+         "position": 59,
          "item": {
           "@type": "SoftwareApplication",
           "name": "VRtoToon",
@@ -2275,7 +2301,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 59,
+         "position": 60,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Topameal",
@@ -2301,7 +2327,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 60,
+         "position": 61,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Logsteps",
@@ -2327,7 +2353,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 61,
+         "position": 62,
          "item": {
           "@type": "SoftwareApplication",
           "name": "PoundFighter",
@@ -2353,7 +2379,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 62,
+         "position": 63,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Parapeet",
@@ -2379,7 +2405,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 63,
+         "position": 64,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Dilettante",
@@ -2395,7 +2421,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 64,
+         "position": 65,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Arkvital",
