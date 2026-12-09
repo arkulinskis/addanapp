@@ -173,7 +173,7 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['Mixed reality', 'DIY', 'Image processing'], 'color': '#C4552D', 'bg': '#EFE9E1', 'art': 'wall',
   },
   {
-    'key': 'mrbigstage', 'name': 'MrBigStage', 'domain': 'mrbigstage.anvil.app', 'cat': 'vr',
+    'key': 'mrbigstage', 'name': 'MrBigStage', 'domain': 'mrbigstage.yourupskill.com', 'cat': 'vr',
     'blurb': 'Rehearse your talk in front of a 3D audience that reacts to you. Speak in VR or on a screen and get coached on pace, pauses, filler words, projection and eye contact, all blended into one confidence score.',
     'built': ['Seven rooms, from a boardroom to a 5,000-seat arena', 'Voice analysis in the browser: pace, pauses, fillers and pitch',
               'An audience that leans in or checks its phones, plus Q&A and drills'],
@@ -327,13 +327,13 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['EdTech', 'Simulations', 'Investigation'], 'color': '#C0392F', 'bg': '#ECE3D0', 'art': 'shot',
   },
   {
-    'key': 'businessbuddy', 'name': 'Business Buddy', 'domain': 'business-buddy.anvil.app', 'cat': 'learn',
+    'key': 'businessbuddy', 'name': 'Business Buddy', 'domain': 'businessbuddy.yourupskill.com', 'cat': 'learn',
     'blurb': 'How to open a small business in Montréal, step by step. Guides for barbers, bakeries, cleaning services, food trucks and more cover permits, boroughs, taxes, real costs and the money maths, and members turn a guide into their own launch plan.',
     'built': ['Guides for one- and two-person businesses, with official sources', 'Permit, tax and cost breakdowns by kind of business', 'Private launch plan with a checklist, budget and opening date'],
     'tags': ['Reference', 'Small business', 'Planning'], 'color': '#1F7A6B', 'bg': '#FBF6EE', 'art': 'shot',
   },
   {
-    'key': 'jevbuddy', 'name': 'Jev Buddy', 'domain': 'jev-buddy.anvil.app', 'cat': 'learn',
+    'key': 'jevbuddy', 'name': 'Jev Buddy', 'domain': 'jevbuddy.yourupskill.com', 'cat': 'learn',
     'blurb': 'A friendly developer guide to an AI decision model. It explains typed questions and calibrated answers with code examples, twelve business use cases, a live playground and a cost calculator.',
     'built': ['Multipage guide with Python, TypeScript and curl examples', 'Playground with saved recipes and live runs', 'Use-case library with routing code and cost maths'],
     'tags': ['Developer docs', 'AI', 'Reference'], 'color': '#0A101D', 'bg': '#F6F8FB', 'art': 'shot',

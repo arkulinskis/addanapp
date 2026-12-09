@@ -1737,7 +1737,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Business Buddy",
-          "url": "https://business-buddy.anvil.app",
+          "url": "https://businessbuddy.yourupskill.com",
           "description": "How to open a small business in Montréal, step by step. Guides for barbers, bakeries, cleaning services, food trucks and more cover permits, boroughs, taxes, real costs and the money maths, and members turn a guide into their own launch plan.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1763,7 +1763,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Jev Buddy",
-          "url": "https://jev-buddy.anvil.app",
+          "url": "https://jevbuddy.yourupskill.com",
           "description": "A friendly developer guide to an AI decision model. It explains typed questions and calibrated answers with code examples, twelve business use cases, a live playground and a cost calculator.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -2295,7 +2295,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "MrBigStage",
-          "url": "https://mrbigstage.anvil.app",
+          "url": "https://mrbigstage.yourupskill.com",
           "description": "Rehearse your talk in front of a 3D audience that reacts to you. Speak in VR or on a screen and get coached on pace, pauses, filler words, projection and eye contact, all blended into one confidence score.",
           "creator": {
            "@id": "https://addanapp.com/#org"
