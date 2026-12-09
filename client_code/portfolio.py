@@ -441,6 +441,12 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'built': ['Nine tracks, 54 lessons and 432 reveal-the-answer cards', 'Spaced-repetition practice and a placement check', 'Seven calculators, from DCF to option payoffs'],
     'tags': ['EdTech', 'Investing', 'Finance'], 'color': '#0B7A3E', 'bg': '#FFFFFF', 'art': 'shot',
   },
+  {
+    'key': 'clearstone', 'name': 'Clearstone', 'domain': 'appclearstone.com', 'cat': 'business',
+    'blurb': 'A compliance and QA plan that takes a health-AI app from working demo to signed off by a hospital or pharma buyer. Eight questions show which frameworks apply and why, from SOC 2 and ISO 27001 to HIPAA, Law 25 and medical device rules, then the team works one plan of 41 checklists and 459 detailed items with sign-offs, a buyer question map and an audit trail.',
+    'built': ['Compliance profile that suggests frameworks with reasons', '18 frameworks with 126 requirements to tick', 'Sign-offs with a separate approve right and an audit log'],
+    'tags': ['SaaS', 'Compliance', 'Role-based access'], 'color': '#1F6B55', 'bg': '#121614', 'art': 'shot',
+  },
 ]
 
 # One-minute films on the Addanapp YouTube channel (youtube.com/@addanapp); ids from APP_MAKER/youtube/manifest.json.
