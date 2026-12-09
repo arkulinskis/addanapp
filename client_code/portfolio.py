@@ -159,7 +159,7 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
   },
   # VR & mixed reality: WebXR apps for Meta Quest (and any WebXR headset), each with a flat-screen mode too.
   {
-    'key': 'snackpuncher', 'name': 'Snackpuncher', 'domain': 'snackpuncher.anvil.app', 'cat': 'vr',
+    'key': 'snackpuncher', 'name': 'Snackpuncher', 'domain': 'snackpuncher.arvifun.com', 'cat': 'vr',
     'blurb': 'A VR boxing quest against an army of googly-eyed fast food. Punch, duck and block your way across ten lands in a Meta Quest headset, free 41 villagers and collect 100 treasures, while a workout log counts every muscle you used.',
     'built': ['WebXR battles with jabs, hooks, uppercuts, ducks and blocks', 'Ten story lands, a growing village and 100 treasures',
               'Passthrough mode, flat-screen play and a workout log'],
@@ -261,7 +261,7 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['Video', 'Creative tools', 'YouTube'], 'color': '#CC181E', 'bg': '#F1F1F1', 'art': 'shot',
   },
   {
-    'key': 'imgnovella', 'name': 'ImgNovella', 'domain': 'imgnovella.anvil.app', 'cat': 'tools',
+    'key': 'imgnovella', 'name': 'ImgNovella', 'domain': 'imgnovella.arvifun.com', 'cat': 'tools',
     'blurb': 'A visual novel maker with no scripting. Build branching stories with characters, expressions, choices and multiple endings, then share a link or download a standalone game to sell on itch.io.',
     'built': ['Scene editor with characters, choices, variables and conditions', 'Reader with saves, rollback, history and an endings gallery', 'Export to a standalone HTML game, plus ten mini-games'],
     'tags': ['Creative tools', 'Game', 'No-code'], 'color': '#FF4F8B', 'bg': '#FFF5F8', 'art': 'shot',
@@ -339,7 +339,7 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['Developer docs', 'AI', 'Reference'], 'color': '#0A101D', 'bg': '#F6F8FB', 'art': 'shot',
   },
   {
-    'key': 'taichiplease', 'name': 'Tai Chi Please', 'domain': 'tai-chi-please.anvil.app', 'cat': 'learn',
+    'key': 'taichiplease', 'name': 'Tai Chi Please', 'domain': 'taichiplease.arvifun.com', 'cat': 'learn',
     'blurb': 'Gentle morning tai chi with a 3D teacher. Guided tai chi, qigong and lymph self-massage sessions in a bamboo forest, a path through the 24-step form and a practice journal, with no sign-up needed to start.',
     'built': ['Animated 3D teacher you can orbit, mirror and slow down', 'Guided sessions and a learning path through the 24-step form', 'Practice journal and streaks synced across devices'],
     'tags': ['Fitness', 'Animation', 'Wellness'], 'color': '#2E6A44', 'bg': '#F2F0E4', 'art': 'shot',
@@ -357,20 +357,20 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['Kids', 'Books', 'PDF'], 'color': '#EF5A36', 'bg': '#FFF8EC', 'art': 'shot',
   },
   {
-    'key': 'cityfuntime', 'name': 'City Fun Time', 'domain': 'city-fun-time.anvil.app', 'cat': 'games',
+    'key': 'cityfuntime', 'name': 'City Fun Time', 'domain': 'cityfuntime.arvifun.com', 'cat': 'games',
     'blurb': 'A life-sim game played on your real streets. Type your address and your neighbourhood is rebuilt in 3D from the map, then work your way up from $20 and a couch to friends, love, fifteen businesses and every block, across 153 missions.',
     'built': ['3D neighbourhood built live from OpenStreetMap', '153 missions at real places near the player', 'Shops, rides, homes, businesses, turf and a family'],
     'tags': ['3D', 'Game', 'Maps'], 'color': '#774CA0', 'bg': '#FFF6E9', 'art': 'shot',
   },
   {
-    'key': 'mafiacamp', 'name': 'Mafia Camp', 'domain': 'mafia-camp-game.anvil.app', 'cat': 'games',
+    'key': 'mafiacamp', 'name': 'Mafia Camp', 'domain': 'mafiacamp.arvifun.com', 'cat': 'games',
     'blurb': 'Mafia on a video call, for three to ten friends. Everyone joins from the browser with no account, gets a secret role at Camp Moonlake, and the call follows the game: at night only the Mafia can see and hear each other.',
     'built': ['Ten-way video call, peer to peer in the browser', 'Secret roles, night moves and day votes run by the server', 'Private night channels and a ghost chat for players who are out'],
     'tags': ['Game', 'Live video', 'Multiplayer'], 'color': '#FF8A3D', 'bg': '#0D1530', 'art': 'shot',
   },
   # Added 2026-11-08: Humbeat, CarChoice, PhotoHunt, Campfire, VRtoToon (screenshots from the App Board).
   {
-    'key': 'humbeat', 'name': 'Humbeat', 'domain': 'humbeat.anvil.app', 'cat': 'tools',
+    'key': 'humbeat', 'name': 'Humbeat', 'domain': 'humbeat.arvifun.com', 'cat': 'tools',
     'blurb': 'Hum a tune and it becomes a song. Pick one of 18 styles from hopecore to heavy metal for a full arrangement, record your voice with auto-tune, and turn a hummed melody into any of 26 instruments, all in the browser.',
     'built': ['18 styles with full arrangements', 'Voice recording with auto-tune, harmonies and effects on the device', 'Hum-to-notes and beatbox-to-drums, with WAV and MIDI export'],
     'tags': ['Creative tools', 'Web Audio', 'Voice'], 'color': '#C40E54', 'bg': '#FBEFF3', 'art': 'shot',
@@ -382,19 +382,19 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['Reference', 'Analytics', 'No account needed'], 'color': '#1F5F8B', 'bg': '#F4F5F2', 'art': 'shot',
   },
   {
-    'key': 'photohunt', 'name': 'PhotoHunt', 'domain': 'photohunt.anvil.app', 'cat': 'games',
+    'key': 'photohunt', 'name': 'PhotoHunt', 'domain': 'photohunt.arvifun.com', 'cat': 'games',
     'blurb': 'A birthday photo treasure hunt, set up in five minutes. Snap things around the house, the kids join by scanning a QR code and race to find and photograph them, with voice riddles, 100 party tasks and photo bingo for the little ones.',
     'built': ['Photo hunts, voice riddles, party tasks and photo bingo', 'Kids join with a QR code, with no app or account', 'Photo matching with a grown-up check, a live board and a party album'],
     'tags': ['Kids', 'Family', 'Image processing'], 'color': '#C2255C', 'bg': '#FFF4F6', 'art': 'shot',
   },
   {
-    'key': 'campfire', 'name': 'Campfire', 'domain': 'campfire.anvil.app', 'cat': 'games',
+    'key': 'campfire', 'name': 'Campfire', 'domain': 'campfire.arvifun.com', 'cat': 'games',
     'blurb': 'A campfire that never burns the same way twice. The flames come from a live fluid simulation, logs dry, char and fall in, and every crackle is made on the spot, across three campsites with their own night sounds and a sleep timer.',
     'built': ['Live GPU fluid-simulated flames, never a loop', 'Nine woods that dry, catch, char and fall in', 'Crackles made live, three campsites and a sleep timer'],
     'tags': ['GPU pipeline', 'Web Audio', 'No account needed'], 'color': '#A8461A', 'bg': '#F3E7DA', 'art': 'shot',
   },
   {
-    'key': 'vrtotoon', 'name': 'VRtoToon', 'domain': 'vrtotoon.anvil.app', 'cat': 'vr',
+    'key': 'vrtotoon', 'name': 'VRtoToon', 'domain': 'vrtotoon.arvifun.com', 'cat': 'vr',
     'blurb': 'A cartoon studio where one actor plays every role. Perform each character yourself in a VR headset or with the mouse, direct the takes on your computer, and export video, subtitles or a Blender kit.',
     'built': ['25 toon characters with lip sync from your voice, in VR or as a desk puppet', 'A script-driven timeline with an auto-director and 10 sets', 'Export to 1080p or vertical video, subtitles and Blender'],
     'tags': ['VR', 'Animation', 'Creative tools'], 'color': '#B3182B', 'bg': '#F7F1E6', 'art': 'shot',

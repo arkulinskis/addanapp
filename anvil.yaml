@@ -1419,7 +1419,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "ImgNovella",
-          "url": "https://imgnovella.anvil.app",
+          "url": "https://imgnovella.arvifun.com",
           "description": "A visual novel maker with no scripting. Build branching stories with characters, expressions, choices and multiple endings, then share a link or download a standalone game to sell on itch.io.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1643,7 +1643,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Humbeat",
-          "url": "https://humbeat.anvil.app",
+          "url": "https://humbeat.arvifun.com",
           "description": "Hum a tune and it becomes a song. Pick one of 18 styles from hopecore to heavy metal for a full arrangement, record your voice with auto-tune, and turn a hummed melody into any of 26 instruments, all in the browser.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1789,7 +1789,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Tai Chi Please",
-          "url": "https://tai-chi-please.anvil.app",
+          "url": "https://taichiplease.arvifun.com",
           "description": "Gentle morning tai chi with a 3D teacher. Guided tai chi, qigong and lymph self-massage sessions in a bamboo forest, a path through the 24-step form and a practice journal, with no sign-up needed to start.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -2149,7 +2149,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "City Fun Time",
-          "url": "https://city-fun-time.anvil.app",
+          "url": "https://cityfuntime.arvifun.com",
           "description": "A life-sim game played on your real streets. Type your address and your neighbourhood is rebuilt in 3D from the map, then work your way up from $20 and a couch to friends, love, fifteen businesses and every block, across 153 missions.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -2175,7 +2175,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Mafia Camp",
-          "url": "https://mafia-camp-game.anvil.app",
+          "url": "https://mafiacamp.arvifun.com",
           "description": "Mafia on a video call, for three to ten friends. Everyone joins from the browser with no account, gets a secret role at Camp Moonlake, and the call follows the game: at night only the Mafia can see and hear each other.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -2201,7 +2201,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "PhotoHunt",
-          "url": "https://photohunt.anvil.app",
+          "url": "https://photohunt.arvifun.com",
           "description": "A birthday photo treasure hunt, set up in five minutes. Snap things around the house, the kids join by scanning a QR code and race to find and photograph them, with voice riddles, 100 party tasks and photo bingo for the little ones.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -2227,7 +2227,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Campfire",
-          "url": "https://campfire.anvil.app",
+          "url": "https://campfire.arvifun.com",
           "description": "A campfire that never burns the same way twice. The flames come from a live fluid simulation, logs dry, char and fall in, and every crackle is made on the spot, across three campsites with their own night sounds and a sleep timer.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -2243,7 +2243,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Snackpuncher",
-          "url": "https://snackpuncher.anvil.app",
+          "url": "https://snackpuncher.arvifun.com",
           "description": "A VR boxing quest against an army of googly-eyed fast food. Punch, duck and block your way across ten lands in a Meta Quest headset, free 41 villagers and collect 100 treasures, while a workout log counts every muscle you used.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -2321,7 +2321,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "VRtoToon",
-          "url": "https://vrtotoon.anvil.app",
+          "url": "https://vrtotoon.arvifun.com",
           "description": "A cartoon studio where one actor plays every role. Perform each character yourself in a VR headset or with the mouse, direct the takes on your computer, and export video, subtitles or a Blender kit.",
           "creator": {
            "@id": "https://addanapp.com/#org"
