@@ -1481,7 +1481,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Marguru",
-          "url": "https://marguru.anvil.app",
+          "url": "https://marguru.yourupskill.com",
           "description": "Market your business the way an ad agency would. Describe the business in three minutes and get 25 to 35 copy-ready AI prompts, filled in and ordered stage by stage, from strategy and Google Maps to ads, content and measurement.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1669,7 +1669,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "C-Suite Coach",
-          "url": "https://csuite-coach.anvil.app",
+          "url": "https://csuitecoach.yourupskill.com",
           "description": "Executive training for current and future C-suite leaders. Members study 24 real business cases, drill with spaced repetition, practise boardroom decisions in written challenges and earn certificates with public verification codes.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1695,7 +1695,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Osinty",
-          "url": "https://osinty.anvil.app",
+          "url": "https://osinty.yourupskill.com",
           "description": "An open-source intelligence academy for private investigators. Twenty-four lessons in a noir detective's office, six fictional case files worked in a simulated search terminal, and a corkboard casebook of your own.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1851,7 +1851,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "AI Expert",
-          "url": "https://aiexpert.anvil.app",
+          "url": "https://aiexpert.yourupskill.com",
           "description": "Free training for engineers who build AI that holds up in production. Seven programs cover context engineering, production RAG, agents, evals, security and LLMOps, with 252 drills, hands-on labs, 18 real incident files and certificates anyone can verify.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1877,7 +1877,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Product Expert",
-          "url": "https://productexpert.anvil.app",
+          "url": "https://productexpert.yourupskill.com",
           "description": "Free training for product managers ready to lead product. Eight programs cover strategy, discovery and experiments, metrics and pricing, the P&L, org design, executive influence and AI products, with 288 drills, in-browser labs, 22 real case files and certificates anyone can verify.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1903,7 +1903,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "QA Mastery",
-          "url": "https://qa-mastery.anvil.app",
+          "url": "https://qamastery.yourupskill.com",
           "description": "Free training for software testers and quality engineers in the AI era. Eight programs go from bug reports and test automation to testing LLM products, prompt injection, accessibility and leading quality, with 288 drills, five in-browser labs, 24 real case files, a bug report clinic and certificates anyone can verify.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1929,7 +1929,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Dealcraft",
-          "url": "https://dealcraft.anvil.app",
+          "url": "https://dealcraft.yourupskill.com",
           "description": "Free business development training for founders, reps and consultants. Eight programs go from finding the right clients and cold outreach to discovery, negotiation, contracts, partnerships and market expansion, with 288 drills, labs and verifiable certificates.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1955,7 +1955,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Sales Objections Trainer",
-          "url": "https://salesobjections.anvil.app",
+          "url": "https://salesobjections.yourupskill.com",
           "description": "A practice gym for people who sell software, SaaS, engineering services and contracts. 1,000 researched buyer objections, each with a model answer written for its situation and medium, from a phone call to RFP redlines. Users hear the buyer in a natural AI voice made locally, answer out loud and record it, hear what works, rate themselves and keep notes, while spaced repetition brings back the ones they miss. Ten objections are free; the other 990 are a paid pack.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1987,7 +1987,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Master Investor",
-          "url": "https://master-investor.anvil.app",
+          "url": "https://masterinvestor.yourupskill.com",
           "description": "Free investing lessons from a first index fund to how quants work. Nine tracks and 54 short lessons cover valuing a company, where data comes from, portfolio risk, trading and factor models, each ending with question cards whose answers stay hidden until you reveal them, plus seven calculators and a library of data sources and GitHub projects.",
           "creator": {
            "@id": "https://addanapp.com/#org"
