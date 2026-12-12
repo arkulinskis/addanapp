@@ -469,7 +469,7 @@ native_deps:
       if (q) { l = q[1]; try { localStorage.setItem('aa.lang', l); } catch (e) {} }
       if (l === 'fr' || l === 'ru' || l === 'lv') {
         document.documentElement.lang = l;
-        window.aaLangPack = fetch('_/theme/lang-' + l + '.json?v=29').then(function (r) {
+        window.aaLangPack = fetch('_/theme/lang-' + l + '.json?v=30').then(function (r) {
           if (!r.ok) throw new Error('lang ' + r.status);
           return r.text();
         }).then(function (t) {
@@ -2258,6 +2258,22 @@ native_deps:
          "position": 59,
          "item": {
           "@type": "SoftwareApplication",
+          "name": "PowerPipes",
+          "url": "https://powerpipes.anvil.app",
+          "description": "Learn to sing on a road trip across America. Sing into the microphone and Pip the songbird flies on your voice: hit the notes to earn stars across 40 stops from Broadway to Hollywood, with 13 classic songs, a practice room and a daily warm-up.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Pitch detection, Web Audio, No account needed, Engaging games",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 60,
+         "item": {
+          "@type": "SoftwareApplication",
           "name": "Snackpuncher",
           "url": "https://snackpuncher.arvifun.com",
           "description": "A VR boxing quest against an army of googly-eyed fast food. Punch, duck and block your way across ten lands in a Meta Quest headset, free 41 villagers and collect 100 treasures, while a workout log counts every muscle you used.",
@@ -2281,7 +2297,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 60,
+         "position": 61,
          "item": {
           "@type": "SoftwareApplication",
           "name": "WallTracer",
@@ -2307,7 +2323,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 61,
+         "position": 62,
          "item": {
           "@type": "SoftwareApplication",
           "name": "MrBigStage",
@@ -2333,7 +2349,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 62,
+         "position": 63,
          "item": {
           "@type": "SoftwareApplication",
           "name": "VRtoToon",
@@ -2359,7 +2375,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 63,
+         "position": 64,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Topameal",
@@ -2385,7 +2401,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 64,
+         "position": 65,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Logsteps",
@@ -2411,7 +2427,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 65,
+         "position": 66,
          "item": {
           "@type": "SoftwareApplication",
           "name": "PoundFighter",
@@ -2437,7 +2453,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 66,
+         "position": 67,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Parapeet",
@@ -2463,7 +2479,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 67,
+         "position": 68,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Dilettante",
@@ -2479,7 +2495,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 68,
+         "position": 69,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Arkvital",

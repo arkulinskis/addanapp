@@ -394,6 +394,12 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['GPU pipeline', 'Web Audio', 'No account needed'], 'color': '#A8461A', 'bg': '#F3E7DA', 'art': 'shot',
   },
   {
+    'key': 'powerpipes', 'name': 'PowerPipes', 'domain': 'powerpipes.anvil.app', 'cat': 'games',
+    'blurb': 'Learn to sing on a road trip across America. Sing into the microphone and Pip the songbird flies on your voice: hit the notes to earn stars across 40 stops from Broadway to Hollywood, with 13 classic songs, a practice room and a daily warm-up.',
+    'built': ['40 singing stops in 8 cities, passed with your voice', 'Pitch detection in the browser, nothing recorded', 'Songbook, practice room, daily warm-up and outfits for Pip'],
+    'tags': ['Pitch detection', 'Web Audio', 'No account needed'], 'color': '#C8102E', 'bg': '#F4F7FF', 'art': 'shot',
+  },
+  {
     'key': 'vrtotoon', 'name': 'VRtoToon', 'domain': 'vrtotoon.arvifun.com', 'cat': 'vr',
     'blurb': 'A cartoon studio where one actor plays every role. Perform each character yourself in a VR headset or with the mouse, direct the takes on your computer, and export video, subtitles or a Blender kit.',
     'built': ['25 toon characters with lip sync from your voice, in VR or as a desk puppet', 'A script-driven timeline with an auto-director and 10 sets', 'Export to 1080p or vertical video, subtitles and Blender'],
