@@ -25,8 +25,12 @@ class RequestDetail(RequestDetailTemplate):
         self.missing.visible = self.main_part.visible = False
         try:
             res = anvil.server.call('get_request', request_id)
-        except Exception:
+        except Exception as e:
             res = None  # removed, or another workspace's: a friendly page instead of an error
+            msg = str(e)
+            if "doesn't exist" not in msg and "another workspace" not in msg and "sign in" not in msg:
+                print("get_request failed: %r" % (e,))  # a real failure, not a missing request: say so
+                state.toast(i18n.plain(i18n.t("Something went wrong. Please try again.")), 'error')
         if res:
             self._apply(res)
         else:

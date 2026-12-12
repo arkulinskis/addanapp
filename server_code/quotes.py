@@ -35,19 +35,17 @@ def day(d):
 def table():
   try:
     return app_tables.change_orders
-  except Exception:
+  except AttributeError:  # table not created yet (schema not applied)
     return None
 
 
 def approval_note(r):
   """The note that records the client's approval of the quote (or the consultant starting work on it), or None."""
-  try:
-    for n in app_tables.notes.search(tables.order_by('created', ascending=True), request=r, kind='status',
-                                     status_from='quoted'):
-      if n['status_to'] == 'in_progress':
-        return n
-  except Exception:
-    pass
+  # no try: a failed search must not read as "not approved" (that would unlock the price)
+  for n in app_tables.notes.search(tables.order_by('created', ascending=True), request=r, kind='status',
+                                   status_from='quoted'):
+    if n['status_to'] == 'in_progress':
+      return n
   return None
 
 
@@ -60,10 +58,7 @@ def orders_of(r):
   t = table()
   if t is None:
     return []
-  try:
-    return list(t.search(tables.order_by('created', ascending=True), request=r))
-  except Exception:
-    return []
+  return list(t.search(tables.order_by('created', ascending=True), request=r))
 
 
 def pending_of(r):
@@ -80,13 +75,10 @@ def pending_map(rows):
     return {}
   ids = {rid(r) for r in rows}
   out = {}
-  try:
-    for c in t.search(status='pending'):
-      req = c['request']
-      if req is not None and rid(req) in ids:
-        out[rid(req)] = order(c)
-  except Exception:
-    return {}
+  for c in t.search(status='pending'):
+    req = c['request']
+    if req is not None and rid(req) in ids:
+      out[rid(req)] = order(c)
   return out
 
 

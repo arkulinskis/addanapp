@@ -22,7 +22,7 @@ CHECK_KEYS = signoff_data.CHECK_KEYS
 def table():
   try:
     return app_tables.signoffs
-  except Exception:
+  except AttributeError:  # table not created yet (schema not applied)
     return None
 
 
@@ -30,10 +30,7 @@ def row_of(r):
   t = table()
   if t is None or r is None:
     return None
-  try:
-    return t.get(request=r)
-  except Exception:
-    return None
+  return t.get(request=r)  # a failed read raises: None here would add a second record
 
 
 def needs(r):
@@ -46,13 +43,11 @@ def complete(row):
 
 
 def _changes_requested_at(r):
-  try:
-    for n in app_tables.notes.search(tables.order_by('created', ascending=False), request=r, kind='status',
-                                     status_from='review'):
-      if n['status_to'] == 'in_progress':
-        return n['created']
-  except Exception:
-    pass
+  # no try: a failed search must not read as "no changes asked" (that would skip the new sign-off)
+  for n in app_tables.notes.search(tables.order_by('created', ascending=False), request=r, kind='status',
+                                   status_from='review'):
+    if n['status_to'] == 'in_progress':
+      return n['created']
   return None
 
 
