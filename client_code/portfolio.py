@@ -447,6 +447,12 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'built': ['Compliance profile that suggests frameworks with reasons', '18 frameworks with 126 requirements to tick', 'Sign-offs with a separate approve right and an audit log'],
     'tags': ['SaaS', 'Compliance', 'Role-based access'], 'color': '#1F6B55', 'bg': '#121614', 'art': 'shot',
   },
+  {
+    'key': 'happentown', 'name': 'HappenTown', 'domain': 'happentown.anvil.app', 'cat': 'business',
+    'blurb': 'Someone finally reads every page the city publishes. HappenTown reads Montréal and Riga council minutes, permit registers, zoning changes and public notices, files each item on a map with its original sentence highlighted, and stamps the ones that reach your street, restaurant, building or hotel: Affects you, Worth a look or For the record. The record, the map and the hearings calendar are open to everyone, and letters to the clerk come ready in English, French or Latvian.',
+    'built': ['Watches on any address with a circle from 150 m to 2 km', 'The original French or Latvian sentence highlighted on its page', "A clerk's desk where an AI reader drafts the findings"],
+    'tags': ['Civic tech', 'Maps', 'AI'], 'color': '#D1AA55', 'bg': '#14110E', 'art': 'shot',
+  },
 ]
 
 # One-minute films on the Addanapp YouTube channel (youtube.com/@addanapp); ids from APP_MAKER/youtube/manifest.json.

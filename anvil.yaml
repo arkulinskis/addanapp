@@ -469,7 +469,7 @@ native_deps:
       if (q) { l = q[1]; try { localStorage.setItem('aa.lang', l); } catch (e) {} }
       if (l === 'fr' || l === 'ru' || l === 'lv') {
         document.documentElement.lang = l;
-        window.aaLangPack = fetch('_/theme/lang-' + l + '.json?v=25').then(function (r) {
+        window.aaLangPack = fetch('_/theme/lang-' + l + '.json?v=29').then(function (r) {
           if (!r.ok) throw new Error('lang ' + r.status);
           return r.text();
         }).then(function (t) {
@@ -1194,6 +1194,22 @@ native_deps:
          "position": 15,
          "item": {
           "@type": "SoftwareApplication",
+          "name": "HappenTown",
+          "url": "https://happentown.anvil.app",
+          "description": "Someone finally reads every page the city publishes. HappenTown reads Montréal and Riga council minutes, permit registers, zoning changes and public notices, files each item on a map with its original sentence highlighted, and stamps the ones that reach your street, restaurant, building or hotel: Affects you, Worth a look or For the record. The record, the map and the hearings calendar are open to everyone, and letters to the clerk come ready in English, French or Latvian.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Civic tech, Maps, AI, Working businesses",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 16,
+         "item": {
+          "@type": "SoftwareApplication",
           "name": "Plan Friday",
           "url": "https://planfriday.com",
           "description": "The easy way to plan a weekend dinner with any group of friends. Send one link: friends pick the slots that suit them and say what they are bringing, with no account, and the host locks in the best night.",
@@ -1217,7 +1233,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 16,
+         "position": 17,
          "item": {
           "@type": "SoftwareApplication",
           "name": "OScreenplay",
@@ -1243,7 +1259,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 17,
+         "position": 18,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Yabanana",
@@ -1269,7 +1285,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 18,
+         "position": 19,
          "item": {
           "@type": "SoftwareApplication",
           "name": "RoboIntern",
@@ -1295,7 +1311,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 19,
+         "position": 20,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Varnote",
@@ -1311,7 +1327,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 20,
+         "position": 21,
          "item": {
           "@type": "SoftwareApplication",
           "name": "FunToPlan",
@@ -1337,7 +1353,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 21,
+         "position": 22,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Sheetsmith",
@@ -1363,7 +1379,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 22,
+         "position": 23,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Reelstuber",
@@ -1389,7 +1405,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 23,
+         "position": 24,
          "item": {
           "@type": "SoftwareApplication",
           "name": "VideoBlog Buddy",
@@ -1415,7 +1431,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 24,
+         "position": 25,
          "item": {
           "@type": "SoftwareApplication",
           "name": "ImgNovella",
@@ -1441,7 +1457,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 25,
+         "position": 26,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Fillfox",
@@ -1467,7 +1483,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 26,
+         "position": 27,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Hookline",
@@ -1493,7 +1509,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 27,
+         "position": 28,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Marguru",
@@ -1519,7 +1535,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 28,
+         "position": 29,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Faves Buddy",
@@ -1545,7 +1561,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 29,
+         "position": 30,
          "item": {
           "@type": "SoftwareApplication",
           "name": "PerfectCast",
@@ -1571,7 +1587,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 30,
+         "position": 31,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Make Your Own Clothes",
@@ -1597,7 +1613,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 31,
+         "position": 32,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Add a Robot",
@@ -1623,7 +1639,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 32,
+         "position": 33,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Battle Tracker",
@@ -1639,7 +1655,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 33,
+         "position": 34,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Humbeat",
@@ -1665,7 +1681,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 34,
+         "position": 35,
          "item": {
           "@type": "SoftwareApplication",
           "name": "CarChoice",
@@ -1681,7 +1697,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 35,
+         "position": 36,
          "item": {
           "@type": "SoftwareApplication",
           "name": "C-Suite Coach",
@@ -1707,7 +1723,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 36,
+         "position": 37,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Osinty",
@@ -1733,7 +1749,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 37,
+         "position": 38,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Business Buddy",
@@ -1759,7 +1775,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 38,
+         "position": 39,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Jev Buddy",
@@ -1785,7 +1801,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 39,
+         "position": 40,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Tai Chi Please",
@@ -1811,7 +1827,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 40,
+         "position": 41,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Brain Mechanic",
@@ -1837,7 +1853,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 41,
+         "position": 42,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Little Hero Books",
@@ -1863,7 +1879,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 42,
+         "position": 43,
          "item": {
           "@type": "SoftwareApplication",
           "name": "AI Expert",
@@ -1889,7 +1905,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 43,
+         "position": 44,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Product Expert",
@@ -1915,7 +1931,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 44,
+         "position": 45,
          "item": {
           "@type": "SoftwareApplication",
           "name": "QA Mastery",
@@ -1941,7 +1957,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 45,
+         "position": 46,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Dealcraft",
@@ -1967,7 +1983,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 46,
+         "position": 47,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Sales Objections Trainer",
@@ -1983,7 +1999,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 47,
+         "position": 48,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Spoken Miles",
@@ -1999,7 +2015,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 48,
+         "position": 49,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Master Investor",
@@ -2015,7 +2031,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 49,
+         "position": 50,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Subsudo",
@@ -2041,7 +2057,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 50,
+         "position": 51,
          "item": {
           "@type": "SoftwareApplication",
           "name": "QuickyBricks",
@@ -2067,7 +2083,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 51,
+         "position": 52,
          "item": {
           "@type": "SoftwareApplication",
           "name": "ToonyLoony",
@@ -2093,7 +2109,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 52,
+         "position": 53,
          "item": {
           "@type": "SoftwareApplication",
           "name": "BusyBun",
@@ -2119,7 +2135,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 53,
+         "position": 54,
          "item": {
           "@type": "SoftwareApplication",
           "name": "DoremiRoad",
@@ -2145,7 +2161,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 54,
+         "position": 55,
          "item": {
           "@type": "SoftwareApplication",
           "name": "City Fun Time",
@@ -2171,7 +2187,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 55,
+         "position": 56,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Mafia Camp",
@@ -2197,7 +2213,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 56,
+         "position": 57,
          "item": {
           "@type": "SoftwareApplication",
           "name": "PhotoHunt",
@@ -2223,7 +2239,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 57,
+         "position": 58,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Campfire",
@@ -2239,7 +2255,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 58,
+         "position": 59,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Snackpuncher",
@@ -2265,7 +2281,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 59,
+         "position": 60,
          "item": {
           "@type": "SoftwareApplication",
           "name": "WallTracer",
@@ -2291,7 +2307,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 60,
+         "position": 61,
          "item": {
           "@type": "SoftwareApplication",
           "name": "MrBigStage",
@@ -2317,7 +2333,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 61,
+         "position": 62,
          "item": {
           "@type": "SoftwareApplication",
           "name": "VRtoToon",
@@ -2343,7 +2359,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 62,
+         "position": 63,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Topameal",
@@ -2369,7 +2385,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 63,
+         "position": 64,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Logsteps",
@@ -2395,7 +2411,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 64,
+         "position": 65,
          "item": {
           "@type": "SoftwareApplication",
           "name": "PoundFighter",
@@ -2421,7 +2437,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 65,
+         "position": 66,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Parapeet",
@@ -2447,7 +2463,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 66,
+         "position": 67,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Dilettante",
@@ -2463,7 +2479,7 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 67,
+         "position": 68,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Arkvital",
