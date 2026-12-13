@@ -412,6 +412,12 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['EdTech', 'AI', 'Certification'], 'color': '#0B6E5B', 'bg': '#F6F7F9', 'art': 'shot',
   },
   {
+    'key': 'mlshowcase', 'name': 'ML Showcase', 'domain': 'mlshowcase.anvil.app', 'cat': 'learn',
+    'blurb': 'A museum of what machine learning can take off your hands. 52 working exhibits in 10 halls run right in the page on a saved sample, your camera, microphone and photos, or your own Claude key: face tracking, private transcripts, voices, background removal, receipt reading, meaning search and agents, each with install steps and a starter script.',
+    'built': ['52 exhibits in 10 halls, each with a saved sample run', 'Camera, voice and photo models running in the browser', 'Install steps, starter scripts and five guided tours'],
+    'tags': ['Machine learning', 'In the browser', 'No account needed'], 'color': '#0F6A55', 'bg': '#F3F5F4', 'art': 'shot',
+  },
+  {
     'key': 'productexpert', 'name': 'Product Expert', 'domain': 'productexpert.yourupskill.com', 'cat': 'learn',
     'blurb': 'Free training for product managers ready to lead product. Eight programs cover strategy, discovery and experiments, metrics and pricing, the P&L, org design, executive influence and AI products, with 288 drills, in-browser labs, 22 real case files and certificates anyone can verify.',
     'built': ['Eight programs, 32 modules and 288 drills', 'Labs for experiment peeking, metric trees, cohorts and pricing', '22 sourced product leadership case files'],

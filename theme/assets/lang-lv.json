@@ -1514,5 +1514,10 @@
 "40 singing stops in 8 cities, passed with your voice": "40 dziedāšanas pieturas 8 pilsētās, ko iziet ar savu balsi",
 "Pitch detection in the browser, nothing recorded": "Toņa augstuma noteikšana pārlūkā, nekas netiek ierakstīts",
 "Songbook, practice room, daily warm-up and outfits for Pip": "Dziesmu grāmata, treniņu istaba, ikdienas iedziedāšanās un tērpi Pipam",
-"Pitch detection": "Toņa augstuma noteikšana"
+"Pitch detection": "Toņa augstuma noteikšana",
+"A museum of what machine learning can take off your hands. 52 working exhibits in 10 halls run right in the page on a saved sample, your camera, microphone and photos, or your own Claude key: face tracking, private transcripts, voices, background removal, receipt reading, meaning search and agents, each with install steps and a starter script.": "Muzejs par to, ko mašīnmācīšanās var izdarīt jūsu vietā. 52 strādājoši eksponāti 10 zālēs darbojas tieši lapā: ar saglabātu paraugu, jūsu kameru, mikrofonu un fotoattēliem vai jūsu pašu Claude atslēgu. Sejas izsekošana, privāti transkripti, balsis, fona noņemšana, čeku nolasīšana, meklēšana pēc nozīmes un aģenti, katram eksponātam ir instalēšanas soļi un sākuma skripts.",
+"52 exhibits in 10 halls, each with a saved sample run": "52 eksponāti 10 zālēs, katram ir saglabāts paraugs",
+"Camera, voice and photo models running in the browser": "Kameras, balss un foto modeļi darbojas pārlūkā",
+"Install steps, starter scripts and five guided tours": "Instalēšanas soļi, sākuma skripti un piecas gida vadītas ekskursijas",
+"In the browser": "Pārlūkā"
 }

@@ -1516,5 +1516,10 @@
 "40 singing stops in 8 cities, passed with your voice": "40 étapes chantées dans 8 villes, franchies avec votre voix",
 "Pitch detection in the browser, nothing recorded": "Détection de la hauteur dans le navigateur, rien n’est enregistré",
 "Songbook, practice room, daily warm-up and outfits for Pip": "Recueil de chansons, salle d’entraînement, échauffement quotidien et tenues pour Pip",
-"Pitch detection": "Détection de la hauteur"
+"Pitch detection": "Détection de la hauteur",
+"A museum of what machine learning can take off your hands. 52 working exhibits in 10 halls run right in the page on a saved sample, your camera, microphone and photos, or your own Claude key: face tracking, private transcripts, voices, background removal, receipt reading, meaning search and agents, each with install steps and a starter script.": "Un musée de ce que l’apprentissage automatique peut faire à votre place. 52 pièces qui fonctionnent, réparties en 10 salles, tournent directement dans la page sur un exemple enregistré, votre caméra, votre micro et vos photos, ou votre propre clé Claude : suivi du visage, transcriptions privées, voix, détourage, lecture de reçus, recherche par le sens et agents, chacune avec ses étapes d’installation et un script de départ.",
+"52 exhibits in 10 halls, each with a saved sample run": "52 pièces en 10 salles, chacune avec un exemple enregistré",
+"Camera, voice and photo models running in the browser": "Des modèles pour la caméra, la voix et les photos qui tournent dans le navigateur",
+"Install steps, starter scripts and five guided tours": "Étapes d’installation, scripts de départ et cinq visites guidées",
+"In the browser": "Dans le navigateur"
 }

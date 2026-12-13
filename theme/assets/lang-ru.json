@@ -1519,5 +1519,10 @@
 "40 singing stops in 8 cities, passed with your voice": "40 певческих остановок в 8 городах, которые проходят голосом",
 "Pitch detection in the browser, nothing recorded": "Определение высоты тона в браузере, ничего не записывается",
 "Songbook, practice room, daily warm-up and outfits for Pip": "Песенник, комната для тренировок, ежедневная распевка и наряды для Пипа",
-"Pitch detection": "Определение высоты тона"
+"Pitch detection": "Определение высоты тона",
+"A museum of what machine learning can take off your hands. 52 working exhibits in 10 halls run right in the page on a saved sample, your camera, microphone and photos, or your own Claude key: face tracking, private transcripts, voices, background removal, receipt reading, meaning search and agents, each with install steps and a starter script.": "Музей того, что машинное обучение может сделать за вас. 52 работающих экспоната в 10 залах запускаются прямо на странице: на сохранённом примере, с вашей камерой, микрофоном и фотографиями или с вашим собственным ключом Claude. Отслеживание лица, приватная расшифровка речи, голоса, удаление фона, чтение чеков, поиск по смыслу и агенты, у каждого экспоната есть инструкция по установке и стартовый скрипт.",
+"52 exhibits in 10 halls, each with a saved sample run": "52 экспоната в 10 залах, у каждого есть сохранённый пример",
+"Camera, voice and photo models running in the browser": "Модели для камеры, голоса и фотографий работают прямо в браузере",
+"Install steps, starter scripts and five guided tours": "Инструкции по установке, стартовые скрипты и пять экскурсий",
+"In the browser": "В браузере"
 }
