@@ -207,7 +207,7 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
   # Added 2026-11-02. 'art': 'shot' = the app's real landing page (theme/assets/pf/<key>.jpg, from the App Board
   # hero shots: APP_MAKER/board/heroes) in a browser frame instead of a hand-drawn SVG.
   {
-    'key': 'healthbooker', 'name': 'Health Booker', 'domain': 'health-booker.anvil.app', 'cat': 'business',
+    'key': 'healthbooker', 'name': 'ArviBook', 'domain': 'arvibook.com', 'cat': 'business',
     'blurb': 'One account for every yoga studio in the city. Students find and book classes, pick their mat and keep every pass in one wallet, while each studio runs its schedule, passes, subs and teacher pay with no commission.',
     'built': ['Marketplace search and booking across studios', 'Studio back office: schedule, passes, subs and teacher pay', 'Fair waitlists, a practice journal and a free data export'],
     'tags': ['Marketplace', 'Multi-tenant', 'Booking'], 'color': '#5E8263', 'bg': '#F6F1E9', 'art': 'shot',

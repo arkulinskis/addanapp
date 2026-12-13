@@ -1022,8 +1022,8 @@ native_deps:
          "position": 8,
          "item": {
           "@type": "SoftwareApplication",
-          "name": "Health Booker",
-          "url": "https://health-booker.anvil.app",
+          "name": "ArviBook",
+          "url": "https://arvibook.com",
           "description": "One account for every yoga studio in the city. Students find and book classes, pick their mat and keep every pass in one wallet, while each studio runs its schedule, passes, subs and teacher pay with no commission.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1033,8 +1033,8 @@ native_deps:
           "operatingSystem": "Web",
           "subjectOf": {
            "@type": "VideoObject",
-           "name": "Health Booker in about a minute",
-           "description": "Health Booker is one account for every independent yoga studio in Montréal. Find a class, pick your mat and book, with no booking fees. Studios get a calm back office with no commission and no contract.",
+           "name": "ArviBook in about a minute",
+           "description": "ArviBook is one account for every independent yoga studio in Montréal. Find a class, pick your mat and book, with no booking fees. Studios get a calm back office with no commission and no contract.",
            "thumbnailUrl": "https://i.ytimg.com/vi/4BjAXdLkvMY/hqdefault.jpg",
            "uploadDate": "2026-11-02T18:12:05+00:00",
            "embedUrl": "https://www.youtube.com/embed/4BjAXdLkvMY",
