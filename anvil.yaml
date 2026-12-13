@@ -2275,7 +2275,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "PowerPipes",
-          "url": "https://powerpipes.anvil.app",
+          "url": "https://powerpipes.yourupskill.com",
           "description": "Learn to sing on a road trip across America. Sing into the microphone and Pip the songbird flies on your voice: hit the notes to earn stars across 40 stops from Broadway to Hollywood, with 13 classic songs, a practice room and a daily warm-up.",
           "creator": {
            "@id": "https://addanapp.com/#org"
