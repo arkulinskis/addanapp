@@ -1,0 +1,32 @@
+<div class="mb">
+  <div class="toolbar">
+    <div class="left"><div class="pills" role="group" aria-label="Folders" data-ta="aria-label"><anvil-component type="RepeatingPanel" name="folders" prop:item_template="Addanapp.Items.Pill" prop:role='["contents"]'></anvil-component></div></div>
+    <div class="right">
+      <anvil-component type="TextBox" name="search_box" prop:placeholder="Search mail"></anvil-component>
+      <anvil-component type="Button" name="settings_button" prop:text="Settings" prop:role='["aa-btn", "sm", "ghost", "ic-sliders"]'></anvil-component>
+      <anvil-component type="Button" name="write_button" prop:text="Write" prop:role='["aa-btn", "accent", "ic-pen"]'></anvil-component>
+    </div>
+  </div>
+
+  <div class="person mb-settings" anvil:name="settings_part">
+    <h3 data-t>Mail settings</h3>
+    <p class="small muted" data-t>Mail to any addanapp.com address (hello@, you@, anything@) lands in the Inbox. Emails you write go out from the address below, through Anvil’s Email service.</p>
+    <div class="mb-grid">
+      <div class="f"><label for="mb-from" data-t>Send from</label><anvil-component type="TextBox" name="from_box" prop:placeholder="hello@addanapp.com"></anvil-component></div>
+      <div class="f"><label for="mb-name" data-t>Name people see</label><anvil-component type="TextBox" name="name_box" prop:placeholder="Addanapp"></anvil-component></div>
+    </div>
+    <div class="f"><label for="mb-sig"><x-t data-t>Signature</x-t> <span class="opt" data-t>(added under every email)</span></label><anvil-component type="TextArea" name="sig_box"></anvil-component></div>
+    <anvil-component type="CheckBox" name="notify_box" prop:text="Email me when new mail arrives (at most every 10 minutes)"></anvil-component>
+    <div class="acts">
+      <anvil-component type="Button" name="save_button" prop:text="Save settings" prop:role='["aa-btn", "sm", "accent"]'></anvil-component>
+      <anvil-component type="Button" name="close_settings" prop:text="Close" prop:role='["aa-btn", "sm", "ghost"]'></anvil-component>
+    </div>
+  </div>
+
+  <div class="mb-list" role="list" anvil:name="list_part"><anvil-component type="RepeatingPanel" name="rows" prop:item_template="Addanapp.Items.MailRow" prop:role='["contents"]'></anvil-component></div>
+  <div class="empty" anvil:name="none">
+    <div class="ico"><i class="ic ic-message"></i></div>
+    <h3><anvil-component type="Label" name="none_title" prop:role='["t"]'></anvil-component></h3>
+    <div class="empty-p" data-t>Write to hello@addanapp.com from any mailbox to try it: it shows up here within a minute.</div>
+  </div>
+</div>

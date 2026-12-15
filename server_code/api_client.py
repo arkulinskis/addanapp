@@ -46,6 +46,14 @@ def update_me(changes):
   return serial.me(u)
 
 
+def _mail_unread():
+  try:
+    mail = app_tables.mail
+  except AttributeError:  # before the Schema Mismatch for Mail is accepted: no badge yet
+    return 0
+  return len(mail.search(folder='inbox', unread=True))
+
+
 @anvil.server.callable
 def poll_counts():
   u = current_user(required=False)
@@ -54,7 +62,8 @@ def poll_counts():
   touch(u)
   if u['is_admin']:
     return {'unread': len(app_tables.requests.search(admin_unread=True)),
-            'leads': len([l for l in app_tables.leads.search(status='new') if not is_quiet_guide_lead(l)])}
+            'leads': len([l for l in app_tables.leads.search(status='new') if not is_quiet_guide_lead(l)]),
+            'mail': _mail_unread()}
   mine = list(app_tables.requests.search(client=u))
   pending = quotes.pending_map(mine)  # a change order waiting for their OK counts as "needs you" too
   unread = {rid(r) for r in mine if r['client_unread']} | set(pending.keys())

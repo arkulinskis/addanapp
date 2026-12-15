@@ -1,0 +1,10 @@
+<article class="mb-msg">
+  <header class="mb-msg-h">
+    <div><b anvil:dom-node="who"></b> <span class="small muted" anvil:dom-node="addr"></span>
+      <anvil-component type="Label" name="c_unverified"></anvil-component>
+      <div class="small muted" anvil:dom-node="to"></div></div>
+    <span class="small muted" anvil:dom-node="when"></span>
+  </header>
+  <anvil-component type="Label" name="body" prop:role='["mb-body"]'></anvil-component>
+  <div class="mb-files" anvil:name="files_part"><anvil-component type="RepeatingPanel" name="files" prop:item_template="Addanapp.Items.MailFile" prop:role='["contents"]'></anvil-component></div>
+</article>

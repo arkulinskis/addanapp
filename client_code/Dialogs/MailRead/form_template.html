@@ -1,0 +1,15 @@
+<div class="dlg mb-read">
+  <h3 class="dlg-h"><anvil-component type="Label" name="subject" prop:role='["t"]'></anvil-component></h3>
+  <anvil-component type="RepeatingPanel" name="msgs" prop:item_template="Addanapp.Items.MailMsg" prop:role='["contents"]'></anvil-component>
+  <div class="dlg-acts mb-acts">
+    <anvil-component type="Button" name="trash_button" prop:text="Delete" prop:role='["aa-btn", "sm", "ghost", "danger", "ic-trash"]'></anvil-component>
+    <anvil-component type="Button" name="spam_button" prop:text="Spam" prop:role='["aa-btn", "sm", "ghost", "ic-flag"]'></anvil-component>
+    <anvil-component type="Button" name="archive_button" prop:text="Archive" prop:role='["aa-btn", "sm", "ghost", "ic-database"]'></anvil-component>
+    <anvil-component type="Button" name="inbox_button" prop:text="Move to Inbox" prop:role='["aa-btn", "sm", "ghost", "ic-inbox"]'></anvil-component>
+    <span class="mb-gap"></span>
+    <anvil-component type="Button" name="close_button" prop:text="Close" prop:role='["aa-btn", "ghost"]'></anvil-component>
+    <anvil-component type="Button" name="forward_button" prop:text="Forward" prop:role='["aa-btn", "ic-arrow"]'></anvil-component>
+    <anvil-component type="Button" name="reply_all_button" prop:text="Reply all" prop:role='["aa-btn"]'></anvil-component>
+    <anvil-component type="Button" name="reply_button" prop:text="Reply" prop:role='["aa-btn", "accent", "ic-message"]'></anvil-component>
+  </div>
+</div>

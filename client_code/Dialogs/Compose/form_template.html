@@ -1,0 +1,17 @@
+<div class="dlg mb-compose">
+  <h3 class="dlg-h"><anvil-component type="Label" name="heading" prop:role='["t"]'></anvil-component></h3>
+  <anvil-component type="Label" name="error" prop:role='["msg-error"]' prop:visible="false"></anvil-component>
+  <div class="f"><label for="mc-to" data-t>To</label><anvil-component type="TextBox" name="to_box" prop:placeholder="name@company.com, another@company.com"></anvil-component></div>
+  <div class="f"><label for="mc-cc"><x-t data-t>Cc</x-t> <span class="opt" data-t>(optional)</span></label><anvil-component type="TextBox" name="cc_box"></anvil-component></div>
+  <div class="f"><label for="mc-subject" data-t>Subject</label><anvil-component type="TextBox" name="subject_box"></anvil-component></div>
+  <div class="f"><label for="mc-body" data-t>Message</label><anvil-component type="TextArea" name="body_box" prop:role='["mb-body-box"]'></anvil-component>
+    <div class="hint" anvil:name="sig_hint" data-t>Your signature from Mail settings is added at the end.</div></div>
+  <div class="mb-attach">
+    <anvil-component type="FileLoader" name="files_box" prop:multiple="true" prop:text="Attach files" prop:role='["aa-btn", "sm", "ghost"]'></anvil-component>
+    <anvil-component type="Label" name="files_text" prop:role='["small", "muted"]'></anvil-component>
+  </div>
+  <div class="dlg-acts">
+    <anvil-component type="Button" name="cancel_button" prop:text="Cancel" prop:role='["aa-btn", "ghost"]'></anvil-component>
+    <anvil-component type="Button" name="send_button" prop:text="Send" prop:role='["aa-btn", "accent", "ic-arrow"]'></anvil-component>
+  </div>
+</div>

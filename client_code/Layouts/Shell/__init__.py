@@ -82,6 +82,7 @@ class Shell(ShellTemplate):
             links = [("#admin", "admin", "inbox", tp("Requests"), c.get("unread", 0), False)] + apps + [
                      ("#admin/clients", "admin/clients", "users", tp("Clients"), 0, False),
                      ("#admin/leads", "admin/leads", "mail", tp("Leads"), c.get("leads", 0), False),
+                     ("#admin/mail", "admin/mail", "message", tp("Mail"), c.get("mail", 0), False),
                      ("#admin/tools", "admin/tools", "sliders", tp("Tools"), 0, False),
                      ("#account", "account", "user", tp("Account"), 0, True),
                      ("#home", "", "globe", tp("Website"), 0, True)]

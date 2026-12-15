@@ -15,6 +15,7 @@
     <a href="#admin" anvil:name="tab_requests"><x-t data-t>Requests</x-t><span class="count" anvil:name="tab_requests_n"><anvil-component type="Label" name="n_requests" prop:role='["t"]'></anvil-component></span></a>
     <a href="#admin/clients" anvil:name="tab_clients" data-t>Clients</a>
     <a href="#admin/leads" anvil:name="tab_leads"><x-t data-t>Leads</x-t><span class="count" anvil:name="tab_leads_n"><anvil-component type="Label" name="n_leads" prop:role='["t"]'></anvil-component></span></a>
+    <a href="#admin/mail" anvil:name="tab_mail"><x-t data-t>Mail</x-t><span class="count" anvil:name="tab_mail_n"><anvil-component type="Label" name="n_mail" prop:role='["t"]'></anvil-component></span></a>
     <a href="#admin/tools" anvil:name="tab_tools" data-t>Tools</a>
   </nav>
 
@@ -57,6 +58,11 @@
       <h3 data-t>No briefs yet</h3>
       <div class="empty-p" data-t>Briefs sent from the website contact form land here, and you get an email for each one.</div>
     </div>
+  </div>
+
+  <!-- mail -->
+  <div anvil:name="mail_part">
+    <anvil-component type="Addanapp.Components.MailBox" name="mailbox"></anvil-component>
   </div>
 
   <!-- tools -->

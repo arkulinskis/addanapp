@@ -7,7 +7,7 @@
     #signoff/sample                                      a public sample sign-off record
     #login  #signup                                      the landing page with the sign-in box on top
     #portal  #new  #r/<request id>  #account             a client's workspace (signed in)
-    #admin[/requests|clients|leads|tools]                the consultant console (admins)
+    #admin[/requests|clients|leads|mail|tools]                the consultant console (admins)
     #apps[/view[/arg]]  #app/<key>                       a client's app portfolio board (the client + consultants;
                                                          views: board grid posts bizdev money youtube dossier notes health)
 
@@ -26,7 +26,7 @@ SEO_DESC = tp("Custom web apps, admin panels and client portals from Montréal. 
               "fixed-price milestones, and you keep the code at every step.")
 # Home-page sections that belong to a header link (the "chapter" lit up in the header).
 CHAPTER = {'method': 'approach', 'process': 'approach', 'own': 'approach', 'youtube': 'work', 'partners': 'engage', 'guides': 'engage'}
-ADMIN_TABS = ('requests', 'clients', 'leads', 'tools')
+ADMIN_TABS = ('requests', 'clients', 'leads', 'mail', 'tools')
 _r: dict = {"listening": False, "page": None, "name": "", "shell": None}
 
 

@@ -240,6 +240,80 @@ db_schema:
       type: datetime
     server: full
     title: Leads
+  mail:
+    client: none
+    columns:
+    - admin_ui: {width: 200}
+      name: folder
+      type: string
+    - admin_ui: {width: 200}
+      name: thread
+      type: string
+    - admin_ui: {width: 200}
+      name: message_id
+      type: string
+    - admin_ui: {width: 200}
+      name: references
+      type: string
+    - admin_ui: {width: 200}
+      name: from_addr
+      type: string
+    - admin_ui: {width: 200}
+      name: from_name
+      type: string
+    - admin_ui: {width: 200}
+      name: to_addrs
+      type: string
+    - admin_ui: {width: 200}
+      name: cc_addrs
+      type: string
+    - admin_ui: {width: 200}
+      name: to_address
+      type: string
+    - admin_ui: {width: 200}
+      name: subject
+      type: string
+    - admin_ui: {width: 200}
+      name: text
+      type: string
+    - admin_ui: {width: 200}
+      name: when
+      type: datetime
+    - admin_ui: {width: 200}
+      name: unread
+      type: bool
+    - admin_ui: {width: 200}
+      name: outgoing
+      type: bool
+    - admin_ui: {width: 200}
+      name: verified
+      type: bool
+    - admin_ui: {width: 200}
+      name: who
+      type: string
+    server: full
+    title: Mail
+  mail_files:
+    client: none
+    columns:
+    - admin_ui: {width: 200}
+      name: mail
+      target: mail
+      type: link_single
+    - admin_ui: {width: 200}
+      name: name
+      type: string
+    - admin_ui: {width: 200}
+      name: size
+      type: number
+    - admin_ui: {width: 200}
+      name: content_type
+      type: string
+    - admin_ui: {width: 200}
+      name: file
+      type: media
+    server: full
+    title: Mail files
   notes:
     client: none
     columns:
@@ -377,6 +451,17 @@ db_schema:
       type: datetime
     server: full
     title: Sign-offs
+  settings:
+    client: none
+    columns:
+    - admin_ui: {width: 200}
+      name: key
+      type: string
+    - admin_ui: {width: 200}
+      name: value
+      type: simpleObject
+    server: full
+    title: Settings
   users:
     client: none
     columns:
@@ -469,7 +554,7 @@ native_deps:
       if (q) { l = q[1]; try { localStorage.setItem('aa.lang', l); } catch (e) {} }
       if (l === 'fr' || l === 'ru' || l === 'lv') {
         document.documentElement.lang = l;
-        window.aaLangPack = fetch('_/theme/lang-' + l + '.json?v=31').then(function (r) {
+        window.aaLangPack = fetch('_/theme/lang-' + l + '.json?v=32').then(function (r) {
           if (!r.ok) throw new Error('lang ' + r.status);
           return r.text();
         }).then(function (t) {
@@ -488,12 +573,12 @@ native_deps:
       }
     })();
     </script>
-    <script src="_/theme/legal-kit.js?v=c5e8955359"></script>
+    <script src="_/theme/legal-kit.js?v=9dca3e34ee"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="_/theme/icons.css?v=e87dbe5761">
-    <link rel="stylesheet" href="_/theme/app.css?v=8b0527161b">
+    <link rel="stylesheet" href="_/theme/app.css?v=ea1c8df5ee">
     <script src="_/theme/app-kit.js?v=47e15a3b50"></script>
     <script src="_/theme/aa.js?v=6bd8383c5f"></script>
     <link rel="stylesheet" href="_/theme/apps.css?v=ac70458122">

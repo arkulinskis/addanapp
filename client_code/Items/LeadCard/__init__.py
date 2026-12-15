@@ -16,6 +16,7 @@ class LeadCard(LeadCardTemplate):
         lead = self.item
         guide = lead['source'].startswith('guide')
         subj = 'Re: your Addanapp guides' if guide else 'Re: your Addanapp project brief'  # goes to the prospect: English
+        self.subj = subj
         mailto = "mailto:%s?subject=%s" % (lead["email"], subj)
         self.dom_nodes["name"].textContent = lead["name"]
         ui.chip(self.c_new, tp("New") if lead["status"] == "new" else '', 'accent')
@@ -33,7 +34,6 @@ class LeadCard(LeadCardTemplate):
         self.status_dd.items = ui.dd_items(LEAD_STATUSES)
         self.status_dd.selected_value = lead["status"]
         state.set_control_attr(self.status_dd, "aria-label", tp('Lead status'))
-        self.dom_nodes["reply"].setAttribute("href", mailto)
         i18n.apply(self)
 
     @handle("status_dd", "change")
@@ -43,6 +43,19 @@ class LeadCard(LeadCardTemplate):
             sh = router.shell()
             if sh is not None:
                 sh.poll_timer_tick()
+
+    @handle("reply_button", "click")
+    def reply_button_click(self, **event_args):
+        """Write back from hello@addanapp.com (Mail tab), with their brief quoted, and mark the lead contacted."""
+        from ...Components.MailBox import compose
+        lead = self.item
+        quote = '\n'.join('> ' + line for line in (lead['message'] or '').split('\n'))
+        body = 'Hi %s,\n\n\n\n%s' % ((lead['name'] or '').split(' ')[0], quote) if quote.strip('> ') else 'Hi %s,\n\n' % ((lead['name'] or '').split(' ')[0])
+        if compose(to=lead['email'], subject=self.subj, body=body):
+            state.toast(tp('Sent.'), 'ok')
+            if lead['status'] == 'new':
+                self.status_dd.selected_value = 'contacted'
+                self.status_dd_change()
 
     @handle("delete_button", "click")
     def delete_button_click(self, **event_args):

@@ -436,4 +436,82 @@ as_user(pf)
 assert call("apps_board")["client"]["name"] == "Arkvital", "the client sees their own portfolio"
 assert call("apps_board", M["common"].rid(ana))["client"]["name"] == "Arkvital", "client_id is ignored for clients"
 
+# ---------------------------------------------------------------------------------- Mail (mail.py)
+import anvil  # noqa: E402
+E = anvil.email
+MAIL = M["mail"]
+assert MAIL.html_to_text("<p>Hi&nbsp;there</p><script>x()</script><ul><li>one</li></ul>Bye<br>A") == "Hi there\n• one\nBye\nA"
+assert MAIL.parse_addresses("Bob <b@y.org>, a@x.com; A@X.com, nope") == (["b@y.org", "a@x.com"], ["nope"])
+as_user(ana)
+problem("mail_list", has="consultants")
+problem("mail_send", {"to": "x@example.com", "subject": "s", "body": "b"}, has="consultants")
+as_user(None)
+problem("mail_list", has="sign in")
+
+pdf = anvil.BlobMedia("application/pdf", b"%PDF-1.4 brief", name="brief.pdf")
+first = E.Message("ana@example.com", "hello@addanapp.com", "Quote for the bistro app", text="Can you send a quote?",
+                  headers={"Message-ID": "<m1@client.example>"}, attachments=[pdf], from_name="Ana Client")
+n_out = len(E.OUTBOX)
+E.deliver(first)
+assert len(E.OUTBOX) == n_out + 1 and "Ana Client" in E.OUTBOX[-1]["subject"], "consultants get a new-mail notice"
+E.deliver(E.Message("noreply@shop.example", "billing@addanapp.com", "Your receipt", html="<p>Paid <b>$5</b></p>",
+                    headers={"Auto-Submitted": "auto-generated"}, dkim=False))
+assert len(E.OUTBOX) == n_out + 1, "no notice for automatic mail (and at most one every 10 minutes)"
+as_user(admin)
+box = call("mail_list")
+assert box["unread"] == 2 and sorted(m["subject"] for m in box["items"]) == ["Quote for the bistro app", "Your receipt"]
+box["items"].sort(key=lambda m: m["subject"] != "Your receipt")
+assert call("poll_counts")["mail"] == 2
+q = box["items"][1]
+assert q["who"] == "client" and q["files"] == 1 and q["from_name"] == "Ana Client" and q["unread"]
+assert box["items"][0]["verified"] is False and box["items"][0]["snippet"] == "Paid $5"
+assert [m["subject"] for m in call("mail_list", "inbox", "BISTRO")["items"]] == ["Quote for the bistro app"]
+th = call("mail_thread", q["id"])
+assert len(th["messages"]) == 1 and th["messages"][0]["attachments"][0]["name"] == "brief.pdf"
+assert call("mail_list")["unread"] == 1, "opening marks it read"
+f = call("mail_file", th["messages"][0]["attachments"][0]["id"])
+assert f.get_bytes() == b"%PDF-1.4 brief"
+
+problem("mail_send", {"to": "", "subject": "s", "body": "b"}, has="To")
+problem("mail_send", {"to": "ana@", "subject": "s", "body": "b"}, has="ana@")
+problem("mail_send", {"to": "ana@example.com", "subject": " ", "body": "b"}, has="subject")
+problem("mail_send", {"to": "ana@example.com", "subject": "s", "body": "  "}, has="message")
+problem("mail_settings", {"from_address": "not an address"}, has="full email")
+st = call("mail_settings", {"from_address": "hello@addanapp.com", "from_name": "Addanapp", "signature": "Arkadi\naddanapp.com", "notify": True})
+assert st["signature"].startswith("Arkadi") and call("mail_settings")["from_address"] == "hello@addanapp.com"
+sent = call("mail_send", {"to": "Ana <ana@example.com>", "cc": "partner@example.com", "subject": "Re: Quote for the bistro app",
+                          "body": "Here it is.\n\n> Can you send a quote?", "reply_to_id": q["id"]},
+            [anvil.BlobMedia("application/pdf", b"%PDF quote", name="quote.pdf")])
+m = E.OUTBOX[-1]
+assert m["to"] == ["ana@example.com"] and m["cc"] == ["partner@example.com"] and m["from_address"] == "hello@addanapp.com"
+assert m["in_reply_to"] == "<m1@client.example>" and "<m1@client.example>" in m["references"]
+assert m["text"].endswith("Arkadi\naddanapp.com") and "&gt; Can you send a quote?" in m["html"] and m["attachments"][0].name == "quote.pdf"
+assert sent["outgoing"] and sent["folder"] == "sent" and sent["thread"] == q["thread"], "a reply joins the conversation"
+E.deliver(E.Message("ana@example.com", "hello@addanapp.com", "Re: Re: Quote", text="Looks good!",
+                    headers={"Message-ID": "<m2@client.example>", "In-Reply-To": m and T.mail.get(folder="sent")["message_id"]}))
+th = call("mail_thread", q["id"])
+assert [x["text"][:10] for x in th["messages"]] == ["Can you se", "Here it is", "Looks good"], "their answer joins it too"
+fwd = call("mail_send", {"to": "partner@example.com", "subject": "Fwd: Quote", "body": "FYI", "forward_id": q["id"]})
+assert E.OUTBOX[-1]["attachments"][0].name == "brief.pdf" and fwd["files"] == 1, "Forward re-attaches the original's files"
+
+ids = [x["id"] for x in call("mail_list")["items"]]
+problem("mail_move", ids, "gone", has="trash")
+problem("mail_move", ids, "sent", has="folder")
+assert call("mail_move", ids, "archive") == len(ids) and call("mail_list")["items"] == []
+assert len(call("mail_list", "archive")["items"]) == len(ids)
+call("mail_move", ids, "trash")
+assert call("mail_move", ids, "gone") == len(ids) and call("mail_list", "trash")["items"] == []
+assert len(T.mail_files.search()) == 2, "deleting for good removes the files of those emails only (sent copies keep theirs)"
+call("mail_mark", [sent["id"]], True)
+old = MAIL.anvil.email.send
+MAIL.anvil.email.send = lambda **kw: (_ for _ in ()).throw(RuntimeError("quota"))
+n_sent = len(call("mail_list", "sent")["items"])
+try:
+    call("mail_send", {"to": "x@example.com", "subject": "s", "body": "b"})
+    raise AssertionError("a failed send must not look sent")
+except RuntimeError:
+    pass
+MAIL.anvil.email.send = old
+assert len(call("mail_list", "sent")["items"]) == n_sent, "nothing is stored as sent when sending fails"
+
 print("ALL OK")

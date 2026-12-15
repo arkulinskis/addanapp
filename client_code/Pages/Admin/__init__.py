@@ -11,8 +11,9 @@ _PENDING: dict = {}  # a client's "View requests" (Clients tab) -> the Requests 
 
 
 class Admin(AdminTemplate):
-    """#admin[/requests|clients|leads|tools]: the consultant console. Requests as a list or a board (filters, client,
-    search), clients and consultants, website leads (project briefs and guide readers), and demo data."""
+    """#admin[/requests|clients|leads|mail|tools]: the consultant console. Requests as a list or a board (filters, client,
+    search), clients and consultants, website leads (project briefs and guide readers), business email
+    (Components/MailBox, server mail.py) and demo data."""
 
     def __init__(self, tab='requests', **properties):
         super().__init__(**properties)
@@ -39,7 +40,9 @@ class Admin(AdminTemplate):
         self.n_requests.text, self.n_leads.text = str(c.get('unread', 0)), str(c.get('leads', 0))
         self.tab_requests_n.visible = bool(c.get('unread'))
         self.tab_leads_n.visible = bool(c.get('leads'))
-        for name in ('requests', 'clients', 'leads', 'tools'):
+        self.n_mail.text = str(c.get('mail', 0))
+        self.tab_mail_n.visible = bool(c.get('mail'))
+        for name in ('requests', 'clients', 'leads', 'mail', 'tools'):
             getattr(self, 'tab_' + name).classes['on'] = name == tab
             getattr(self, name + '_part').visible = name == tab
         self.new_button.visible = tab == 'requests'
@@ -205,6 +208,10 @@ class Admin(AdminTemplate):
             anvil.media.download(media)
 
     # ================================================================ tools
+    def show_mail(self):
+        self._head(tp('Mail'), tp('Business email for addanapp.com: anything sent to an addanapp.com address lands here.'))
+        self.mailbox.load()
+
     def show_tools(self):
         self._head(tp('Tools'), tp('Demo content and site checks.'))
 

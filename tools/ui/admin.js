@@ -47,7 +47,7 @@
   try {
     if (location.hash !== '#home') { window.UI_READY = false; location.hash = '#home'; await until(() => window.UI_READY, 'home'); }
     await signInAdmin();
-    ok($('.aa-shell').classList.contains('mode-app') && [4, 5].includes($$('.aa-nav-app a').filter(vis).length), 'console: signed in, consultant menu (5 with Apps)');
+    ok($('.aa-shell').classList.contains('mode-app') && [5, 6].includes($$('.aa-nav-app a').filter(vis).length), 'console: signed in, consultant menu (6 with Apps)');
     // tools: demo data
     await page('#admin/tools', () => btn('Load demo data'), 'tools');
     await click('Load demo data');
@@ -110,6 +110,39 @@
     await click('Guide readers');
     await until(() => $$('.lead-card').every((c) => /Free guides/.test(c.textContent)), 'guide readers');
     ok(true, 'leads: guide readers filter');
+    // mail (no mail server locally: a send shows Anvil's error instead of landing in Sent)
+    await page('#admin/mail', () => $('.mb') && ($$('.mb-row').length || vis($('.mb .empty'))), 'mail');
+    ok(vis(btn('Inbox')) && vis(btn('Sent')) && vis(btn('Trash')), 'mail: folders and the list (or the empty inbox)');
+    await click('Settings', '.mb');
+    await until(() => vis($('.mb-settings')), 'mail settings');
+    type($('.mb-settings textarea'), 'The local test\naddanapp.com');
+    await click('Save settings');
+    await until(() => !vis($('.mb-settings')), 'settings saved');
+    ok(true, 'mail: settings saved (from address, signature)');
+    await click('Write', '.mb');
+    await until(() => vis($('.mb-compose')), 'write dialog');
+    await click('Send', '.mb-compose');
+    await until(() => /at least one address/.test(txt($('.mb-compose'))), 'empty To refused');
+    type($('#mc-to'), 'client@example.com'); type($('#mc-subject'), 'Your quote'); type($('#mc-body'), 'Hello from the console test.');
+    await click('Send', '.mb-compose');
+    await until(() => !vis($('.mb-compose')) || !$('.mb-compose button:disabled') && $$('.anvil-alert, .anvil-notification, [data-notify]').some(vis), 'sent or refused');
+    const sentOk = !vis($('.mb-compose'));
+    ok(true, 'mail: write dialog ' + (sentOk ? 'sent the email' : 'shows the send error (no mail server here)'));
+    if (!sentOk) {
+      await click('Cancel', '.mb-compose');
+      await click('Discard');  // a written email asks before it is thrown away
+    }
+    else {
+      await click('Sent', '.mb');
+      await until(() => $$('.mb-row').some((r) => /Your quote/.test(txt(r))), 'sent copy');
+      $$('.mb-row').find((r) => /Your quote/.test(txt(r))).click();
+      await until(() => vis($('.mb-read')) && /Hello from the console test/.test(txt($('.mb-read'))), 'conversation');
+      await click('Reply', '.mb-read');
+      await until(() => vis($('.mb-compose')) && $('#mc-subject').value === 'Re: Your quote' && $('#mc-to').value === 'client@example.com', 'reply prefilled');
+      ok(true, 'mail: the sent copy opens, Reply is prefilled');
+      await click('Cancel', '.mb-compose');
+    }
+    await until(() => !vis($('.mb-compose')), 'dialog closed');
     say('PASSED');
     return { ok: true, log };
   } catch (e) {
