@@ -554,7 +554,7 @@ native_deps:
       if (q) { l = q[1]; try { localStorage.setItem('aa.lang', l); } catch (e) {} }
       if (l === 'fr' || l === 'ru' || l === 'lv') {
         document.documentElement.lang = l;
-        window.aaLangPack = fetch('_/theme/lang-' + l + '.json?v=34').then(function (r) {
+        window.aaLangPack = fetch('_/theme/lang-' + l + '.json?v=35').then(function (r) {
           if (!r.ok) throw new Error('lang ' + r.status);
           return r.text();
         }).then(function (t) {
@@ -581,7 +581,7 @@ native_deps:
     <link rel="stylesheet" href="_/theme/app.css?v=9440069bd6">
     <script src="_/theme/app-kit.js?v=47e15a3b50"></script>
     <script src="_/theme/aa.js?v=6bd8383c5f"></script>
-    <script src="_/theme/orbit.js?v=8540510043" defer></script>
+    <script src="_/theme/orbit.js?v=9a73a73ff0" defer></script>
     <link rel="stylesheet" href="_/theme/apps.css?v=ac70458122">
     <link rel="stylesheet" href="_/theme/trust.css?v=fcf96dccca">
     <script src="_/theme/apps.js?v=affbcee05d" defer></script>

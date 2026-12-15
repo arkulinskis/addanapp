@@ -1618,5 +1618,13 @@
 "See the {n} app": ["Смотреть {n} приложение", "Смотреть {n} приложения", "Смотреть {n} приложений"],
 "Certificate pending": "Сертификат ожидается",
 "This new address is waiting for its security certificate. It should open within a few days.": "Этот новый адрес ждёт сертификат безопасности. Он должен заработать в ближайшие дни.",
-"Drag to turn it. Click a home to see its products, or a product to open its details.": "Потяните, чтобы повернуть. Нажмите на дом, чтобы увидеть его продукты, или на продукт, чтобы открыть подробности."
+"Drag to turn it. Click a home to see its products, or a product to open its details.": "Потяните, чтобы повернуть. Нажмите на дом, чтобы увидеть его продукты, или на продукт, чтобы открыть подробности.",
+"Pick a home to fly to it and see its products. Drag to turn, click a product to open its site.": "Выберите дом, чтобы перелететь к нему и увидеть его продукты. Перетаскивайте, чтобы вращать, нажмите на продукт, чтобы открыть его сайт.",
+"All homes": "Все дома",
+"Zoom in": "Приблизить",
+"Zoom out": "Отдалить",
+"Back to all homes": "Назад ко всем домам",
+"Opens soon": "Скоро откроется",
+"Visit": "Открыть",
+"Portfolio navigator": "Навигатор портфолио"
 }

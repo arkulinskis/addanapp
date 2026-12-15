@@ -96,22 +96,30 @@ class Work(WorkTemplate):
 
     # ---------------------------------------------------------------- 3D navigator (theme/assets/orbit.js)
     def _mount_orbit(self):
-        """Addanapp in the middle, the four homes around it, every product orbiting its home. A home click filters
-        the index to it; a product click opens its row. Made once per page visit."""
+        """Addanapp in the middle, the four homes around it, every product orbiting its home. The navigator's own bar
+        (or a click on a home) flies to it, opens a panel of its products as links and filters the index below to that
+        home; a product click opens its site. Addresses still waiting for a certificate say "Opens soon" (no link).
+        Made once per page visit."""
         if getattr(self, "_orbit", None) or not hasattr(window, "PortfolioOrbit"):
             return
         colors = {"yourupskill": "#4f46e5", "arvifun": "#c2410c", "arvioffice": "#1f4d3a", "arkvital": "#a16207"}
         hubs = []
         for key, name, domain, line, _about in portfolio.HUBS:
-            secs = [{"name": sec, "apps": [{"key": p['key'], "name": p['name'], "url": portfolio.url(p),
+            secs = [{"name": sec, "apps": [{"key": p['key'], "name": p['name'],
+                                            "url": ('https://' + p['domain']) if p.get('domain') else None,
                                             "host": p.get('domain') or '', "pending": portfolio.pending(p)} for p in items]}
                     for hub, sec, items in portfolio.sections() if hub == key]
-            hubs.append({"key": key, "name": name, "domain": domain, "line": line, "color": colors[key], "sections": secs})
+            n = sum(len(s["apps"]) for s in secs)
+            hubs.append({"key": key, "name": name, "domain": domain, "pending": domain in portfolio.CERT_PENDING,
+                         "line": line, "color": colors[key], "countText": tn(n, '{n} product', '{n} products'),
+                         "sections": secs})
         self._orbit = window.PortfolioOrbit.mount(self.dom_nodes["orbit"], {"center": {"name": "Addanapp"}, "hubs": hubs}, {
             "ink": "#0B1220", "muted": "#3A4457", "font": "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
-            "pendingLabel": tp('Certificate pending'),
-            "onHub": lambda key: self._go_hub(key),
-            "onApp": lambda app, hub: self._open_row(app["key"]),
+            "pendingLabel": tp('Certificate pending'), "pendingTip": portfolio.PENDING_NOTE,
+            "words": {"all": tp('All homes'), "zoomIn": tp('Zoom in'), "zoomOut": tp('Zoom out'),
+                      "close": tp('Back to all homes'), "soon": tp('Opens soon'), "visit": tp('Visit'),
+                      "nav": tp('Portfolio navigator')},
+            "onHub": lambda key: self._pick(key or 'all'),
         })
 
     @handle("", "hide")

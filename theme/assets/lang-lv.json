@@ -1613,5 +1613,13 @@
 "See the {n} app": ["Skatīt {n} lietotni", "Skatīt {n} lietotnes"],
 "Certificate pending": "Sertifikāts gaidāms",
 "This new address is waiting for its security certificate. It should open within a few days.": "Šī jaunā adrese gaida drošības sertifikātu. Tai vajadzētu atvērties dažu dienu laikā.",
-"Drag to turn it. Click a home to see its products, or a product to open its details.": "Velc, lai pagrieztu. Noklikšķini uz mājas, lai redzētu tās produktus, vai uz produkta, lai atvērtu tā aprakstu."
+"Drag to turn it. Click a home to see its products, or a product to open its details.": "Velc, lai pagrieztu. Noklikšķini uz mājas, lai redzētu tās produktus, vai uz produkta, lai atvērtu tā aprakstu.",
+"Pick a home to fly to it and see its products. Drag to turn, click a product to open its site.": "Izvēlies māju, lai aizlidotu pie tās un redzētu tās produktus. Velc, lai pagrieztu, noklikšķini uz produkta, lai atvērtu tā vietni.",
+"All homes": "Visas mājas",
+"Zoom in": "Tuvināt",
+"Zoom out": "Tālināt",
+"Back to all homes": "Atpakaļ pie visām mājām",
+"Opens soon": "Drīz atvērsies",
+"Visit": "Apmeklēt",
+"Portfolio navigator": "Portfeļa navigators"
 }
