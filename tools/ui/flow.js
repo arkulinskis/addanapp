@@ -76,9 +76,9 @@
     ok(true, 'brief: sent, thank-you shown');
 
     // ---------------------------------------------------------------- work
-    await page('#work', () => $$('.pf-item').length >= 50 && $$('.lp-filter button').length >= 7, 'work');
+    await page('#work', () => $$('.pf-item').length >= 50 && $$('.lp-filter button').length >= 6, 'work');
     const all = +txt($('.lp-filter button .n'));
-    ok($$('.pf-item').length === all && $$('.pf-group').length >= 6, 'work: every product (' + all + ') in category groups');
+    ok($$('.pf-item').length === all && $$('.pf-group').length >= 9, 'work: every product (' + all + ') in hub section groups');
     ok(/\d+ products/.test(txt($('.pf-count'))), 'work: the count line');
     // spotlight: three live projects side by side, Next steps through the shuffled deck, Refresh reshuffles
     const spotKeys = () => $$('.sp-tile').map((e) => e.getAttribute('data-pf'));
@@ -97,10 +97,11 @@
     await until(() => { const r = $('details.pf-item[data-key="' + pick + '"]'); return r && r.open && r.querySelector('.pf-body'); }, 'Details opens the index row');
     ok(true, "work: a spotlight card's Details opens its row in the index");
     $('details.pf-item[data-key="' + pick + '"]').open = false;
-    await click('Engaging games', '.lp-filter');
+    ok($$('.hubs4 .hub').length === 4 && $$('.hubs4 .hub-go').every((b) => /See the \d+ apps/.test(txt(b))), 'work: the four homes with app counts');
+    await click('ArviFun', '.lp-filter');
     const shown = $$('.pf-item').filter(vis);
-    ok(shown.length > 0 && shown.length < all && shown.every((e) => e.getAttribute('data-cat') === 'games'), 'work: the games filter');
-    ok(btn('Engaging games', '.lp-filter').classList.contains('on'), 'work: the chosen filter is lit');
+    ok(shown.length > 0 && shown.length < all && shown.every((e) => e.getAttribute('data-cat') === 'arvifun'), 'work: the ArviFun filter');
+    ok(btn('ArviFun', '.lp-filter').classList.contains('on'), 'work: the chosen filter is lit');
     await click('All work', '.lp-filter');
     ok($$('.pf-item').filter(vis).length === all, 'work: All work shows everything again');
     const row = $$('.pf-item')[0];

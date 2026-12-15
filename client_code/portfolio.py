@@ -7,16 +7,41 @@ import random
 from .i18n import tp
 
 # Project text below is English; the cards and rows translate it (i18n.tp) when they are drawn.
-CATEGORIES = [
-  ('all', tp('All work')),
-  ('business', tp('Working businesses')),
-  ('tools', tp('Useful tools')),
-  ('learn', tp('Learning & guides')),
-  ('games', tp('Engaging games')),
-  ('vr', tp('VR & mixed reality')),
-  ('mobile', tp('Mobile-style apps')),
-  ('sites', tp('Websites')),
+# The four homes (hubs) every app lives in, each with its sections, approved 2026-12-15 (APP_MAKER/portfolio.json is
+# the master list: change it there first, then here). 'cat' on a project is set from this table below the list, so the
+# filter (by hub) and the index groups (by section) stay in step. Hidden apps (Image Enhancer, Battle Tracker) are not listed.
+HUBS = [
+  # key, name, address, short line, about
+  ('yourupskill', 'YourUpskill', 'yourupskill.com', tp('Learn a skill'),
+   tp('Courses and practice apps for work and life: product, AI, sales, investing, languages and more.')),
+  ('arvifun', 'ArviFun', 'arvifun.com', tp('Play, make and share'),
+   tp('Games, creative studios and apps for doing things together with friends and family.')),
+  ('arvioffice', 'ArviOffice', 'arvioffice.com', tp('Run a business'),
+   tp('Tools and customer systems for small businesses: bookings, HR, forms, monitoring, compliance and more.')),
+  ('arkvital', 'Arkvital', 'arkvital.com', tp('Ideas being tested'),
+   tp("Startup ideas still looking for their market, and tools built for one person's own projects.")),
 ]
+OTHER = ('other', tp('Other work'))  # websites and early apps that are not in a hub
+SECTIONS = [  # (hub, section label, project keys in order)
+  ('yourupskill', tp('Courses'), ['csuitecoach', 'aiexpert', 'productexpert', 'qamastery', 'masterinvestor', 'osinty',
+                                   'dealcraft', 'salesobjections', 'marguru', 'businessbuddy', 'mrbigstage', 'jevbuddy',
+                                   'powerpipes', 'parapeet', 'sayback', 'topameal']),
+  ('arvifun', tp('Games'), ['cityfuntime', 'mafiacamp', 'photohunt', 'snackpuncher', 'humbeat', 'vrtotoon', 'imgnovella',
+                            'campfire', 'taichiplease', 'busybun', 'doremiroad', 'quickybricks', 'poundfighter', 'subsudo',
+                            'toonyloony']),
+  ('arvifun', tp('Creativity'), ['reelstuber', 'videoblogbuddy', 'hookline', 'walltracer', 'makeyourownclothes',
+                                 'yabanana', 'oscreenplay', 'littleherobooks']),
+  ('arvifun', tp('Social'), ['perfectcast', 'funtoplan', 'planfriday', 'adorablescience']),
+  ('arvioffice', tp('Business tools'), ['sheetsmith', 'fillfox', 'hrplatform', 'autoagile', 'mlshowcase', 'tickerdesk',
+                                        'prepsto', 'clearstone', 'vitalrpa', 'robointern']),
+  ('arvioffice', tp('Customers and bookings'), ['goodlandlord', 'healthbooker', 'planplate', 'arvistay']),
+  ('arkvital', tp('Startup ideas'), ['servicerequest', 'betterthanmarketplace', 'pitchrxchainge', 'happentown',
+                                     'citycrossers', 'monshop']),
+  ('arkvital', tp('Personal project tools'), ['favesbuddy', 'brainmechanic', 'carchoice', 'robopresence', 'logsteps']),
+  ('other', tp('Websites and early apps'), ['arkvital', 'dilettante', 'varnote']),
+]
+HUB_NAME = dict([(h[0], h[1]) for h in HUBS] + [OTHER])
+CATEGORIES = [('all', tp('All work'))] + [(h[0], h[1]) for h in HUBS] + [OTHER]  # the filter pills
 CAT = dict(CATEGORIES)
 
 PROJECTS: list = [  # each project: a dict of plain values (see the first one)
@@ -309,12 +334,6 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['Robotics', 'Live video', 'Hardware'], 'color': '#E2611E', 'bg': '#ECE6D6', 'art': 'shot',
   },
   {
-    'key': 'battletracker', 'name': 'Battle Tracker', 'domain': 'battletracker.anvil.app', 'cat': 'tools',
-    'blurb': 'Every exercise feed on one live map. Battle Tracker reads NATO and common formats, from STANAG 4607 radar tracks and Cursor on Target to KML and AIS, and draws them in standard military symbols with trails and a replay timeline, for training and simulation data.',
-    'built': ['Parsers for STANAG 4607, 4609, 4545 and 4676, CoT, NFFI, KML and AIS', 'MIL-STD-2525 and APP-6 symbols on a live map', 'Tracks, sensor footprints and a replay timeline'],
-    'tags': ['Maps', 'Data feeds', 'Defence training'], 'color': '#FF7A2F', 'bg': '#E4E7EA', 'art': 'shot',
-  },
-  {
     'key': 'csuitecoach', 'name': 'C-Suite Coach', 'domain': 'csuitecoach.yourupskill.com', 'cat': 'learn',
     'blurb': 'Executive training for current and future C-suite leaders. Members study 24 real business cases, drill with spaced repetition, practise boardroom decisions in written challenges and earn certificates with public verification codes.',
     'built': ['Seven programs and a casebook of 24 sourced cases', 'Spaced-repetition drills and rubric-scored challenges', 'Final exams and verifiable certificates'],
@@ -469,6 +488,27 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
 
 # One-minute films on the Addanapp YouTube channel (youtube.com/@addanapp); ids from APP_MAKER/youtube/manifest.json.
 # Battle Tracker has none yet. Parapeet's is a before/after film of a rebuild (also in the YouTube section, content.py).
+_SEC = {k: (hub, label) for hub, label, keys in SECTIONS for k in keys}
+for _p in PROJECTS:  # hub + section from the table above; a project missing from it goes to Other work
+  _p['cat'], _p['sec'] = _SEC.get(_p['key'], ('other', SECTIONS[-1][1]))
+
+
+def label(p):
+  """'ArviFun · Games': the project's hub and section, for cards."""
+  return '%s · %s' % (HUB_NAME[p['cat']], p['sec'])
+
+
+def sections():
+  """The index groups: [(hub, section label, [projects])], empty sections left out."""
+  by_key = {p['key']: p for p in PROJECTS}
+  out = []
+  for hub, lab, keys in SECTIONS:
+    items = [by_key[k] for k in keys if k in by_key]
+    if items:
+      out.append((hub, lab, items))
+  return out
+
+
 VIDEOS = {
   'parapeet': 'FW-j_xL_DWo',
   'citycrossers': 'iIDuAWF-BzI',
@@ -1715,6 +1755,25 @@ ARTS = {'monshop': art_monshop, 'family': art_family, 'planplate': art_planplate
 
 def art(p):
   return ARTS[p['art']](p)
+
+
+# Addresses still waiting for their HTTPS certificate (APP_MAKER/cert_pending.json, made by dns/certs_pending.py on
+# 2026-12-15). Shown as "Certificate pending" so visitors know why the link doesn't open yet. Refresh this set when
+# certificates arrive.
+CERT_PENDING = {
+  'aiexpert.yourupskill.com', 'appclearstone.com', 'arvibook.com', 'arvifun.com',
+  'arvioffice.com', 'businessbuddy.yourupskill.com', 'cafguide.yourupskill.com', 'campfire.arvifun.com',
+  'cityfuntime.arvifun.com', 'csuitecoach.yourupskill.com', 'dealcraft.yourupskill.com', 'humbeat.arvifun.com',
+  'imgnovella.arvifun.com', 'jevbuddy.yourupskill.com', 'mafiacamp.arvifun.com', 'marguru.yourupskill.com',
+  'masterinvestor.yourupskill.com', 'mrbigstage.yourupskill.com', 'osinty.yourupskill.com', 'photohunt.arvifun.com',
+  'powerpipes.yourupskill.com', 'productexpert.yourupskill.com', 'qamastery.yourupskill.com', 'salesobjections.yourupskill.com',
+  'snackpuncher.arvifun.com', 'taichiplease.arvifun.com', 'vrtotoon.arvifun.com', 'yourupskill.com',
+}
+PENDING_NOTE = tp('This new address is waiting for its security certificate. It should open within a few days.')
+
+
+def pending(p):
+  return bool(p.get('domain')) and p['domain'] in CERT_PENDING
 
 
 def url(p):

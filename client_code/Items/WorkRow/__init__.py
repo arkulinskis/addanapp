@@ -28,6 +28,10 @@ class WorkRow(WorkRowTemplate):
         if p.get('domain'):
             dm.textContent = p['domain']
             dm.classList.add('live')
+            if portfolio.pending(p):
+                dm.classList.add('pending')
+                dm.setAttribute('data-pending', tp('Certificate pending'))
+                dm.setAttribute('title', portfolio.PENDING_NOTE)
         else:
             dm.textContent = tp('Launching soon')
             dm.classList.add('soon')

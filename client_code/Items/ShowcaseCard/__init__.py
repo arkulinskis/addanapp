@@ -24,6 +24,9 @@ def fill_project(form, p):
     if live:
         state.set_attr(form.visit, "href", portfolio.url(p))
         form.visit_label.text = tp("Visit {domain}", domain=p["domain"])
+        if portfolio.pending(p):
+            state.set_attr(form.visit, "data-pending", tp('Certificate pending'))
+            state.set_attr(form.visit, "title", portfolio.PENDING_NOTE)
 
 
 class ShowcaseCard(ShowcaseCardTemplate):
@@ -36,7 +39,7 @@ class ShowcaseCard(ShowcaseCardTemplate):
         self.card.classes["flip"] = bool(i % 2)
         state.set_attr(self.card, "data-pf", p["key"])
         self.shot.project_key = p["key"]
-        self.dom_nodes["cat"].textContent = "%02d · %s" % (i + 1, portfolio.CAT[p['cat']])
+        self.dom_nodes["cat"].textContent = "%02d · %s" % (i + 1, portfolio.label(p))
         self.new_badge.visible = bool(p.get('new'))
         self.dom_nodes["name"].textContent = p['name']
         self.dom_nodes["hook"].textContent = portfolio.split_blurb(tp(p['blurb']))[0]

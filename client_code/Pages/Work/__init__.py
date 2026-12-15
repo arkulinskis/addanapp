@@ -11,8 +11,9 @@ SPOTS = 3  # spotlight cards shown side by side
 
 
 class Work(WorkTemplate):
-    """#work: a spotlight of three live projects side by side (a shuffled deck of every live project: Next steps
-    through it three at a time, Refresh reshuffles), then every project grouped by category, with a category filter.
+    """#work: the four homes (hubs) every product lives in, a spotlight of three live projects side by side (a shuffled
+    deck of every live project: Next steps through it three at a time, Refresh reshuffles), then every project grouped
+    by hub section, with a hub filter.
     Each index row opens in place to show the preview, what we built, the film and the live link; a spotlight card's
     Details opens its row."""
 
@@ -24,11 +25,16 @@ class Work(WorkTemplate):
         self.deck, self.at = [], 0
         self._shuffle()
         groups = []
-        for key, label in portfolio.CATEGORIES[1:]:
-            group = portfolio.in_category(key)
-            if group:
-                groups.append({"key": key, "label": label, "keys": [p['key'] for p in group], "first": not groups})
+        for hub, sec, items in portfolio.sections():  # grouped by section; the filter hides by hub (data-cat)
+            groups.append({"key": hub, "label": "%s · %s" % (portfolio.HUB_NAME[hub], sec),
+                           "keys": [p['key'] for p in items], "first": not groups})
         self.groups.items = groups
+        buttons = {"yourupskill": self.dom_nodes["hub_yourupskill"], "arvifun": self.dom_nodes["hub_arvifun"],
+                   "arvioffice": self.dom_nodes["hub_arvioffice"], "arkvital": self.dom_nodes["hub_arkvital"]}
+        for hub, btn in buttons.items():  # the four homes: count + "See the apps" filters the index
+            n = len(portfolio.in_category(hub))
+            btn.textContent = tn(n, 'See the {n} app', 'See the {n} apps')
+            btn.addEventListener("click", lambda e, h=hub: self._go_hub(h))
         self._draw_filters()
         self.dom_nodes["count"].textContent = (tn(len(portfolio.PROJECTS), '{n} product', '{n} products') + ' · '
                                                + tp('{n} live', n=portfolio.live_count()))
@@ -74,6 +80,10 @@ class Work(WorkTemplate):
                                "count": len(portfolio.PROJECTS) if key == 'all' else len(portfolio.in_category(key))}
                               for key, label in portfolio.CATEGORIES]
 
+    def _go_hub(self, hub):
+        self._pick(hub)
+        window.aa.scrollTo("work-index")
+
     def _pick(self, key, **event_args):
         self.key = key
         self._draw_filters()
@@ -82,3 +92,31 @@ class Work(WorkTemplate):
     @handle("", "show")
     def form_show(self, **event_args):
         ui.reveal(self)
+        self._mount_orbit()
+
+    # ---------------------------------------------------------------- 3D navigator (theme/assets/orbit.js)
+    def _mount_orbit(self):
+        """Addanapp in the middle, the four homes around it, every product orbiting its home. A home click filters
+        the index to it; a product click opens its row. Made once per page visit."""
+        if getattr(self, "_orbit", None) or not hasattr(window, "PortfolioOrbit"):
+            return
+        colors = {"yourupskill": "#4f46e5", "arvifun": "#c2410c", "arvioffice": "#1f4d3a", "arkvital": "#a16207"}
+        hubs = []
+        for key, name, domain, line, _about in portfolio.HUBS:
+            secs = [{"name": sec, "apps": [{"key": p['key'], "name": p['name'], "url": portfolio.url(p),
+                                            "host": p.get('domain') or '', "pending": portfolio.pending(p)} for p in items]}
+                    for hub, sec, items in portfolio.sections() if hub == key]
+            hubs.append({"key": key, "name": name, "domain": domain, "line": line, "color": colors[key], "sections": secs})
+        self._orbit = window.PortfolioOrbit.mount(self.dom_nodes["orbit"], {"center": {"name": "Addanapp"}, "hubs": hubs}, {
+            "ink": "#0B1220", "muted": "#3A4457", "font": "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+            "pendingLabel": tp('Certificate pending'),
+            "onHub": lambda key: self._go_hub(key),
+            "onApp": lambda app, hub: self._open_row(app["key"]),
+        })
+
+    @handle("", "hide")
+    def form_hide(self, **event_args):
+        orbit = getattr(self, "_orbit", None)
+        if orbit is not None:
+            orbit.destroy()
+        self._orbit = None

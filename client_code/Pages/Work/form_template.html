@@ -4,8 +4,23 @@
   <section class="lp-hero" style="padding-bottom:72px" aria-labelledby="work-h">
     <div class="aa-wrap" style="position:relative;z-index:1">
       <h1 id="work-h" class="rv" style="max-width:900px" data-t>Products we've built, <em>shipped and still run.</em></h1>
-      <p class="sub rv d2" data-t>Working businesses, useful tools, learning apps, games, VR and mobile-first apps. Each one started as a request, went through the same scope, build, validate and accept loop, and is live today.</p>
+      <p class="sub rv d2" data-t>Courses, games, creative studios and business tools, in four homes. Each one started as a request, went through the same scope, build, validate and accept loop, and is live today.</p>
       <p class="sub rv d3" style="margin-top:10px" data-t>Open any project to see what we built, try it live or watch its one-minute film.</p>
+    </div>
+  </section>
+  <section class="lp-sec tight lp-alt hubs-sec" aria-labelledby="hubs-h">
+    <div class="aa-wrap">
+      <div class="lp-head rv">
+        <h2 id="hubs-h" data-t>Four homes for everything we build</h2>
+        <p class="lead" data-t>Our products grew past seventy, so each one now lives in one of four homes, grouped by what it helps people do. Every home has its own address, and Addanapp builds and runs them all.</p>
+      </div>
+      <div class="orbit-wrap rv"><canvas class="orbit" anvil:dom-node="orbit"></canvas><p class="orbit-hint" data-t>Drag to turn it. Click a home to see its products, or a product to open its details.</p></div>
+      <div class="lp-pillars hubs4">
+          <div class="p hub rv d0"><p class="hub-dom">yourupskill.com</p><h3>YourUpskill</h3><p class="hub-line" data-t>Learn a skill</p><p data-t>Courses and practice apps for work and life: product, AI, sales, investing, languages and more.</p><button type="button" class="aa-btn ghost hub-go" anvil:dom-node="hub_yourupskill"></button></div>
+          <div class="p hub rv d1"><p class="hub-dom">arvifun.com</p><h3>ArviFun</h3><p class="hub-line" data-t>Play, make and share</p><p data-t>Games, creative studios and apps for doing things together with friends and family.</p><button type="button" class="aa-btn ghost hub-go" anvil:dom-node="hub_arvifun"></button></div>
+          <div class="p hub rv d2"><p class="hub-dom">arvioffice.com</p><h3>ArviOffice</h3><p class="hub-line" data-t>Run a business</p><p data-t>Tools and customer systems for small businesses: bookings, HR, forms, monitoring, compliance and more.</p><button type="button" class="aa-btn ghost hub-go" anvil:dom-node="hub_arvioffice"></button></div>
+          <div class="p hub rv d3"><p class="hub-dom">arkvital.com</p><h3>Arkvital</h3><p class="hub-line" data-t>Ideas being tested</p><p data-t>Startup ideas still looking for their market, and tools built for one person's own projects.</p><button type="button" class="aa-btn ghost hub-go" anvil:dom-node="hub_arkvital"></button></div>
+      </div>
     </div>
   </section>
   <section class="lp-sec sp-sec" aria-labelledby="sp-h">
@@ -26,9 +41,9 @@
   </section>
   <section class="lp-sec" style="padding-top:24px">
     <div class="aa-wrap">
-      <div class="pf-index detailed" anvil:dom-node="index">
+      <div class="pf-index detailed" id="work-index" anvil:dom-node="index">
         <div class="pf-head"><h2 data-t>The full index</h2><span class="pf-count" anvil:dom-node="count"></span></div>
-        <div class="lp-filter" role="group" aria-label="Filter work by category" data-ta="aria-label"><anvil-component type="RepeatingPanel" name="filters" prop:item_template="Addanapp.Items.Pill" prop:role='["contents"]'></anvil-component></div>
+        <div class="lp-filter" role="group" aria-label="Filter work by home" data-ta="aria-label"><anvil-component type="RepeatingPanel" name="filters" prop:item_template="Addanapp.Items.Pill" prop:role='["contents"]'></anvil-component></div>
         <div class="pf-list"><anvil-component type="RepeatingPanel" name="groups" prop:item_template="Addanapp.Items.WorkGroup" prop:role='["contents"]'></anvil-component></div>
       </div>
     </div>

@@ -19,7 +19,7 @@ class SpotTile(SpotTileTemplate):
         state.set_attr(self.card, "style", "--n:%d" % self.item.get("n", 0))
         self.shot.project_key = p["key"]
         self.dom_nodes["num"].textContent = "%02d" % (self.item.get("i", 0) + 1)
-        self.dom_nodes["cat"].textContent = portfolio.CAT[p['cat']]
+        self.dom_nodes["cat"].textContent = portfolio.label(p)
         self.dom_nodes["name"].textContent = p['name']
         self.dom_nodes["hook"].textContent = portfolio.split_blurb(tp(p['blurb']))[0]
         self.tags.items = [{"text": tp(x)} for x in p['tags'][:3]]
@@ -32,7 +32,11 @@ class SpotTile(SpotTileTemplate):
         self.visit.visible = live
         if live:
             state.set_attr(self.visit, "href", portfolio.url(p))
-            state.set_attr(self.visit, "aria-label", tp("Visit {domain}", domain=p["domain"]))
+            state.set_attr(self.visit, "aria-label", tp("Visit {domain}", domain=p["domain"])
+                           + (" · " + tp('Certificate pending') if portfolio.pending(p) else ""))
+            if portfolio.pending(p):
+                state.set_attr(self.visit, "data-pending", tp('Certificate pending'))
+                state.set_attr(self.visit, "title", portfolio.PENDING_NOTE)
         i18n.apply(self)
         self.details_button.tooltip = tp('Show {name} in the full index', name=p['name'])
 

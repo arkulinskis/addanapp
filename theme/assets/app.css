@@ -1497,3 +1497,26 @@ input:not([type=checkbox]):not([type=radio]):focus-visible, textarea:focus-visib
   .mb-gap { display: none; }
 }
 .mb .pills .ic { margin-right: 6px; }
+
+/* Work page: the four homes (hubs) every product lives in, 2026-12-15 */
+.lp-pillars.hubs4 { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-bottom: 0; }
+.lp-pillars .p.hub { display: flex; flex-direction: column; }
+.lp-pillars .hub-dom { margin: 0 0 6px; font-size: .8rem; font-weight: 600; letter-spacing: .02em; color: var(--accent-d); }
+.lp-pillars .hub-line { margin: 0 0 8px; font-weight: 600; color: var(--ink); }
+.lp-pillars .hub-go { margin-top: 18px; align-self: flex-start; }
+@media (max-width: 1100px) { .lp-pillars.hubs4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .lp-pillars.hubs4 { grid-template-columns: 1fr; } }
+
+/* Addresses still waiting for their HTTPS certificate (portfolio.CERT_PENDING), 2026-12-15 */
+.pf-row .dm.pending::before { background: var(--amber); box-shadow: 0 0 0 3px rgba(217, 119, 6, .16); }
+.pf-row .dm.pending::after { content: attr(data-pending); padding: 1px 7px; border: 1px dashed currentColor; border-radius: 999px; color: var(--amber); font-size: .66rem; }
+.sp-acts [data-pending] { cursor: help; }
+.sp-acts [data-pending]::after { content: attr(data-pending); margin-left: 6px; padding: 1px 7px; border: 1px dashed var(--amber); border-radius: 999px; color: var(--amber); font-size: .66rem; font-weight: 600; }
+
+/* Work page: 3D portfolio navigator (theme/assets/orbit.js, master copy APP_MAKER/portfolio-orbit) */
+.orbit-wrap { margin: 0 0 28px; border: 1px solid var(--line); border-radius: 18px; background: radial-gradient(ellipse at 50% 45%, #fff 0%, var(--paper-2) 75%); }
+.orbit { display: block; width: 100%; height: clamp(360px, 50vw, 560px); cursor: grab; touch-action: pan-y; }
+.orbit:active { cursor: grabbing; }
+.orbit-hint { margin: 0; padding: 0 14px 14px; text-align: center; font-size: .8rem; color: var(--faint); }
+.pf-visit[data-pending] { flex-wrap: wrap; max-width: 100%; cursor: help; }
+.pf-visit[data-pending]::after { content: attr(data-pending); flex-basis: 100%; margin-top: 4px; padding: 1px 7px; border: 1px dashed var(--amber); border-radius: 999px; color: var(--amber); font-size: .66rem; font-weight: 600; text-align: center; }
