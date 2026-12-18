@@ -191,7 +191,7 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['VR', 'Fitness', 'Game'], 'color': '#2F6D3A', 'bg': '#F6ECD6', 'art': 'snacks',
   },
   {
-    'key': 'walltracer', 'name': 'WallTracer', 'domain': 'walltracer.anvil.app', 'cat': 'vr',
+    'key': 'walltracer', 'name': 'WallTracer', 'domain': 'walltracer.arvifun.com', 'cat': 'vr',
     'blurb': 'A virtual projector for tracing pictures onto real walls. Pin a picture to your wall at its true size in a Meta Quest headset, lock it in place and trace it with a pencil, then pinch your free hand to hide it and check your lines.',
     'built': ['Passthrough placing with hit-testing and saved anchors', 'Picture editor with line, outline and tone looks, real size and a grid',
               'Stencil library, lettering maker and a showcase of finished walls'],
@@ -238,49 +238,49 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['Marketplace', 'Multi-tenant', 'Booking'], 'color': '#5E8263', 'bg': '#F6F1E9', 'art': 'shot',
   },
   {
-    'key': 'autoagile', 'name': 'AutoAgile', 'domain': 'autoagile.anvil.app', 'cat': 'business',
+    'key': 'autoagile', 'name': 'AutoAgile', 'domain': 'autoagile.arvioffice.com', 'cat': 'business',
     'blurb': 'An agile board for crews of people and AI developers. Teams start in Kanban and unlock sprints, forecasts and a roadmap as their data matures, while AI agents pull, claim and hand in cards through an API for human review.',
     'built': ['Kanban, sprints, forecasts and a year roadmap', 'Agent API: pull, claim, log and hand in for review', 'Complexity-gate estimates, D3 reports and Jira import'],
     'tags': ['SaaS', 'AI agents', 'Productivity'], 'color': '#0C061B', 'bg': '#EEEBE0', 'art': 'shot',
   },
   {
-    'key': 'goodlandlord', 'name': 'Good Landlord', 'domain': 'good-landlord.anvil.app', 'cat': 'business',
+    'key': 'goodlandlord', 'name': 'Good Landlord', 'domain': 'goodlandlord.arvioffice.com', 'cat': 'business',
     'blurb': 'Rental numbers and fair tenant records for small landlords. Track rent and every claimable expense, see cash flow, equity and long-term profit, and give each tenant a private, tamper-evident log of messages and repairs.',
     'built': ['Rent, expenses, mortgage and equity per property', 'Profit if sold today or in 20 years', 'Tamper-evident tenant record of messages and repairs'],
     'tags': ['SaaS', 'Finance', 'Property'], 'color': '#B4502A', 'bg': '#FBF4EA', 'art': 'shot',
   },
   {
-    'key': 'servicerequest', 'name': 'Service Request', 'domain': 'service-request.anvil.app', 'cat': 'business',
+    'key': 'servicerequest', 'name': 'Service Request', 'domain': 'servicerequest.arkvital.com', 'cat': 'business',
     'blurb': 'A neighbourhood bounty board for small paid jobs. Post leaves, snow, junk or moving from $20, pick an offer from someone nearby, get photo proof, and pay them directly with an optional quality bonus.',
     'built': ['Bounty map with 40 kinds of jobs', 'Offers, photo proof and a quality checklist', 'Direct cash or Interac e-Transfer, plus a quality bonus'],
     'tags': ['Marketplace', 'Maps', 'Two-sided'], 'color': '#C2410C', 'bg': '#F4F2EC', 'art': 'shot',
   },
   {
-    'key': 'betterthanmarketplace', 'name': 'Better Than Marketplace', 'domain': 'bettermart.anvil.app', 'cat': 'business',
+    'key': 'betterthanmarketplace', 'name': 'Better Than Marketplace', 'domain': 'marketplace.arkvital.com', 'cat': 'business',
     'blurb': "Sell what you don't need in thirty seconds. Snap a photo, give it a name, and it's listed for neighbours nearby: no categories, no forms and no fees, with chat, saved items and reserved or sold in one tap.",
     'built': ['Photo-first listing in about 30 seconds', 'Items sorted by distance from you', 'Buyer and seller chat, favourites and reserved or sold'],
     'tags': ['Marketplace', 'Mobile-first', 'Maps'], 'color': '#FF5A36', 'bg': '#FFF7EC', 'art': 'shot',
   },
   {
-    'key': 'hrplatform', 'name': 'HR Platform', 'domain': 'hr-platform.anvil.app', 'cat': 'business',
+    'key': 'hrplatform', 'name': 'HR Platform', 'domain': 'hr.arvioffice.com', 'cat': 'business',
     'blurb': 'An HR workspace for companies of 5 to 500 people. Employee records with effective-dated history, an org chart that draws itself, time off, hiring with a public careers page, onboarding and offboarding, reviews, goals, kudos, anonymous eNPS, policies and payroll-ready reports, with one-click full export.',
     'built': ['HR admin, manager and employee views of one record per person', 'Hiring pipeline with a public careers page', 'Reviews, goals, kudos and anonymous eNPS'],
     'tags': ['SaaS', 'HR', 'Role-based access'], 'color': '#2F6B4F', 'bg': '#F6F5F1', 'art': 'shot',
   },
   {
-    'key': 'sheetsmith', 'name': 'Sheetsmith', 'domain': 'sheetsmith.anvil.app', 'cat': 'tools',
+    'key': 'sheetsmith', 'name': 'Sheetsmith', 'domain': 'sheetsmith.arvioffice.com', 'cat': 'tools',
     'blurb': 'Turns an Excel workbook into a web app. Upload the file with its tables, formulas, validation rules and VBA macros, adjust the app in a studio, and download a one-file Python server the whole office can share over Wi-Fi.',
     'built': ['Formula engine and VBA runtime written from scratch', 'Studio with a live preview of the generated app', 'One-file Python server for the local network, no cloud needed'],
     'tags': ['Code generator', 'Spreadsheets', 'Automation'], 'color': '#1D7A4F', 'bg': '#F3F5F0', 'art': 'shot',
   },
   {
-    'key': 'reelstuber', 'name': 'Reelstuber', 'domain': 'reelstuber.anvil.app', 'cat': 'tools',
+    'key': 'reelstuber', 'name': 'Reelstuber', 'domain': 'reelstuber.arvifun.com', 'cat': 'tools',
     'blurb': 'One long video in, a week of reels out. Reelstuber finds the best moments, reframes them to 9:16, adds word-by-word captions and exports MP4s, all inside the browser, so the video is never uploaded.',
     'built': ['Moment finder that listens for peaks, pauses and scene changes', 'On-device speech-to-text captions with Whisper', 'Canvas editor and MP4 export, with nothing uploaded'],
     'tags': ['Video', 'On-device AI', 'Creative tools'], 'color': '#FF3D8B', 'bg': '#FFF7EC', 'art': 'shot',
   },
   {
-    'key': 'videoblogbuddy', 'name': 'VideoBlog Buddy', 'domain': 'videoblog-buddy.anvil.app', 'cat': 'tools',
+    'key': 'videoblogbuddy', 'name': 'VideoBlog Buddy', 'domain': 'videoblog.arvifun.com', 'cat': 'tools',
     'blurb': 'Record, edit and publish videos about what you build. Capture your screen and camera, trim pauses, zoom on clicks, add captions and music, then get a thumbnail, chapters and a direct YouTube upload, while recordings stay on your computer.',
     'built': ['Screen and camera recorder in the browser', 'Editor with pause removal, click zooms, captions and vertical layouts', 'Thumbnail, chapters, tags and direct YouTube upload'],
     'tags': ['Video', 'Creative tools', 'YouTube'], 'color': '#CC181E', 'bg': '#F1F1F1', 'art': 'shot',
@@ -292,13 +292,13 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['Creative tools', 'Game', 'No-code'], 'color': '#FF4F8B', 'bg': '#FFF5F8', 'art': 'shot',
   },
   {
-    'key': 'fillfox', 'name': 'Fillfox', 'domain': 'fillfox.anvil.app', 'cat': 'tools',
+    'key': 'fillfox', 'name': 'Fillfox', 'domain': 'fillfox.arvioffice.com', 'cat': 'tools',
     'blurb': 'A free form builder you write like a document. Share one link or embed it, and see every answer plus exactly where people stopped, with logic, quizzes, signatures and teammates included at no cost.',
     'built': ['Document-style form editor with logic and quizzes', 'Drop-off by question and unfinished answers', 'Embeds, teammates, auto-deletion and answer copies by email'],
     'tags': ['Forms', 'Analytics', 'Productivity'], 'color': '#FF4F1F', 'bg': '#FFFFFF', 'art': 'shot',
   },
   {
-    'key': 'hookline', 'name': 'Hookline', 'domain': 'hookline.anvil.app', 'cat': 'tools',
+    'key': 'hookline', 'name': 'Hookline', 'domain': 'hookline.arvifun.com', 'cat': 'tools',
     'blurb': 'A free LinkedIn writing studio. Write in your own voice, get the hook past the see-more fold, plan a calm posting rhythm and learn from your own analytics, with optional AI on your own key.',
     'built': ['Hook checker for the see-more fold', 'Calendar and posting through the official API', 'Analytics from your export, plus optional bring-your-own-key AI'],
     'tags': ['Marketing', 'Social', 'AI'], 'color': '#C9A227', 'bg': '#F5F7FA', 'art': 'shot',
@@ -310,19 +310,19 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['Marketing', 'Prompt playbooks', 'Small business'], 'color': '#C93A20', 'bg': '#F6F1E7', 'art': 'shot',
   },
   {
-    'key': 'favesbuddy', 'name': 'Faves Buddy', 'domain': 'faves-buddy.anvil.app', 'cat': 'tools',
+    'key': 'favesbuddy', 'name': 'Faves Buddy', 'domain': 'favesbuddy.arkvital.com', 'cat': 'tools',
     'blurb': "One home for the tabs, pins and screenshots you mean to come back to. Faves Buddy sorts them for you without AI, puts places on a map with what's open now, and finds more you will love.",
     'built': ['Rule-based sorting with a small learner, no AI', 'Map of saved places with open now', 'Chrome extension, phone share target and shareable lists'],
     'tags': ['Productivity', 'Maps', 'Browser extension'], 'color': '#5B5BF0', 'bg': '#F3F5FA', 'art': 'shot',
   },
   {
-    'key': 'perfectcast', 'name': 'PerfectCast', 'domain': 'perfectcast.anvil.app', 'cat': 'tools',
+    'key': 'perfectcast', 'name': 'PerfectCast', 'domain': 'perfectcast.arvifun.com', 'cat': 'tools',
     'blurb': "Fan-casting for romantasy readers. Every new book is listed with its characters, tropes and spice level; fans build celebrity collages for each role, swoon over each other's picks, and every character shows the fandom's favourite.",
     'built': ['Book pages with characters, tropes and spice levels', 'Collage maker for dream casts', 'Swoons, comments and a fandom pick for every character'],
     'tags': ['Community', 'Books', 'Social'], 'color': '#C026D3', 'bg': '#FBF2F6', 'art': 'shot',
   },
   {
-    'key': 'makeyourownclothes', 'name': 'Make Your Own Clothes', 'domain': 'make-my-clothes.anvil.app', 'cat': 'tools',
+    'key': 'makeyourownclothes', 'name': 'Make Your Own Clothes', 'domain': 'clothes.arvifun.com', 'cat': 'tools',
     'blurb': "A tailor's shop for making your own clothes. It drafts real sewing patterns from your measurements, lets you redraw them, sews the pieces in 3D on a mannequin your size and writes a step-by-step making book.",
     'built': ['Made-to-measure pattern drafting and a redraw table', '3D cloth simulation on a mannequin built from your measurements', 'Fabric guide and a step-by-step making book'],
     'tags': ['3D', 'DIY', 'Simulations'], 'color': '#1F4D3A', 'bg': '#F3EEE3', 'art': 'shot',
@@ -364,7 +364,7 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['Fitness', 'Animation', 'Wellness'], 'color': '#2E6A44', 'bg': '#F2F0E4', 'art': 'shot',
   },
   {
-    'key': 'brainmechanic', 'name': 'Brain Mechanic', 'domain': 'brain-mechanic.anvil.app', 'cat': 'learn',
+    'key': 'brainmechanic', 'name': 'Brain Mechanic', 'domain': 'brainmechanic.arkvital.com', 'cat': 'learn',
     'blurb': "An owner's manual for the mind, written like a car repair guide. Look up what you're going through in plain words, run free self-checks, and explore how upbringing wires people, with 41 tools to work on it. For reflection, not medical advice.",
     'built': ['Plain-words lookups and warning-light checklists', 'Four published screeners and clearly labelled pattern checks', 'Toolbox of 41 techniques with live breathing pacers'],
     'tags': ['Wellness', 'Reference', 'Self-checks'], 'color': '#A8792F', 'bg': '#F2EADC', 'art': 'shot',
@@ -395,7 +395,7 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['Creative tools', 'Web Audio', 'Voice'], 'color': '#C40E54', 'bg': '#FBEFF3', 'art': 'shot',
   },
   {
-    'key': 'carchoice', 'name': 'CarChoice', 'domain': 'carchoice.anvil.app', 'cat': 'tools',
+    'key': 'carchoice', 'name': 'CarChoice', 'domain': 'carchoice.arkvital.com', 'cat': 'tools',
     'blurb': 'Hundreds of cars narrowed down to your five. Filter 268 models from 52 brands by price, power, range, cargo, seats and towing, compare a shortlist side by side, then search the marketplaces and check whether a listing is priced fairly.',
     'built': ['268 models in one sortable table with 44 filters', 'A shortlist of five, compared side by side', 'Marketplace searches in six regions with a fair-price check'],
     'tags': ['Reference', 'Analytics', 'No account needed'], 'color': '#1F5F8B', 'bg': '#F4F5F2', 'art': 'shot',
@@ -431,7 +431,7 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['EdTech', 'AI', 'Certification'], 'color': '#0B6E5B', 'bg': '#F6F7F9', 'art': 'shot',
   },
   {
-    'key': 'mlshowcase', 'name': 'ML Showcase', 'domain': 'mlshowcase.anvil.app', 'cat': 'learn',
+    'key': 'mlshowcase', 'name': 'ML Showcase', 'domain': 'ml.arvioffice.com', 'cat': 'learn',
     'blurb': 'A museum of what machine learning can take off your hands. 52 working exhibits in 10 halls run right in the page on a saved sample, your camera, microphone and photos, or your own Claude key: face tracking, private transcripts, voices, background removal, receipt reading, meaning search and agents, each with install steps and a starter script.',
     'built': ['52 exhibits in 10 halls, each with a saved sample run', 'Camera, voice and photo models running in the browser', 'Install steps, starter scripts and five guided tours'],
     'tags': ['Machine learning', 'In the browser', 'No account needed'], 'color': '#0F6A55', 'bg': '#F3F5F4', 'art': 'shot',
@@ -479,7 +479,7 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['SaaS', 'Compliance', 'Role-based access'], 'color': '#1F6B55', 'bg': '#121614', 'art': 'shot',
   },
   {
-    'key': 'happentown', 'name': 'HappenTown', 'domain': 'happentown.anvil.app', 'cat': 'business',
+    'key': 'happentown', 'name': 'HappenTown', 'domain': 'happentown.arkvital.com', 'cat': 'business',
     'blurb': 'Someone finally reads every page the city publishes. HappenTown reads Montréal and Riga council minutes, permit registers, zoning changes and public notices, files each item on a map with its original sentence highlighted, and stamps the ones that reach your street, restaurant, building or hotel: Affects you, Worth a look or For the record. The record, the map and the hearings calendar are open to everyone, and letters to the clerk come ready in English, French or Latvian.',
     'built': ['Watches on any address with a circle from 150 m to 2 km', 'The original French or Latvian sentence highlighted on its page', "A clerk's desk where an AI reader drafts the findings"],
     'tags': ['Civic tech', 'Maps', 'AI'], 'color': '#D1AA55', 'bg': '#14110E', 'art': 'shot',
@@ -1760,15 +1760,7 @@ def art(p):
 # Addresses still waiting for their HTTPS certificate (APP_MAKER/cert_pending.json, made by dns/certs_pending.py on
 # 2026-12-15). Shown as "Certificate pending" so visitors know why the link doesn't open yet. Refresh this set when
 # certificates arrive.
-CERT_PENDING = {
-  'aiexpert.yourupskill.com', 'appclearstone.com', 'arvibook.com', 'arvifun.com',
-  'arvioffice.com', 'businessbuddy.yourupskill.com', 'cafguide.yourupskill.com', 'campfire.arvifun.com',
-  'cityfuntime.arvifun.com', 'csuitecoach.yourupskill.com', 'dealcraft.yourupskill.com', 'humbeat.arvifun.com',
-  'imgnovella.arvifun.com', 'jevbuddy.yourupskill.com', 'mafiacamp.arvifun.com', 'marguru.yourupskill.com',
-  'masterinvestor.yourupskill.com', 'mrbigstage.yourupskill.com', 'osinty.yourupskill.com', 'photohunt.arvifun.com',
-  'powerpipes.yourupskill.com', 'productexpert.yourupskill.com', 'qamastery.yourupskill.com', 'salesobjections.yourupskill.com',
-  'snackpuncher.arvifun.com', 'taichiplease.arvifun.com', 'vrtotoon.arvifun.com', 'yourupskill.com',
-}
+CERT_PENDING = set()  # every address has its certificate (2026-12-18); refill from APP_MAKER/cert_pending.json
 PENDING_NOTE = tp('This new address is waiting for its security certificate. It should open within a few days.')
 
 

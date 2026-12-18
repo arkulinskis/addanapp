@@ -1135,7 +1135,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "AutoAgile",
-          "url": "https://autoagile.anvil.app",
+          "url": "https://autoagile.arvioffice.com",
           "description": "An agile board for crews of people and AI developers. Teams start in Kanban and unlock sprints, forecasts and a roadmap as their data matures, while AI agents pull, claim and hand in cards through an API for human review.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1161,7 +1161,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Good Landlord",
-          "url": "https://good-landlord.anvil.app",
+          "url": "https://goodlandlord.arvioffice.com",
           "description": "Rental numbers and fair tenant records for small landlords. Track rent and every claimable expense, see cash flow, equity and long-term profit, and give each tenant a private, tamper-evident log of messages and repairs.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1187,7 +1187,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Service Request",
-          "url": "https://service-request.anvil.app",
+          "url": "https://servicerequest.arkvital.com",
           "description": "A neighbourhood bounty board for small paid jobs. Post leaves, snow, junk or moving from $20, pick an offer from someone nearby, get photo proof, and pay them directly with an optional quality bonus.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1213,7 +1213,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Better Than Marketplace",
-          "url": "https://bettermart.anvil.app",
+          "url": "https://marketplace.arkvital.com",
           "description": "Sell what you don't need in thirty seconds. Snap a photo, give it a name, and it's listed for neighbours nearby: no categories, no forms and no fees, with chat, saved items and reserved or sold in one tap.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1239,7 +1239,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "HR Platform",
-          "url": "https://hr-platform.anvil.app",
+          "url": "https://hr.arvioffice.com",
           "description": "An HR workspace for companies of 5 to 500 people. Employee records with effective-dated history, an org chart that draws itself, time off, hiring with a public careers page, onboarding and offboarding, reviews, goals, kudos, anonymous eNPS, policies and payroll-ready reports, with one-click full export.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1281,7 +1281,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "HappenTown",
-          "url": "https://happentown.anvil.app",
+          "url": "https://happentown.arkvital.com",
           "description": "Someone finally reads every page the city publishes. HappenTown reads Montréal and Riga council minutes, permit registers, zoning changes and public notices, files each item on a map with its original sentence highlighted, and stamps the ones that reach your street, restaurant, building or hotel: Affects you, Worth a look or For the record. The record, the map and the hearings calendar are open to everyone, and letters to the clerk come ready in English, French or Latvian.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1443,7 +1443,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Sheetsmith",
-          "url": "https://sheetsmith.anvil.app",
+          "url": "https://sheetsmith.arvioffice.com",
           "description": "Turns an Excel workbook into a web app. Upload the file with its tables, formulas, validation rules and VBA macros, adjust the app in a studio, and download a one-file Python server the whole office can share over Wi-Fi.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1469,7 +1469,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Reelstuber",
-          "url": "https://reelstuber.anvil.app",
+          "url": "https://reelstuber.arvifun.com",
           "description": "One long video in, a week of reels out. Reelstuber finds the best moments, reframes them to 9:16, adds word-by-word captions and exports MP4s, all inside the browser, so the video is never uploaded.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1495,7 +1495,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "VideoBlog Buddy",
-          "url": "https://videoblog-buddy.anvil.app",
+          "url": "https://videoblog.arvifun.com",
           "description": "Record, edit and publish videos about what you build. Capture your screen and camera, trim pauses, zoom on clicks, add captions and music, then get a thumbnail, chapters and a direct YouTube upload, while recordings stay on your computer.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1547,7 +1547,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Fillfox",
-          "url": "https://fillfox.anvil.app",
+          "url": "https://fillfox.arvioffice.com",
           "description": "A free form builder you write like a document. Share one link or embed it, and see every answer plus exactly where people stopped, with logic, quizzes, signatures and teammates included at no cost.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1573,7 +1573,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Hookline",
-          "url": "https://hookline.anvil.app",
+          "url": "https://hookline.arvifun.com",
           "description": "A free LinkedIn writing studio. Write in your own voice, get the hook past the see-more fold, plan a calm posting rhythm and learn from your own analytics, with optional AI on your own key.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1625,7 +1625,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Faves Buddy",
-          "url": "https://faves-buddy.anvil.app",
+          "url": "https://favesbuddy.arkvital.com",
           "description": "One home for the tabs, pins and screenshots you mean to come back to. Faves Buddy sorts them for you without AI, puts places on a map with what's open now, and finds more you will love.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1651,7 +1651,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "PerfectCast",
-          "url": "https://perfectcast.anvil.app",
+          "url": "https://perfectcast.arvifun.com",
           "description": "Fan-casting for romantasy readers. Every new book is listed with its characters, tropes and spice level; fans build celebrity collages for each role, swoon over each other's picks, and every character shows the fandom's favourite.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1677,7 +1677,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Make Your Own Clothes",
-          "url": "https://make-my-clothes.anvil.app",
+          "url": "https://clothes.arvifun.com",
           "description": "A tailor's shop for making your own clothes. It drafts real sewing patterns from your measurements, lets you redraw them, sews the pieces in 3D on a mannequin your size and writes a step-by-step making book.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1771,7 +1771,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "CarChoice",
-          "url": "https://carchoice.anvil.app",
+          "url": "https://carchoice.arkvital.com",
           "description": "Hundreds of cars narrowed down to your five. Filter 268 models from 52 brands by price, power, range, cargo, seats and towing, compare a shortlist side by side, then search the marketplaces and check whether a listing is priced fairly.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1917,7 +1917,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "Brain Mechanic",
-          "url": "https://brain-mechanic.anvil.app",
+          "url": "https://brainmechanic.arkvital.com",
           "description": "An owner's manual for the mind, written like a car repair guide. Look up what you're going through in plain words, run free self-checks, and explore how upbringing wires people, with 41 tools to work on it. For reflection, not medical advice.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -1995,7 +1995,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "ML Showcase",
-          "url": "https://mlshowcase.anvil.app",
+          "url": "https://ml.arvioffice.com",
           "description": "A museum of what machine learning can take off your hands. 52 working exhibits in 10 halls run right in the page on a saved sample, your camera, microphone and photos, or your own Claude key: face tracking, private transcripts, voices, background removal, receipt reading, meaning search and agents, each with install steps and a starter script.",
           "creator": {
            "@id": "https://addanapp.com/#org"
@@ -2403,7 +2403,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "WallTracer",
-          "url": "https://walltracer.anvil.app",
+          "url": "https://walltracer.arvifun.com",
           "description": "A virtual projector for tracing pictures onto real walls. Pin a picture to your wall at its true size in a Meta Quest headset, lock it in place and trace it with a pencil, then pinch your free hand to hide it and check your lines.",
           "creator": {
            "@id": "https://addanapp.com/#org"
