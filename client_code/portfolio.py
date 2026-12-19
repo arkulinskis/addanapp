@@ -24,7 +24,7 @@ HUBS = [
 OTHER = ('other', tp('Other work'))  # websites and early apps that are not in a hub
 SECTIONS = [  # (hub, section label, project keys in order)
   ('yourupskill', tp('Courses'), ['csuitecoach', 'aiexpert', 'productexpert', 'qamastery', 'masterinvestor', 'osinty',
-                                   'dealcraft', 'salesobjections', 'marguru', 'businessbuddy', 'mrbigstage', 'jevbuddy',
+                                   'dealcraft', 'innovationlead', 'salesobjections', 'marguru', 'businessbuddy', 'mrbigstage', 'jevbuddy',
                                    'powerpipes', 'parapeet', 'sayback', 'topameal']),
   ('arvifun', tp('Games'), ['cityfuntime', 'mafiacamp', 'photohunt', 'snackpuncher', 'humbeat', 'vrtotoon', 'imgnovella',
                             'campfire', 'taichiplease', 'busybun', 'doremiroad', 'quickybricks', 'poundfighter', 'subsudo',
@@ -453,6 +453,12 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'blurb': 'Free business development training for founders, reps and consultants. Eight programs go from finding the right clients and cold outreach to discovery, negotiation, contracts, partnerships and market expansion, with 288 drills, labs and verifiable certificates.',
     'built': ['Eight programs, 32 modules and 288 drills', 'Labs for pipeline math, market sizing and negotiation', '24 sourced case files on deals, alliances and expansions'],
     'tags': ['EdTech', 'Business development', 'Certification'], 'color': '#0B6E6E', 'bg': '#F2F6F6', 'art': 'shot',
+  },
+  {
+    'key': 'innovationlead', 'name': 'Innovation Lead', 'domain': 'innovation.yourupskill.com', 'cat': 'learn',
+    'blurb': 'Free training for strategy and innovation leads, pre-sales consultants and forward-deployed engineers at AI, data and software firms. Two separate classes, English and Québec French, each with eight programs on enterprise deals and RFPs, business cases, AI hype versus impact, data, modernization and executive workshops, plus a five-question gap quiz, labs and verifiable certificates.',
+    'built': ['Two classes, English and Québec French, written separately', 'Five-question checks that tell you which programs to skip', 'Labs for ROI, RFP bid scoring and AI use-case triage'],
+    'tags': ['EdTech', 'Consulting', 'Certification'], 'color': '#26241F', 'bg': '#F2F1EE', 'art': 'shot',
   },
   {
     'key': 'salesobjections', 'name': 'Sales Objections Trainer', 'domain': 'salesobjections.yourupskill.com', 'cat': 'learn',
