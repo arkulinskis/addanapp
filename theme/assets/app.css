@@ -783,6 +783,10 @@ html[lang="fr"] h1, html[lang="lv"] h1 { font-size: clamp(2.4rem, 5.8vw, 4.6rem)
 .yt-cover:focus-visible { outline: 3px solid #9DB2FF; outline-offset: -3px; }
 .yt-len { position: absolute; right: 12px; bottom: 12px; background: rgba(0, 0, 0, .78); color: #fff; font: 600 .78rem var(--font-m); padding: 3px 7px; border-radius: 5px; }
 .yt-note { font-size: .8rem; color: #8F9BB4; margin: 12px 2px 0; }
+.yt-howto .yt-frame { margin: 22px 0 0; }
+.yt-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 14px 2px 0; font-size: .86rem; }
+.yt-links a { color: #9DB2FF; font-weight: 600; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; transition: text-decoration-color .15s; }
+.yt-links a:hover, .yt-links a:focus-visible { text-decoration-color: currentColor; }
 @media (max-width: 900px) { .lp-yt .yt-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; } }
 @media (max-width: 640px) { .yt-frame { border-radius: 14px; } .yt-play :is(svg, .ic) { width: 56px; height: 40px; } }
 

@@ -200,12 +200,19 @@
         </div>
         <div class="yt-player rv d2">
           <div anvil:dom-node="yt_frame" class="yt-frame">
-            <button type="button" aria-label="Play the Addanapp film" data-ta="aria-label" anvil:on-dom:click="self.play_click" class="yt-cover">
+            <button type="button" aria-label="Play the Addanapp film" data-ta="aria-label" anvil:dom-node="yt_cover" anvil:on-dom:click="self.play_click" class="yt-cover">
               <img alt="" loading="lazy" decoding="async" width="960" height="540" anvil:name="yt_cover_img" />
               <span aria-hidden="true" class="yt-play"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6c5.2 1.4 26.5 1.4 26.5 1.4s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#FF0033"></path><path d="M45 24 27 14v20z" fill="#fff"></path></svg></span>
               <span anvil:dom-node="yt_len" class="yt-len"></span>
             </button>
           </div>
+          <div anvil:dom-node="howto_frame" class="yt-howto">
+            <button type="button" aria-label="Play the step-by-step how-to" data-ta="aria-label" anvil:dom-node="howto_cover" anvil:on-dom:click="self.howto_click" class="yt-more">
+              <span class="yt-thumb"><img src="_/theme/yt-addanapp-howto.jpg" alt="" loading="lazy" decoding="async" width="320" height="180" /><span anvil:dom-node="howto_len" class="yt-len"></span></span>
+              <span class="yt-more-t"><span data-t class="k">Step-by-step how-to</span><b data-t>How to work with Addanapp</b><x-t data-t>The free call, a ballpark price and your client workspace, shown step by step on the real site.</x-t></span>
+            </button>
+          </div>
+          <p class="yt-links"><a anvil:dom-node="film_link" target="_blank" rel="noopener"><x-t data-t>Quick tour on YouTube</x-t> <span class="arr">&#8599;</span></a><a anvil:dom-node="howto_link" target="_blank" rel="noopener"><x-t data-t>Step-by-step how-to on YouTube</x-t> <span class="arr">&#8599;</span></a></p>
           <p data-t class="yt-note">The video loads from YouTube when you press play.</p>
           <div class="aa-langs"><span data-t class="lbl">Other languages:</span>
             <anvil-component type="RepeatingPanel" name="film_langs" prop:item_template="Addanapp.Items.LangLink" prop:role='["contents"]'></anvil-component>

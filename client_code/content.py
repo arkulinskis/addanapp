@@ -17,6 +17,8 @@ YT_FILMS = {  # lang: (video id, length, cover in theme/assets)
   'lv': ('yzDUcUaH2q0', '1:24', 'yt-addanapp-lv.jpg'),
 }
 YT_FILM, YT_FILM_LENGTH, YT_COVER = YT_FILMS.get(i18n.lang, YT_FILMS['en'])
+# The step-by-step how-to (APP_MAKER/app-howto/addanapp-howto.json), English only, under the film.
+YT_HOWTO, YT_HOWTO_LENGTH = '31tdG3RXVrw', '4:52'
 # A second film shows another kind of work: Parapeet, a live 2023 app we rebuilt (before/after, English only).
 YT_REBUILD, YT_REBUILD_LENGTH, YT_REBUILD_COVER = 'FW-j_xL_DWo', '1:29', 'yt-parapeet.jpg'
 

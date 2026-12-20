@@ -45,6 +45,14 @@ class Landing(LandingTemplate):
         faq_link = ('<a href="%s" target="_blank" rel="noopener">%s <span class="arr">&#8599;</span></a>'
                     % (FAQ_FILM, i18n.t("Parapeet’s before-and-after film")))
         i18n.apply(self, products=len(portfolio.PROJECTS), faq_link=faq_link)
+        # film + how-to: links, and play labels with each video's length (after apply, which sets the plain labels)
+        self.dom_nodes["howto_len"].textContent = content.YT_HOWTO_LENGTH
+        self.dom_nodes["film_link"].setAttribute("href", 'https://www.youtube.com/watch?v=' + content.YT_FILM)
+        self.dom_nodes["howto_link"].setAttribute("href", 'https://www.youtube.com/watch?v=' + content.YT_HOWTO)
+        self.dom_nodes["yt_cover"].setAttribute(
+            "aria-label", tp('Play the Addanapp film') + ' (' + content.YT_FILM_LENGTH + ')')
+        self.dom_nodes["howto_cover"].setAttribute(
+            "aria-label", tp('Play the step-by-step how-to') + ' (' + content.YT_HOWTO_LENGTH + ')')
         self.lead_send.text = tp('Request my call') + ' →'
         for box, auto in ((self.lead_name, "name"), (self.lead_email, "email"), (self.lead_company, "organization")):
             state.set_control_attr(box, "autocomplete", auto)
@@ -67,6 +75,14 @@ class Landing(LandingTemplate):
     def play_click(self, event):
         window.aa.playFilm(self.dom_nodes["yt_frame"], content.YT_FILM,
                            tp('Addanapp: apps built at AI speed, signed off by senior engineers'))
+
+    def howto_click(self, event):
+        box = self.dom_nodes["howto_frame"]
+        frame = window.document.createElement('div')
+        frame.className = 'yt-frame'
+        box.innerHTML = ''
+        box.appendChild(frame)
+        window.aa.playFilm(frame, content.YT_HOWTO, tp('How to work with Addanapp'))
 
     def rebuild_click(self, event):
         self.yt_more.visible = False
