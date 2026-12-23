@@ -35,6 +35,7 @@ class ApHealth(ApHealthTemplate):
         self.queue: list = []
         self.batch = 8
         self.total = 0
+        self.show_hidden = False
         res = ui.call("health_list")
         if res is not ui.FAIL:
             self.apps, self.batch = res["apps"], res.get("batch") or 8
@@ -94,9 +95,11 @@ class ApHealth(ApHealthTemplate):
         reporting = sum(1 for a in self.apps if a.get("status") == "ok")
         self.tiles.items = [
             {"k": "Apps reporting", "v": "%d / %d" % (reporting, len(self.apps)), "d": "answering with their report"},
-            {"k": "Users", "v": _n(self._sum("users")), "d": "accounts in every app"},
-            {"k": "Active, 7 days", "v": _n(self._sum("active_7d")), "d": "people seen this week"},
-            {"k": "Sign-ups, 30 days", "v": _n(self._sum("signups_30d")), "d": "new accounts"},
+            {"k": "Real users", "v": _n(self._sum("real")), "d": "without demo, test and admin accounts"},
+            {"k": "Real users, 7 days", "v": _n(self._sum("real_active_7d")), "d": "came by this week"},
+            {"k": "New, 30 days", "v": _n(self._sum("real_new_30d")), "d": "real people who signed up"},
+            {"k": "Visits, 7 days", "v": _n(self._sum("visits_7d")), "d": "signed up or not"},
+            {"k": "All accounts", "v": _n(self._sum("users")), "d": "admin and test accounts too"},
             {"k": "Database rows", "v": _n(self._sum("rows")), "d": "count towards the Anvil plan"},
             {"k": "Errors, 24 hours", "v": _n(self._sum("errors_24h")), "d": "uncaught, reported by browsers"},
         ]
@@ -104,6 +107,8 @@ class ApHealth(ApHealthTemplate):
         self._bars(self.row_bars, "rows", "%s\n%s rows\n%s tables", "tables")
         errs = self._bars(self.error_bars, "errors_7d", "%s\n%s errors in 7 days\n%s sessions affected", "error_sessions_7d")
         self.dom_nodes["no_errors"].hidden = errs > 0
+        self.dom_nodes["no_visits"].hidden = self._bars(self.visit_bars, "visits_30d", "%s\n%s visits in 30 days\n%s in 7 days", "visits_7d") > 0
+        self._real()
         self._attention()
         self._table()
         self._chart()
@@ -119,19 +124,68 @@ class ApHealth(ApHealthTemplate):
         return len(rows)
 
     def _chart(self):
+        self._days(self.dom_nodes["signups_chart"], "signups_by_day", "sign-ups")
+        self._days(self.dom_nodes["visits_chart"], "visits_by_day", "visits")
+
+    def _days(self, node, field, word):
         js = apps_data.js()
-        if not js or not self.dom_nodes["signups_chart"].isConnected:
+        if not js or not node.isConnected:
             return
         today = datetime.date.today()
         days = [(today - datetime.timedelta(days=29 - i)).isoformat() for i in range(30)]
         tot = {d: 0 for d in days}
         for a in self._ok():
-            for d, n in (a["summary"].get("signups_by_day") or {}).items():
+            for d, n in (a["summary"].get(field) or {}).items():
                 if d in tot and isinstance(n, (int, float)):
                     tot[d] += n
-        js.chart(self.dom_nodes["signups_chart"],
-                 [{"x": apps_fmt.day_label(d), "y": tot[d], "tip": "%s\n%s sign-ups" % (apps_fmt.day_label(d), _n(tot[d]))}
+        js.chart(node,
+                 [{"x": apps_fmt.day_label(d), "y": tot[d], "tip": "%s\n%s %s" % (apps_fmt.day_label(d), _n(tot[d]), word)}
                   for d in days], 'bars', 'var(--ap-s1)')
+
+    # ---------------------------------------------------------------- real users
+    @handle("hidden_button", "click")
+    def hidden_button_click(self, **event_args):
+        self.show_hidden = not self.show_hidden
+        self._real()
+
+    def _mark(self, account):
+        res = ui.call("health_mark", account["tag"], not account["hidden"])
+        if res is not ui.FAIL:
+            self.apps = res["apps"]
+            self.redraw()
+
+    def _real(self):
+        """Who really uses the apps: one row per account, latest visit first, with "Not a real user" for your own ones."""
+        sending = [a for a in self._ok() if a["summary"].get("people")]
+        rows = [(a, p) for a in sending for p in a["summary"]["people"]["accounts"]]
+        hidden = sum(1 for _, p in rows if p["hidden"])
+        rows = sorted([r for r in rows if self.show_hidden or not r[1]["hidden"]], key=lambda r: r[1].get("last") or "", reverse=True)
+        note = "%d of %d apps send this so far; the others need their latest version published." % (len(sending), len(self.apps))
+        if sending and not rows:
+            note = "No real users in these apps yet. " + note
+        self.dom_nodes["real_note"].textContent = note
+        self.dom_nodes["real_wrap"].hidden = not rows
+        self.hidden_button.visible = hidden > 0
+        self.hidden_button.text = "Leave hidden out" if self.show_hidden else "Show hidden (%d)" % hidden
+        tb = self.dom_nodes["real_body"]
+        tb.replaceChildren()
+        for a, p in rows:
+            tr = self._el("tr", "muted" if p["hidden"] else None)
+            th = self._el("th", None, a["name"])
+            th.scope = "row"
+            tr.appendChild(th)
+            tr.appendChild(self._el("td", None, p["email"]))
+            for f in ("joined", "last"):
+                tr.appendChild(self._el("td", None, apps_fmt.ago(p[f]) if p.get(f) else "–"))
+            tr.appendChild(self._el("td", None, "Yes" if p["came_back"] else "Not yet"))
+            td = self._el("td")
+            b = self._el("button", "aa-btn sm ghost", "Count again" if p["hidden"] else "Not a real user")
+            b.type = "button"
+            b.title = "%s: %s, in every app" % (p["email"], "count this account" if p["hidden"] else "leave this account out")
+            b.addEventListener("click", anvil.js.report_exceptions(lambda event, p=p: self._mark(p)))
+            td.appendChild(b)
+            tr.appendChild(td)
+            tb.appendChild(tr)
 
     def _el(self, tag, cls=None, text=None):
         e = window.document.createElement(tag)
@@ -197,7 +251,7 @@ class ApHealth(ApHealthTemplate):
             td = self._el("td")
             td.appendChild(self._chip(a.get("status")))
             tr.appendChild(td)
-            for f in ("users", "active_7d", "signups_7d", "rows", "errors_24h"):
+            for f in ("real", "visits_7d", "users", "active_7d", "signups_7d", "rows", "errors_24h"):
                 tr.appendChild(self._el("td", "n", _n(s.get(f))))
             tr.appendChild(self._el("td", "muted", apps_fmt.ago(a["checked"]) if a.get("checked") else "–"))
             links = self._el("td", "ap-ah-links")

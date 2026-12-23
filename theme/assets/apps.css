@@ -331,6 +331,7 @@
 .ap-ah-names a { color: var(--accent-d); text-decoration: none; white-space: nowrap; }
 .ap-ah-names a:hover { text-decoration: underline; }
 .ap-ah-links { display: inline-flex; gap: 6px; flex-wrap: wrap; white-space: nowrap; }
+.ap-ah-real { margin-bottom: 14px; }
 .ap-ah-scroll { overflow-x: auto; }
 .ap-ah-table { width: 100%; border-collapse: collapse; font-size: .82rem; }
 .ap-ah-table th, .ap-ah-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }

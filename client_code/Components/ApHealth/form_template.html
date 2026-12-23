@@ -7,7 +7,18 @@
   <p class="ap-hint" anvil:dom-node="intro">Each app's own admin status report (users, database rows, errors), fetched with Addanapp's signed request, so no sign-in to every app is needed.</p>
   <div class="ap-ah-warn" anvil:dom-node="key_warn" hidden>Addanapp's signing key is missing. In the Anvil editor: App Secrets → create <b>status_signing_key</b> with the text of <code>%USERPROFILE%\.addanapp\status_signing_key.json</code>.</div>
   <div class="ap-yt-tiles"><anvil-component type="RepeatingPanel" name="tiles" prop:item_template="Addanapp.Items.ApYtTile" prop:role='["contents"]'></anvil-component></div>
+  <div class="ap-yt-card ap-ah-tablecard ap-ah-real">
+    <h3>Real users</h3>
+    <p class="sub">Demo, test and admin accounts are left out. Latest visit first; emails are partly hidden.</p>
+    <p class="ap-hint" anvil:dom-node="real_note"></p>
+    <div class="ap-ah-scroll" anvil:dom-node="real_wrap"><table class="ap-ah-table"><caption class="sr-only">Real users of every app</caption>
+      <thead><tr><th scope="col">App</th><th scope="col">Person</th><th scope="col">Signed up</th><th scope="col">Last visit</th><th scope="col">Came back</th><th scope="col"><span class="sr-only">Count this account?</span></th></tr></thead>
+      <tbody anvil:dom-node="real_body"></tbody></table></div>
+    <anvil-component type="Button" name="hidden_button" prop:text="Show hidden" prop:role='["aa-btn", "sm", "ghost"]'></anvil-component>
+  </div>
   <div class="ap-yt-grid">
+    <div class="ap-yt-card"><h3>Visits per day</h3><p class="sub">Signed up or not, last 30 days (visits, not unique people)</p><div class="ap-chart" anvil:dom-node="visits_chart"></div></div>
+    <div class="ap-yt-card"><h3>Visits by app</h3><p class="sub">Last 30 days</p><anvil-component type="RepeatingPanel" name="visit_bars" prop:item_template="Addanapp.Items.ApBar" prop:role='["contents"]'></anvil-component><p class="ap-hint" anvil:dom-node="no_visits" hidden>No visits counted yet. An app starts counting once its latest version is published and its new table accepted.</p></div>
     <div class="ap-yt-card"><h3>Sign-ups per day</h3><p class="sub">All apps together, last 30 days</p><div class="ap-chart" anvil:dom-node="signups_chart"></div></div>
     <div class="ap-yt-card"><h3>Users by app</h3><p class="sub" anvil:dom-node="users_sub">Accounts (demo accounts left out)</p><anvil-component type="RepeatingPanel" name="user_bars" prop:item_template="Addanapp.Items.ApBar" prop:role='["contents"]'></anvil-component></div>
     <div class="ap-yt-card"><h3>Database rows by app</h3><p class="sub" anvil:dom-node="rows_sub">Rows across every data table</p><anvil-component type="RepeatingPanel" name="row_bars" prop:item_template="Addanapp.Items.ApBar" prop:role='["contents"]'></anvil-component></div>
@@ -20,7 +31,7 @@
   <div class="ap-yt-card ap-ah-tablecard">
     <h3>Every app</h3>
     <div class="ap-ah-scroll"><table class="ap-ah-table" anvil:dom-node="table"><caption class="sr-only">Status of every app</caption>
-      <thead><tr><th scope="col">App</th><th scope="col">Status</th><th scope="col" class="n">Users</th><th scope="col" class="n">Active 7d</th><th scope="col" class="n">Sign-ups 7d</th><th scope="col" class="n">Rows</th><th scope="col" class="n">Errors 24h</th><th scope="col">Checked</th><th scope="col"><span class="sr-only">Links</span></th></tr></thead>
+      <thead><tr><th scope="col">App</th><th scope="col">Status</th><th scope="col" class="n">Real users</th><th scope="col" class="n">Visits 7d</th><th scope="col" class="n">Accounts</th><th scope="col" class="n">Active 7d</th><th scope="col" class="n">Sign-ups 7d</th><th scope="col" class="n">Rows</th><th scope="col" class="n">Errors 24h</th><th scope="col">Checked</th><th scope="col"><span class="sr-only">Links</span></th></tr></thead>
       <tbody anvil:dom-node="tbody"></tbody></table></div>
   </div>
   <anvil-component type="Timer" name="run_timer" prop:interval="0"></anvil-component>

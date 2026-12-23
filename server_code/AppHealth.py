@@ -8,6 +8,8 @@ The apps hold the public half in their code (it can check a signature, never mak
     health_list()        the apps (from the portfolio cards' url) with their last stored check
     health_check(keys)   check up to BATCH apps now (in parallel), store and return the results
     health_report(key)   the full stored report of one app (recent errors with tracebacks)
+    health_mark(tag, hide)  "Not a real user" / "Count again" for one account (the user's own second address, a tester):
+                         its tag is the same in every app, so it is left out everywhere. Kept in settings "health_hidden".
 """
 import concurrent.futures
 import datetime as dt
@@ -126,13 +128,51 @@ def _num(d, *path):
     return d if isinstance(d, (int, float)) and not isinstance(d, bool) else None
 
 
-def summary(report):
+def _when(iso):
+    try:
+        d = dt.datetime.fromisoformat(str(iso))
+    except ValueError:
+        return None
+    return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
+
+
+def _hidden():
+    row = app_tables.settings.get(key="health_hidden")
+    return set((row["value"] or {}).get("tags") or []) if row is not None else set()
+
+
+def real_users(report, hidden):
+    """The app's real users (its "people" section), minus the accounts marked "not a real user" here. None: older app."""
+    people = report.get("people") or {}
+    if not people.get("available"):
+        return None
+    now = _when((report.get("app") or {}).get("generated")) or _now()
+    accounts = [dict(a, hidden=a.get("tag") in hidden) for a in people.get("accounts") or []]
+    marked = [a for a in accounts if a["hidden"]]
+
+    def count(total, field, days):
+        gone = [a for a in marked if _when(a.get(field)) and now - _when(a.get(field)) <= dt.timedelta(days=days)]
+        return (_num(people, total) or 0) - len(gone)
+
+    for a in accounts:
+        joined, last = _when(a.get("joined")), _when(a.get("last"))
+        a["came_back"] = bool(joined and last and last - joined >= dt.timedelta(days=1))
+    return {"real": (_num(people, "real") or 0) - len(marked), "new_30d": count("new_30d", "joined", 30),
+            "active_7d": count("active_7d", "last", 7), "active_30d": count("active_30d", "last", 30),
+            "left_out": people.get("left_out") or {}, "accounts": accounts}
+
+
+def summary(report, hidden=()):
     """The numbers the page draws, from one app's report (any section may be missing)."""
     if not report:
         return None
     users, db, errs = report.get("users") or {}, report.get("database") or {}, report.get("errors") or {}
     tasks = report.get("background_tasks") or {}
+    real, visits = real_users(report, hidden), report.get("visits") or {}
     return {
+        "people": real, "real": _num(real, "real"), "real_active_7d": _num(real, "active_7d"),
+        "real_new_30d": _num(real, "new_30d"), "visits_on": bool(visits.get("available")),
+        "visits_7d": _num(visits, "7d"), "visits_30d": _num(visits, "30d"), "visits_by_day": visits.get("by_day_30d") or {},
         "users": _num(users, "total"), "admins": _num(users, "admins"),
         "active_7d": _num(users, "active", "7d") if _num(users, "active", "7d") is not None else _num(users, "signed_in", "7d"),
         "signups_7d": _num(users, "signed_up", "7d"), "signups_30d": _num(users, "signed_up", "30d"),
@@ -154,15 +194,17 @@ def _hint(status, s):
     todo = []
     if not s["errors_on"]:
         todo.append("accept the Schema Mismatch (error_log table)")
+    if s["people"] is not None and not s["visits_on"]:
+        todo.append("accept the Schema Mismatch (visit_days table)")
     if s["secret"] != "set":
         todo.append("add the App Secret admin_emails")
     return ("Reporting. To finish: " + " and ".join(todo) + ".") if todo else HINTS["ok"]
 
 
-def _row_dict(app, row):
+def _row_dict(app, row, hidden=()):
     if row is None:
         return dict(app, status=None, checked=None, summary=None, hint="Not checked yet.", http=None, ms=None)
-    s = summary(row["report"])
+    s = summary(row["report"], hidden)
     return dict(app, status=row["status"], checked=row["checked"].isoformat() if row["checked"] else None,
                 http=row["http"], ms=row["ms"], summary=s, hint=_hint(row["status"], s))
 
@@ -171,7 +213,8 @@ def _row_dict(app, row):
 def health_list():
     _require_admin()
     rows = {r["key"]: r for r in app_tables.app_health.search()}
-    return {"apps": [_row_dict(a, rows.get(a["key"])) for a in _apps()], "key_ok": _signing_key() is not None,
+    hidden = _hidden()
+    return {"apps": [_row_dict(a, rows.get(a["key"]), hidden) for a in _apps()], "key_ok": _signing_key() is not None,
             "batch": BATCH}
 
 
@@ -189,7 +232,7 @@ def health_check(keys):
     results = [f.result() if f.done() else ("unreachable", 0, DEADLINE * 1000, None) for f in futures]
     pool.shutdown(wait=False)  # don't wait for stragglers
     out = []
-    stamp = _now()
+    stamp, hidden = _now(), _hidden()
     for a, (status, code, ms, report) in zip(todo, results):
         row = app_tables.app_health.get(key=a["key"])
         if row is None:
@@ -199,8 +242,22 @@ def health_check(keys):
             row.update(name=a["name"], url=a["url"], checked=stamp, status=status, http=code, ms=ms)
             if report is not None:           # a failed check keeps the last good numbers
                 row["report"] = report
-        out.append(_row_dict(a, row))
+        out.append(_row_dict(a, row, hidden))
     return out
+
+
+@anvil.server.callable(require_user=True)
+def health_mark(tag, hide=True):
+    """Leave one account out of the real users (or count it again), in every app. -> health_list()"""
+    _require_admin()
+    tag = str(tag or "")
+    if len(tag) != 16 or set(tag) - set("0123456789abcdef"):
+        raise ValueError("Unknown account.")
+    tags = _hidden()
+    (tags.add if hide else tags.discard)(tag)
+    row = app_tables.settings.get(key="health_hidden") or app_tables.settings.add_row(key="health_hidden", value={})
+    row["value"] = {"tags": sorted(tags)}
+    return health_list()
 
 
 @anvil.server.callable(require_user=True)

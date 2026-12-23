@@ -514,4 +514,39 @@ except RuntimeError:
 MAIL.anvil.email.send = old
 assert len(call("mail_list", "sent")["items"]) == n_sent, "nothing is stored as sent when sending fails"
 
+# ---- App health: real users (accounts marked "not a real user" are left out in every app) and visits
+HEALTH = importlib.import_module("app.AppHealth")
+gen = dt.datetime.now(dt.timezone.utc)
+
+
+def _ago(days):
+    return (gen - dt.timedelta(days=days)).isoformat()
+
+
+TAG_A, TAG_B = "a" * 16, "b" * 16
+REPORT = {"app": {"generated": gen.isoformat(), "admin_emails_secret": "set"}, "errors": {"available": True},
+          "users": {"total": 9}, "visits": {"available": True, "7d": 12, "30d": 40, "by_day_30d": {gen.date().isoformat(): 3}},
+          "people": {"available": True, "real": 2, "new_7d": 1, "new_30d": 2, "active_7d": 2, "active_30d": 2, "left_out": {"admin": 1},
+                     "accounts": [{"tag": TAG_A, "email": "jo***@realmail.org", "joined": _ago(20), "last": _ago(1)},
+                                  {"tag": TAG_B, "email": "k***@realmail.org", "joined": _ago(3), "last": _ago(3)}]}}
+s = HEALTH.summary(REPORT)
+assert (s["real"], s["real_new_30d"], s["real_active_7d"], s["visits_7d"], s["users"]) == (2, 2, 2, 12, 9), s
+assert [a["came_back"] for a in s["people"]["accounts"]] == [True, False]
+s = HEALTH.summary(REPORT, {TAG_A})
+assert (s["real"], s["real_new_30d"], s["real_active_7d"]) == (1, 1, 1) and s["people"]["accounts"][0]["hidden"]
+older = HEALTH.summary({"app": {"admin_emails_secret": "set"}, "users": {"total": 3}, "errors": {"available": True}})
+assert older["people"] is None and older["real"] is None and HEALTH._hint("ok", older) == HEALTH.HINTS["ok"], "older apps still work"
+assert "visit_days" in HEALTH._hint("ok", dict(s, visits_on=False)), "the to-do names the new table"
+as_user(ana)
+try:
+    call("health_mark", TAG_A, True)
+    raise AssertionError("consultants only")
+except anvil.server.PermissionDenied:
+    pass
+as_user(admin)
+call("health_mark", TAG_A, True)
+assert HEALTH._hidden() == {TAG_A}
+call("health_mark", TAG_A, False)
+assert HEALTH._hidden() == set() and problem("health_mark", "<x>", True)
+
 print("ALL OK")

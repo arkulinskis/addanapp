@@ -4,8 +4,10 @@ the page for the address in the browser bar."""
 from . import i18n
 from . import legal, router, state
 from . import session_guard
+from . import visit_count
 
 session_guard.start()  # an expired server session reloads quietly instead of "Session expired, refresh now"
+visit_count.start()  # +1 on today's visits after 10 seconds; nothing about the visitor is kept
 
 legal.setup(lang=i18n.lang)
 state.refresh_me()

@@ -1,5 +1,20 @@
 allow_embedding: false
 db_schema:
+  visit_days:
+    client: none
+    columns:
+    - admin_ui: {order: 0, width: 140}
+      name: day
+      type: string
+    - admin_ui: {order: 1, width: 120}
+      name: visits
+      type: number
+    - admin_ui: {order: 2, width: 120}
+      name: signed_in
+      type: number
+    indexes: []
+    server: full
+    title: Visits per day
   app_docs:
     client: none
     columns:
@@ -582,7 +597,7 @@ native_deps:
     <script src="_/theme/app-kit.js?v=47e15a3b50"></script>
     <script src="_/theme/aa.js?v=6bd8383c5f"></script>
     <script src="_/theme/orbit.js?v=dbd1194961" defer></script>
-    <link rel="stylesheet" href="_/theme/apps.css?v=ac70458122">
+    <link rel="stylesheet" href="_/theme/apps.css?v=60f0b4d9da">
     <link rel="stylesheet" href="_/theme/trust.css?v=fcf96dccca">
     <script src="_/theme/apps.js?v=affbcee05d" defer></script>
     <link rel="icon" type="image/svg+xml" href="_/theme/logo.svg">

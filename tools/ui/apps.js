@@ -230,11 +230,12 @@
     ok(vis($$('.ap-box').find((b) => /New link saved/.test(txt(b)))), 'app: a saved link shows at once with the follow-up for Claude');
     // app health (consultants): the sample apps' made-up addresses don't answer, so every row ends as "No answer"
     await page('#apps/health', () => $('.ap-health') && $$('.ap-ah-table tbody tr').length >= 1, 'health');
-    ok($$('.ap-health .ap-yt-tile').length === 6, 'health: six number tiles');
+    ok($$('.ap-health .ap-yt-tile').length === 8, 'health: eight number tiles');
     await click('Check all apps', '.ap-health');
     await until(() => $$('.ap-ah-table tbody .chip').length && $$('.ap-ah-table tbody .chip').every((c) => !/Not checked/.test(txt(c))), 'every app checked', 120000);
     ok(/No answer|Reporting|Not published|No signing key/.test(txt($('.ap-ah-table tbody'))), 'health: each app has a status (' + txt($('.ap-ah-table tbody .chip')) + ')');
     ok($$('.ap-ah-names a').some((x) => x.target === '_blank' && /^http/.test(x.getAttribute('href'))) && $$('.ap-ah-table a').some((x) => /Open app/.test(txt(x))), 'health: failing apps link to the app (sign in there)');
+    ok(vis($('.ap-ah-real')) && /apps send this so far/.test(txt($('.ap-ah-real'))), 'health: real users card says how many apps report them');
     say('PASSED');
     return {ok: true, log};
   } catch (e) {
