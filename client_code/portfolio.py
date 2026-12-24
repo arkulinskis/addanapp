@@ -23,7 +23,7 @@ HUBS = [
 ]
 OTHER = ('other', tp('Other work'))  # websites and early apps that are not in a hub
 SECTIONS = [  # (hub, section label, project keys in order)
-  ('yourupskill', tp('Courses'), ['csuitecoach', 'aiexpert', 'productexpert', 'qamastery', 'masterinvestor', 'osinty',
+  ('yourupskill', tp('Courses'), ['guild', 'csuitecoach', 'aiexpert', 'productexpert', 'qamastery', 'masterinvestor', 'osinty',
                                    'dealcraft', 'innovationlead', 'salesobjections', 'marguru', 'businessbuddy', 'mrbigstage', 'jevbuddy',
                                    'powerpipes', 'parapeet', 'sayback', 'topameal', 'twoinlove']),
   ('arvifun', tp('Games'), ['cityfuntime', 'mafiacamp', 'photohunt', 'photobooth', 'snackpuncher', 'humbeat', 'vrtotoon', 'imgnovella',
@@ -459,6 +459,12 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'blurb': 'A free market terminal in the browser, driven by a command line. Type a ticker for its chart with moving averages and RSI, WEI for world markets, a backtest command to test a trading rule, or PORT for portfolio risk, beta and value at risk.',
     'built': ['Command line with ticker and function codes', 'Charts with moving averages, RSI and comparisons', 'Rule backtests and portfolio risk with VaR'],
     'tags': ['Finance', 'Data', 'Terminal'], 'color': '#9a5400', 'bg': '#f4f3ef', 'art': 'shot',
+  },
+  {
+    'key': 'guild', 'name': 'CAF Guide', 'domain': 'cafguide.yourupskill.com', 'cat': 'learn',
+    'blurb': 'A free, unofficial study app for learning about the Canadian Armed Forces, made by a civilian. Applicants and recruits work through 37 modules on ranks, structure, training, doctrine and history, answer about 2,600 flashcards from memory, and see each card again just before they would forget it. It is not affiliated with or endorsed by the Department of National Defence or the Canadian Armed Forces.',
+    'built': ['37 modules and about 2,600 flashcards from public sources', 'Spaced repetition with a short daily review', 'An acronym lookup and a study plan with a target date'],
+    'tags': ['EdTech', 'Flashcards', 'Spaced repetition'], 'color': '#17752F', 'bg': '#D9DFE2', 'art': 'shot',
   },
   {
     'key': 'productexpert', 'name': 'Product Expert', 'domain': 'productexpert.yourupskill.com', 'cat': 'learn',

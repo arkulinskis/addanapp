@@ -47,7 +47,8 @@ org["sameAs"] = ["https://www.youtube.com/@addanapp"]
 
 old = next(g for g in graph if g.get("@type") == "ItemList")
 old_cat = {it["item"]["name"]: it["item"].get("applicationCategory") for it in old["itemListElement"]}
-CAT_APP = {"business": "BusinessApplication", "tools": "UtilitiesApplication", "learn": "EducationalApplication",
+CAT_APP = {"yourupskill": "EducationalApplication", "arvifun": "GameApplication", "arvioffice": "BusinessApplication",  # the hubs
+           "arkvital": "UtilitiesApplication", "other": "BusinessApplication", "business": "BusinessApplication", "tools": "UtilitiesApplication", "learn": "EducationalApplication",
            "games": "GameApplication", "vr": "GameApplication", "mobile": "LifestyleApplication", "sites": "BusinessApplication"}
 OVERRIDE = {"Reelstuber": "MultimediaApplication", "VideoBlog Buddy": "MultimediaApplication", "ImgNovella": "DesignApplication",
             "Make Your Own Clothes": "DesignApplication", "Fillfox": "BusinessApplication", "Hookline": "BusinessApplication",

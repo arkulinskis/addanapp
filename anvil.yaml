@@ -569,7 +569,7 @@ native_deps:
       if (q) { l = q[1]; try { localStorage.setItem('aa.lang', l); } catch (e) {} }
       if (l === 'fr' || l === 'ru' || l === 'lv') {
         document.documentElement.lang = l;
-        window.aaLangPack = fetch('_/theme/lang-' + l + '.json?v=36').then(function (r) {
+        window.aaLangPack = fetch('_/theme/lang-' + l + '.json?v=37').then(function (r) {
           if (!r.ok) throw new Error('lang ' + r.status);
           return r.text();
         }).then(function (t) {
@@ -941,1593 +941,13 @@ native_deps:
          "position": 1,
          "item": {
           "@type": "SoftwareApplication",
-          "name": "PlanPlate",
-          "url": "https://planplate.com",
-          "description": "A restaurant reservation and content API platform. Managers run bookings for every location from one portal, and guests book straight from the restaurant's own website.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "SaaS, Public API, Admin portal, Working businesses",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "PlanPlate in about a minute",
-           "description": "PlanPlate runs the front of house for restaurant owners with one restaurant or ten: bookings that confirm themselves, opening hours, a drag-and-drop floor plan, menu, specials, events, and a website made from one form.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/4KcdhVtqgNQ/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:09:10+00:00",
-           "embedUrl": "https://www.youtube.com/embed/4KcdhVtqgNQ",
-           "url": "https://www.youtube.com/watch?v=4KcdhVtqgNQ",
-           "duration": "PT1M11S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 2,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Prepsto",
-          "url": "https://prepsto.com",
-          "description": "A feedback inbox that turns what users say into user stories. Drop one script tag on any site, triage everything on a board, then export ready-to-build stories to Jira, Gherkin or an AI-ready bundle.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "SaaS, Embeddable widget, Rule engine, Working businesses",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Prepsto in about a minute",
-           "description": "Prepsto is a customer-feedback plug-in for indie makers, product managers and small SaaS teams. Drop one link or one script tag on your site, then turn what your users say into user stories, with their own words attached.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/CehQC_0r93A/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:09:43+00:00",
-           "embedUrl": "https://www.youtube.com/embed/CehQC_0r93A",
-           "url": "https://www.youtube.com/watch?v=CehQC_0r93A",
-           "duration": "PT1M6S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 3,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "VitalRPA",
-          "url": "https://vitalrpa.com",
-          "description": "Robots that watch every website you run, around the clock. They check uptime, certificates, domains and security headers with no code on the site, a tiny optional beacon adds real visitors and JavaScript errors, and playbooks email, ping Slack or recheck the moment something breaks.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "SaaS, Monitoring, Automation, Working businesses",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "VitalRPA in about a minute",
-           "description": "VitalRPA puts robots on every website you run: uptime, response time, a keyword on the page, TLS certificates, domain expiry and security headers, with no code on your sites. When something breaks, your playbooks act.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/W0yKLujjtPk/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:07:54+00:00",
-           "embedUrl": "https://www.youtube.com/embed/W0yKLujjtPk",
-           "url": "https://www.youtube.com/watch?v=W0yKLujjtPk",
-           "duration": "PT1M14S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 4,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "ArviStay",
-          "url": "https://arvistay.com",
-          "description": "Hotel websites that sell the stay, not just the room. An owner types the address, and ArviStay maps the neighbourhood, drafts the texts and builds a phone-first site with rooms, 360° tours, a 3D map and an hour-by-hour stay plan for each kind of guest.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "SaaS, Website builder, 3D maps, Working businesses",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "ArviStay in about a minute",
-           "description": "ArviStay builds a beautiful Art Nouveau website for your small hotel, B&B or guesthouse from one address: it maps the neighbourhood, drafts the texts and plans each guest's stay hour by hour.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/2Gm5T_OHFl0/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:08:55+00:00",
-           "embedUrl": "https://www.youtube.com/embed/2Gm5T_OHFl0",
-           "url": "https://www.youtube.com/watch?v=2Gm5T_OHFl0",
-           "duration": "PT1M10S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 5,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "MonShop",
-          "url": "https://monshop.ca",
-          "description": "A two-way local marketplace. Vendors post their latest arrivals, specials and updates, and shoppers discover them on a live map of their neighbourhood.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Marketplace, Maps, Two-sided, Working businesses",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "MonShop in about a minute",
-           "description": "MonShop is a live map of the independent shops, cafés and restaurants near you, with photos of what's on their shelves right now. Bookmark the places you love and get 5% off every time you go back. Free for everyone, no ads.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/7hR4RnsYm2M/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:10:36+00:00",
-           "embedUrl": "https://www.youtube.com/embed/7hR4RnsYm2M",
-           "url": "https://www.youtube.com/watch?v=7hR4RnsYm2M",
-           "duration": "PT1M8S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 6,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Adorable Science",
-          "url": "https://adorablescience.com",
-          "description": "A multi-user science blog with a real editorial workflow. Writers draft, editors review and nothing is published until it has been approved.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "CMS, Roles & moderation, Publishing, Working businesses",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Adorable Science in about a minute",
-           "description": "Adorable Science is fuzzy-hearted, well-sourced science news written by the community. Anyone can write an article, and a Lab Director reviews every one before it's published.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/eoGeoGcAmg8/hqdefault.jpg",
-           "uploadDate": "2026-11-02T15:22:06+00:00",
-           "embedUrl": "https://www.youtube.com/embed/eoGeoGcAmg8",
-           "url": "https://www.youtube.com/watch?v=eoGeoGcAmg8",
-           "duration": "PT1M11S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 7,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "CityCrossers",
-          "url": "https://citycrossers.com",
-          "description": "Tinder for walking groups. Swipe on group walks, plan routes with snack stops on a live map, and meet people who would rather stroll 20 km than sprint 5.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Social, Maps, Gamification, Working businesses",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "CityCrossers in about a minute",
-           "description": "CityCrossers is a free walking club app for people who'd rather stroll 20 km than sprint 5. Swipe on group walks near you, plan routes with café and food stops, and meet new people on foot.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/iIDuAWF-BzI/hqdefault.jpg",
-           "uploadDate": "2026-11-03T05:14:06+00:00",
-           "embedUrl": "https://www.youtube.com/embed/iIDuAWF-BzI",
-           "url": "https://www.youtube.com/watch?v=iIDuAWF-BzI",
-           "duration": "PT1M14S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 8,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "ArviBook",
-          "url": "https://arvibook.com",
-          "description": "One account for every yoga studio in the city. Students find and book classes, pick their mat and keep every pass in one wallet, while each studio runs its schedule, passes, subs and teacher pay with no commission.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Marketplace, Multi-tenant, Booking, Working businesses",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "ArviBook in about a minute",
-           "description": "ArviBook is one account for every independent yoga studio in Montréal. Find a class, pick your mat and book, with no booking fees. Studios get a calm back office with no commission and no contract.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/4BjAXdLkvMY/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:12:05+00:00",
-           "embedUrl": "https://www.youtube.com/embed/4BjAXdLkvMY",
-           "url": "https://www.youtube.com/watch?v=4BjAXdLkvMY",
-           "duration": "PT1M16S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 9,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "AutoAgile",
-          "url": "https://autoagile.arvioffice.com",
-          "description": "An agile board for crews of people and AI developers. Teams start in Kanban and unlock sprints, forecasts and a roadmap as their data matures, while AI agents pull, claim and hand in cards through an API for human review.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "SaaS, AI agents, Productivity, Working businesses",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "AutoAgile in about a minute",
-           "description": "AutoAgile is an agile board for crews of humans and AI developers. AI agents pull cards, log their work and hand it in through an API, and humans approve what ships.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/iJ6mNTshQPg/hqdefault.jpg",
-           "uploadDate": "2026-11-02T15:22:11+00:00",
-           "embedUrl": "https://www.youtube.com/embed/iJ6mNTshQPg",
-           "url": "https://www.youtube.com/watch?v=iJ6mNTshQPg",
-           "duration": "PT1M7S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 10,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Good Landlord",
-          "url": "https://goodlandlord.arvioffice.com",
-          "description": "Rental numbers and fair tenant records for small landlords. Track rent and every claimable expense, see cash flow, equity and long-term profit, and give each tenant a private, tamper-evident log of messages and repairs.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "SaaS, Finance, Property, Working businesses",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Good Landlord in about a minute",
-           "description": "Good Landlord is a free app for small landlords who want to know their numbers and treat their tenants fairly. Track rent and every claimable expense, see your cash flow and what you'd make if you sold, and give each tenant a private record of messages and repairs.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/qv8jRRY0KG0/hqdefault.jpg",
-           "uploadDate": "2026-11-02T15:22:37+00:00",
-           "embedUrl": "https://www.youtube.com/embed/qv8jRRY0KG0",
-           "url": "https://www.youtube.com/watch?v=qv8jRRY0KG0",
-           "duration": "PT1M16S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 11,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Service Request",
-          "url": "https://servicerequest.arkvital.com",
-          "description": "A neighbourhood bounty board for small paid jobs. Post leaves, snow, junk or moving from $20, pick an offer from someone nearby, get photo proof, and pay them directly with an optional quality bonus.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Marketplace, Maps, Two-sided, Working businesses",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Service Request in about a minute",
-           "description": "Service Request is a neighbourhood bounty board. Post a small job (raking leaves, shovelling snow, hauling junk, moving a couch, walking a dog) from $20, and people nearby send offers. Pay cash or by Interac e-Transfer once the work checks out, with a bonus for great work.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/_Qj7nniw9cw/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:08:41+00:00",
-           "embedUrl": "https://www.youtube.com/embed/_Qj7nniw9cw",
-           "url": "https://www.youtube.com/watch?v=_Qj7nniw9cw",
-           "duration": "PT1M12S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 12,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Better Than Marketplace",
-          "url": "https://marketplace.arkvital.com",
-          "description": "Sell what you don't need in thirty seconds. Snap a photo, give it a name, and it's listed for neighbours nearby: no categories, no forms and no fees, with chat, saved items and reserved or sold in one tap.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Marketplace, Mobile-first, Maps, Working businesses",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Better Than Marketplace in about a minute",
-           "description": "Better Than Marketplace is a free local marketplace where selling takes about 30 seconds: snap a photo with your phone, give it a name, done. No categories, no forms, no fees, no ads.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/X374nwXR8Qs/hqdefault.jpg",
-           "uploadDate": "2026-11-02T15:22:16+00:00",
-           "embedUrl": "https://www.youtube.com/embed/X374nwXR8Qs",
-           "url": "https://www.youtube.com/watch?v=X374nwXR8Qs",
-           "duration": "PT1M9S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 13,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "HR Platform",
-          "url": "https://hr.arvioffice.com",
-          "description": "An HR workspace for companies of 5 to 500 people. Employee records with effective-dated history, an org chart that draws itself, time off, hiring with a public careers page, onboarding and offboarding, reviews, goals, kudos, anonymous eNPS, policies and payroll-ready reports, with one-click full export.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "SaaS, HR, Role-based access, Working businesses",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "HR Platform in about a minute",
-           "description": "HR Platform keeps your people records, time off, hiring, onboarding, reviews, policies and reports in one calm workspace for small and mid-size companies. HR, managers and every employee use the same record per person.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/C9M-e-trEo0/hqdefault.jpg",
-           "uploadDate": "2026-11-28T03:26:43+00:00",
-           "embedUrl": "https://www.youtube.com/embed/C9M-e-trEo0",
-           "url": "https://www.youtube.com/watch?v=C9M-e-trEo0",
-           "duration": "PT1M22S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 14,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Clearstone",
-          "url": "https://appclearstone.com",
-          "description": "A compliance and QA plan that takes a health-AI app from working demo to signed off by a hospital or pharma buyer. Eight questions show which frameworks apply and why, from SOC 2 and ISO 27001 to HIPAA, Law 25 and medical device rules, then the team works one plan of 41 checklists and 459 detailed items with sign-offs, a buyer question map and an audit trail.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "SaaS, Compliance, Role-based access, Working businesses",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web"
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 15,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "HappenTown",
-          "url": "https://happentown.arkvital.com",
-          "description": "Someone finally reads every page the city publishes. HappenTown reads Montréal and Riga council minutes, permit registers, zoning changes and public notices, files each item on a map with its original sentence highlighted, and stamps the ones that reach your street, restaurant, building or hotel: Affects you, Worth a look or For the record. The record, the map and the hearings calendar are open to everyone, and letters to the clerk come ready in English, French or Latvian.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Civic tech, Maps, AI, Working businesses",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web"
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 16,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Plan Friday",
-          "url": "https://planfriday.com",
-          "description": "The easy way to plan a weekend dinner with any group of friends. Send one link: friends pick the slots that suit them and say what they are bringing, with no account, and the host locks in the best night.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Social, Group planning, No account needed, Useful tools",
-          "applicationCategory": "LifestyleApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Plan Friday in about a minute",
-           "description": "Plan Friday is the quickest way to throw a last-minute weekend dinner party: make a party page, send one link, and your friends say which day suits them and what they're bringing. No accounts for guests.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/d7Gj5GCfeOc/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:09:59+00:00",
-           "embedUrl": "https://www.youtube.com/embed/d7Gj5GCfeOc",
-           "url": "https://www.youtube.com/watch?v=d7Gj5GCfeOc",
-           "duration": "PT1M9S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 17,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "OScreenplay",
-          "url": "https://oscreenplay.com",
-          "description": "A screenwriting studio that takes you from a half-formed idea to properly formatted pages. Pull a story spark, build characters who react like real people, then write while a script doctor flags what is missing.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Creative tools, Rich editor, Rule engine, Useful tools",
-          "applicationCategory": "DesignApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "OScreenplay in about a minute",
-           "description": "OScreenplay is a free screenwriting studio for one writer: from half an idea to properly formatted pages. Pull a story spark, build characters who react like people, plan your scenes and write in a real screenplay editor. No AI writes for you.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/niJntt5oVNU/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:10:22+00:00",
-           "embedUrl": "https://www.youtube.com/embed/niJntt5oVNU",
-           "url": "https://www.youtube.com/watch?v=niJntt5oVNU",
-           "duration": "PT1M10S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 18,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Yabanana",
-          "url": "https://yabanana.com",
-          "description": "A song-writing community for rappers, poets and pop writers. Write lyrics over twelve beats with rhymes, similes and metaphors one click away, then share them to a stage where others upvote, review and remix.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Community, Web Audio, Gamification, Useful tools",
-          "applicationCategory": "UtilitiesApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Yabanana in about a minute",
-           "description": "Yabanana is a free songwriting app for rappers, poets and pop writers. Write your lyrics over real beats, with rhymes, similes and metaphors one click away. No ads, and no AI writing your lines.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/TwZemZxbquE/hqdefault.jpg",
-           "uploadDate": "2026-11-02T04:17:48+00:00",
-           "embedUrl": "https://www.youtube.com/embed/TwZemZxbquE",
-           "url": "https://www.youtube.com/watch?v=TwZemZxbquE",
-           "duration": "PT1M13S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 19,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "RoboIntern",
-          "url": "https://robointern.com",
-          "description": "A field guide to machine-learning models, with the Python included. Paste your column headers, mark what you want to predict, and get the models that fit, ranked and explained, plus ready-to-run training code.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Machine learning, Code generator, Reference, Useful tools",
-          "applicationCategory": "UtilitiesApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "RoboIntern in about a minute",
-           "description": "RoboIntern is a free field guide to machine-learning models for predicting from historical data, with the Python included. Paste your table's header row, and it ranks the models that fit, explains the maths, and writes the code.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/-ZsVXlSr6tI/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:09:03+00:00",
-           "embedUrl": "https://www.youtube.com/embed/-ZsVXlSr6tI",
-           "url": "https://www.youtube.com/watch?v=-ZsVXlSr6tI",
-           "duration": "PT1M16S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 20,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Varnote",
-          "url": "https://varnote-offline.web.app",
-          "description": "A faster note-taking app built around inline tagging. Type #tags as you write, then slice thousands of notes down to the ones you need in a keystroke.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Productivity, Offline-first, PWA, Useful tools",
-          "applicationCategory": "UtilitiesApplication",
-          "operatingSystem": "Web"
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 21,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "FunToPlan",
-          "url": "https://funtoplan.com",
-          "description": "A family to-do list where chores earn brownie points. Parents set the tasks, kids tick them off, and everyone can see who is ahead this week.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Family, Gamification, Productivity, Useful tools",
-          "applicationCategory": "UtilitiesApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "FunToPlan in about a minute",
-           "description": "Fun To Plan is one shared board for families of 2 to 4: chores, plans and wish lists on sticky notes that look like your fridge door. Finish a task, earn brownie points, and let the points do the nagging.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/qWP3bxxPTWE/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:12:18+00:00",
-           "embedUrl": "https://www.youtube.com/embed/qWP3bxxPTWE",
-           "url": "https://www.youtube.com/watch?v=qWP3bxxPTWE",
-           "duration": "PT1M11S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 22,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Sheetsmith",
-          "url": "https://sheetsmith.arvioffice.com",
-          "description": "Turns an Excel workbook into a web app. Upload the file with its tables, formulas, validation rules and VBA macros, adjust the app in a studio, and download a one-file Python server the whole office can share over Wi-Fi.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Code generator, Spreadsheets, Automation, Useful tools",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Sheetsmith in about a minute",
-           "description": "Sheetsmith turns an Excel workbook, with its tables, formulas, validation rules, conditional colours and VBA macros, into a web app plus a tiny Python server that runs on any computer on your network. Everyone on the same Wi-Fi shares one app and the same live data.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/KvFAg0fOglU/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:08:38+00:00",
-           "embedUrl": "https://www.youtube.com/embed/KvFAg0fOglU",
-           "url": "https://www.youtube.com/watch?v=KvFAg0fOglU",
-           "duration": "PT1M12S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 23,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Reelstuber",
-          "url": "https://reelstuber.arvifun.com",
-          "description": "One long video in, a week of reels out. Reelstuber finds the best moments, reframes them to 9:16, adds word-by-word captions and exports MP4s, all inside the browser, so the video is never uploaded.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Video, On-device AI, Creative tools, Useful tools",
-          "applicationCategory": "MultimediaApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Reelstuber in about a minute",
-           "description": "Reelstuber turns one long video into a week of short reels for Instagram Reels, TikTok and YouTube Shorts, right in your browser. Your video is never uploaded.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/pjALr5WpIvM/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:09:15+00:00",
-           "embedUrl": "https://www.youtube.com/embed/pjALr5WpIvM",
-           "url": "https://www.youtube.com/watch?v=pjALr5WpIvM",
-           "duration": "PT1M14S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 24,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "VideoBlog Buddy",
-          "url": "https://videoblog.arvifun.com",
-          "description": "Record, edit and publish videos about what you build. Capture your screen and camera, trim pauses, zoom on clicks, add captions and music, then get a thumbnail, chapters and a direct YouTube upload, while recordings stay on your computer.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Video, Creative tools, YouTube, Useful tools",
-          "applicationCategory": "MultimediaApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "VideoBlog Buddy in about a minute",
-           "description": "VideoBlog Buddy is a free screen and camera recorder and video editor that runs in your browser, made for people who build apps. Record a demo, edit it, and publish it to YouTube, Shorts or Reels. Your recordings never leave your computer.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/Olt2yMqA_TI/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:07:57+00:00",
-           "embedUrl": "https://www.youtube.com/embed/Olt2yMqA_TI",
-           "url": "https://www.youtube.com/watch?v=Olt2yMqA_TI",
-           "duration": "PT1M8S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 25,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "ImgNovella",
-          "url": "https://imgnovella.arvifun.com",
-          "description": "A visual novel maker with no scripting. Build branching stories with characters, expressions, choices and multiple endings, then share a link or download a standalone game to sell on itch.io.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Creative tools, Game, No-code, Useful tools",
-          "applicationCategory": "DesignApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "ImgNovella in about a minute",
-           "description": "ImgNovella is a visual novel maker you use online: scenes, characters, branching choices and multiple endings, with no code to learn. Share your novel with a link, or package it as a game and sell it.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/TV4J74A9QkE/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:11:46+00:00",
-           "embedUrl": "https://www.youtube.com/embed/TV4J74A9QkE",
-           "url": "https://www.youtube.com/watch?v=TV4J74A9QkE",
-           "duration": "PT1M13S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 26,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Fillfox",
-          "url": "https://fillfox.arvioffice.com",
-          "description": "A free form builder you write like a document. Share one link or embed it, and see every answer plus exactly where people stopped, with logic, quizzes, signatures and teammates included at no cost.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Forms, Analytics, Productivity, Useful tools",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Fillfox in about a minute",
-           "description": "Fillfox is a free form builder: write a form like a document, share one link, and see every answer plus exactly where people gave up. There is no paid plan.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/1T24l_1OT_k/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:12:27+00:00",
-           "embedUrl": "https://www.youtube.com/embed/1T24l_1OT_k",
-           "url": "https://www.youtube.com/watch?v=1T24l_1OT_k",
-           "duration": "PT1M9S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 27,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Hookline",
-          "url": "https://hookline.arvifun.com",
-          "description": "A free LinkedIn writing studio. Write in your own voice, get the hook past the see-more fold, plan a calm posting rhythm and learn from your own analytics, with optional AI on your own key.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Marketing, Social, AI, Useful tools",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Hookline in about a minute",
-           "description": "Hookline is a free LinkedIn writing studio. Write posts in your own voice, see exactly where \"see more\" cuts them, and fix the hook before anyone scrolls past. No paid plan, no browser extension, and nothing posts without you.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/rgkcyhKM1T8/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:12:01+00:00",
-           "embedUrl": "https://www.youtube.com/embed/rgkcyhKM1T8",
-           "url": "https://www.youtube.com/watch?v=rgkcyhKM1T8",
-           "duration": "PT1M16S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 28,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Marguru",
-          "url": "https://marguru.yourupskill.com",
-          "description": "Market your business the way an ad agency would. Describe the business in three minutes and get 25 to 35 copy-ready AI prompts, filled in and ordered stage by stage, from strategy and Google Maps to ads, content and measurement.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Marketing, Prompt playbooks, Small business, Useful tools",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Marguru in about a minute",
-           "description": "Marguru is your pocket marketing agency for small business owners. Describe your business in about three minutes and get a step-by-step playbook of 25 to 35 copy-ready AI prompts, filled in with your details and ordered the way an agency does the work.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/bTpH6t4KN2o/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:10:42+00:00",
-           "embedUrl": "https://www.youtube.com/embed/bTpH6t4KN2o",
-           "url": "https://www.youtube.com/watch?v=bTpH6t4KN2o",
-           "duration": "PT1M14S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 29,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Faves Buddy",
-          "url": "https://favesbuddy.arkvital.com",
-          "description": "One home for the tabs, pins and screenshots you mean to come back to. Faves Buddy sorts them for you without AI, puts places on a map with what's open now, and finds more you will love.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Productivity, Maps, Browser extension, Useful tools",
-          "applicationCategory": "UtilitiesApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Faves Buddy in about a minute",
-           "description": "Faves Buddy keeps everything you mean to come back to: open tabs, Google Maps pins, screenshots, notes and ideas, sorted for you without AI.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/LKq6NHGjgdc/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:12:33+00:00",
-           "embedUrl": "https://www.youtube.com/embed/LKq6NHGjgdc",
-           "url": "https://www.youtube.com/watch?v=LKq6NHGjgdc",
-           "duration": "PT1M15S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 30,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "PerfectCast",
-          "url": "https://perfectcast.arvifun.com",
-          "description": "Fan-casting for romantasy readers. Every new book is listed with its characters, tropes and spice level; fans build celebrity collages for each role, swoon over each other's picks, and every character shows the fandom's favourite.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Community, Books, Social, Useful tools",
-          "applicationCategory": "SocialNetworkingApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "PerfectCast in about a minute",
-           "description": "PerfectCast is a free fan-casting site for romantasy readers. Pick a new release, cast its characters as a photo collage of the stars you'd choose, and watch the fandom crown its favourites. No ads.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/_pmaxTfTg38/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:10:09+00:00",
-           "embedUrl": "https://www.youtube.com/embed/_pmaxTfTg38",
-           "url": "https://www.youtube.com/watch?v=_pmaxTfTg38",
-           "duration": "PT1M8S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 31,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Make Your Own Clothes",
-          "url": "https://clothes.arvifun.com",
-          "description": "A tailor's shop for making your own clothes. It drafts real sewing patterns from your measurements, lets you redraw them, sews the pieces in 3D on a mannequin your size and writes a step-by-step making book.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "3D, DIY, Simulations, Useful tools",
-          "applicationCategory": "DesignApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Make Your Own Clothes in about a minute",
-           "description": "Make Your Own Clothes drafts real sewing patterns from your own measurements, the way tailors do, sews them together in 3D on a mannequin built from your numbers, and writes you a step-by-step making book.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/KHZVGQ4Py7M/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:10:48+00:00",
-           "embedUrl": "https://www.youtube.com/embed/KHZVGQ4Py7M",
-           "url": "https://www.youtube.com/watch?v=KHZVGQ4Py7M",
-           "duration": "PT1M16S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 32,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Add a Robot",
-          "url": "https://addarobot.com",
-          "description": "Build a camera robot and drive it from any browser. Use a Raspberry Pi, an Arduino or an old phone, install it with one command, and steer with live peer-to-peer video, a joystick and a pan-tilt head.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Robotics, Live video, Hardware, Useful tools",
-          "applicationCategory": "UtilitiesApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Add a Robot in about a minute",
-           "description": "Add a Robot turns a Raspberry Pi, a Pi plus an Arduino, or an old phone into a camera robot on wheels that you drive live from any browser. Free: you only pay for your parts.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/-c7CiXm_WjE/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:08:48+00:00",
-           "embedUrl": "https://www.youtube.com/embed/-c7CiXm_WjE",
-           "url": "https://www.youtube.com/watch?v=-c7CiXm_WjE",
-           "duration": "PT1M13S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 33,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Battle Tracker",
-          "url": "https://battletracker.anvil.app",
-          "description": "Every exercise feed on one live map. Battle Tracker reads NATO and common formats, from STANAG 4607 radar tracks and Cursor on Target to KML and AIS, and draws them in standard military symbols with trails and a replay timeline, for training and simulation data.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Maps, Data feeds, Defence training, Useful tools",
-          "applicationCategory": "UtilitiesApplication",
-          "operatingSystem": "Web"
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 34,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Humbeat",
-          "url": "https://humbeat.arvifun.com",
-          "description": "Hum a tune and it becomes a song. Pick one of 18 styles from hopecore to heavy metal for a full arrangement, record your voice with auto-tune, and turn a hummed melody into any of 26 instruments, all in the browser.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Creative tools, Web Audio, Voice, Useful tools",
-          "applicationCategory": "UtilitiesApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Humbeat in about a minute",
-           "description": "Humbeat is a free music studio in your browser for people who have never made a song. Pick a style, sing with auto-tune, and hum a melody that turns into any instrument.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/YKVGdvY_VAk/hqdefault.jpg",
-           "uploadDate": "2026-11-06T19:29:42+00:00",
-           "embedUrl": "https://www.youtube.com/embed/YKVGdvY_VAk",
-           "url": "https://www.youtube.com/watch?v=YKVGdvY_VAk",
-           "duration": "PT1M13S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 35,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "CarChoice",
-          "url": "https://carchoice.arkvital.com",
-          "description": "Hundreds of cars narrowed down to your five. Filter 268 models from 52 brands by price, power, range, cargo, seats and towing, compare a shortlist side by side, then search the marketplaces and check whether a listing is priced fairly.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Reference, Analytics, No account needed, Useful tools",
-          "applicationCategory": "UtilitiesApplication",
-          "operatingSystem": "Web"
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 36,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "C-Suite Coach",
-          "url": "https://csuitecoach.yourupskill.com",
-          "description": "Executive training for current and future C-suite leaders. Members study 24 real business cases, drill with spaced repetition, practise boardroom decisions in written challenges and earn certificates with public verification codes.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "EdTech, Coaching, Certification, Learning & guides",
-          "applicationCategory": "EducationalApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "C-Suite Coach in about a minute",
-           "description": "C-Suite Coach is executive education and certification for current and aspiring C-suite leaders: seven programs, real boardroom cases, scenario challenges and spaced-repetition drills, with credentials anyone can verify.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/Z5MC3w_B89A/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:12:47+00:00",
-           "embedUrl": "https://www.youtube.com/embed/Z5MC3w_B89A",
-           "url": "https://www.youtube.com/watch?v=Z5MC3w_B89A",
-           "duration": "PT1M12S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 37,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Osinty",
-          "url": "https://osinty.yourupskill.com",
-          "description": "An open-source intelligence academy for private investigators. Twenty-four lessons in a noir detective's office, six fictional case files worked in a simulated search terminal, and a corkboard casebook of your own.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "EdTech, Simulations, Investigation, Learning & guides",
-          "applicationCategory": "EducationalApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Osinty in about a minute",
-           "description": "Osinty is a free open-source intelligence (OSINT) academy styled like a private eye's office. Learn how investigators find answers in public information, then practise on fictional case files in a simulated search terminal. Legally, ethically, step by step.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/3AZprKF2iH0/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:10:17+00:00",
-           "embedUrl": "https://www.youtube.com/embed/3AZprKF2iH0",
-           "url": "https://www.youtube.com/watch?v=3AZprKF2iH0",
-           "duration": "PT1M12S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 38,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Business Buddy",
-          "url": "https://businessbuddy.yourupskill.com",
-          "description": "How to open a small business in Montréal, step by step. Guides for barbers, bakeries, cleaning services, food trucks and more cover permits, boroughs, taxes, real costs and the money maths, and members turn a guide into their own launch plan.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Reference, Small business, Planning, Learning & guides",
-          "applicationCategory": "EducationalApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Business Buddy in about a minute",
-           "description": "Business Buddy is a free, step-by-step guide to opening a one- or two-person business in Montréal: the permits, the borough, the taxes, the real costs and the money maths, with links to the official sources. No ads.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/Yw346NsYCr0/hqdefault.jpg",
-           "uploadDate": "2026-11-02T15:22:26+00:00",
-           "embedUrl": "https://www.youtube.com/embed/Yw346NsYCr0",
-           "url": "https://www.youtube.com/watch?v=Yw346NsYCr0",
-           "duration": "PT1M15S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 39,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Jev Buddy",
-          "url": "https://jevbuddy.yourupskill.com",
-          "description": "A friendly developer guide to an AI decision model. It explains typed questions and calibrated answers with code examples, twelve business use cases, a live playground and a cost calculator.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Developer docs, AI, Reference, Learning & guides",
-          "applicationCategory": "EducationalApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Jev Buddy in about a minute",
-           "description": "Jev Buddy is a free developer guide to Jev, TypeSafe AI's decision model: send state and typed questions, get typed answers with calibrated probabilities instead of text to parse.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/pGgzeKsxuk0/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:11:27+00:00",
-           "embedUrl": "https://www.youtube.com/embed/pGgzeKsxuk0",
-           "url": "https://www.youtube.com/watch?v=pGgzeKsxuk0",
-           "duration": "PT1M16S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 40,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Tai Chi Please",
-          "url": "https://taichiplease.arvifun.com",
-          "description": "Gentle morning tai chi with a 3D teacher. Guided tai chi, qigong and lymph self-massage sessions in a bamboo forest, a path through the 24-step form and a practice journal, with no sign-up needed to start.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Fitness, Animation, Wellness, Learning & guides",
-          "applicationCategory": "HealthApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Tai Chi Please in about a minute",
-           "description": "Tai Chi Please is a gentle morning practice in a bamboo forest: guided tai chi, qigong and lymphatic self-massage with a calm 3D teacher. Free, no ads, and no sign-up to try.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/arxqoGf9PlM/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:08:17+00:00",
-           "embedUrl": "https://www.youtube.com/embed/arxqoGf9PlM",
-           "url": "https://www.youtube.com/watch?v=arxqoGf9PlM",
-           "duration": "PT1M15S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 41,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Brain Mechanic",
-          "url": "https://brainmechanic.arkvital.com",
-          "description": "An owner's manual for the mind, written like a car repair guide. Look up what you're going through in plain words, run free self-checks, and explore how upbringing wires people, with 41 tools to work on it. For reflection, not medical advice.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Wellness, Reference, Self-checks, Learning & guides",
-          "applicationCategory": "HealthApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Brain Mechanic in about a minute",
-           "description": "Brain Mechanic is the owner's manual for your mind, written like a car repair manual. Look up what you're going through in plain words, tick the warning lights you notice, and leave with practical tools and a work order for a real professional.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/5BWx9DjbcDs/hqdefault.jpg",
-           "uploadDate": "2026-11-02T15:22:20+00:00",
-           "embedUrl": "https://www.youtube.com/embed/5BWx9DjbcDs",
-           "url": "https://www.youtube.com/watch?v=5BWx9DjbcDs",
-           "duration": "PT1M14S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 42,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Little Hero Books",
-          "url": "https://littleheroapp.com",
-          "description": "Picture books that star your child. Parents design a cartoon look-alike, pick one of twelve classic fairy tales retold for ages 3 to 6, and the child is drawn into every page, ready to read aloud, colour in, repaint in six art styles or download as a print-ready PDF.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Kids, Books, PDF, Learning & guides",
-          "applicationCategory": "EducationalApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Little Hero Books in about a minute",
-           "description": "Little Hero Books makes picture books starring your child. Design a cartoon look-alike of your little one, pick a classic fairy tale, and read it on screen or print it.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/lpY_f2LUTdI/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:11:19+00:00",
-           "embedUrl": "https://www.youtube.com/embed/lpY_f2LUTdI",
-           "url": "https://www.youtube.com/watch?v=lpY_f2LUTdI",
-           "duration": "PT1M15S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 43,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "AI Expert",
-          "url": "https://aiexpert.yourupskill.com",
-          "description": "Free training for engineers who build AI that holds up in production. Seven programs cover context engineering, production RAG, agents, evals, security and LLMOps, with 252 drills, hands-on labs, 18 real incident files and certificates anyone can verify.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "EdTech, AI, Certification, Learning & guides",
-          "applicationCategory": "EducationalApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "AI Expert in about a minute",
-           "description": "AI Expert is free training and certification for AI engineers who want their AI products to hold up in production, not just in a demo: seven programs, sourced briefings, drills, browser labs, real incident files and exams with certificates anyone can verify.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/bZcM4sIz4kQ/hqdefault.jpg",
-           "uploadDate": "2026-11-09T01:03:05-08:00",
-           "embedUrl": "https://www.youtube.com/embed/bZcM4sIz4kQ",
-           "url": "https://www.youtube.com/watch?v=bZcM4sIz4kQ",
-           "duration": "PT1M19S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 44,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "ML Showcase",
-          "url": "https://ml.arvioffice.com",
-          "description": "A museum of what machine learning can take off your hands. 52 working exhibits in 10 halls run right in the page on a saved sample, your camera, microphone and photos, or your own Claude key: face tracking, private transcripts, voices, background removal, receipt reading, meaning search and agents, each with install steps and a starter script.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Machine learning, In the browser, No account needed, Learning & guides",
-          "applicationCategory": "EducationalApplication",
-          "operatingSystem": "Web"
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 45,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Product Expert",
-          "url": "https://productexpert.yourupskill.com",
-          "description": "Free training for product managers ready to lead product. Eight programs cover strategy, discovery and experiments, metrics and pricing, the P&L, org design, executive influence and AI products, with 288 drills, in-browser labs, 22 real case files and certificates anyone can verify.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "EdTech, Product leadership, Certification, Learning & guides",
-          "applicationCategory": "EducationalApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Product Expert in about a minute",
-           "description": "Product Expert is free, senior-level training and certification for product managers preparing to become a Director of Product: eight programs, sourced briefings, \"Director's call?\" drills, browser labs, real case files and exams with certificates anyone can verify.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/wPLbvs9qoKU/hqdefault.jpg",
-           "uploadDate": "2026-11-09T01:03:12-08:00",
-           "embedUrl": "https://www.youtube.com/embed/wPLbvs9qoKU",
-           "url": "https://www.youtube.com/watch?v=wPLbvs9qoKU",
-           "duration": "PT1M34S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 46,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "QA Mastery",
-          "url": "https://qamastery.yourupskill.com",
-          "description": "Free training for software testers and quality engineers in the AI era. Eight programs go from bug reports and test automation to testing LLM products, prompt injection, accessibility and leading quality, with 288 drills, five in-browser labs, 24 real case files, a bug report clinic and certificates anyone can verify.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "EdTech, Software testing, Certification, Learning & guides",
-          "applicationCategory": "EducationalApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "QA Mastery in about a minute",
-           "description": "QA Mastery is free training and certification for software testers and quality engineers in the AI era: eight programs, sourced briefings, green-or-red drills, browser labs, real case files, a bug report clinic and exams with certificates anyone can verify.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/IpJGW0sR5jI/hqdefault.jpg",
-           "uploadDate": "2026-11-28T04:40:23+00:00",
-           "embedUrl": "https://www.youtube.com/embed/IpJGW0sR5jI",
-           "url": "https://www.youtube.com/watch?v=IpJGW0sR5jI",
-           "duration": "PT1M25S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 47,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Dealcraft",
-          "url": "https://dealcraft.yourupskill.com",
-          "description": "Free business development training for founders, reps and consultants. Eight programs go from finding the right clients and cold outreach to discovery, negotiation, contracts, partnerships and market expansion, with 288 drills, labs and verifiable certificates.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "EdTech, Business development, Certification, Learning & guides",
-          "applicationCategory": "EducationalApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Dealcraft in about a minute",
-           "description": "Dealcraft is free, deeply researched business development training and certification: finding clients, growing into new markets, building partnerships and signing deals. Eight programs, sourced briefings, \"Smart move or red flag?\" drills, browser labs, real case files and exams with certificates anyone can verify.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/_32XRPkuZwM/hqdefault.jpg",
-           "uploadDate": "2026-12-07T02:05:02+00:00",
-           "embedUrl": "https://www.youtube.com/embed/_32XRPkuZwM",
-           "url": "https://www.youtube.com/watch?v=_32XRPkuZwM",
-           "duration": "PT1M18S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 48,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Innovation Lead",
-          "url": "https://innovation.yourupskill.com",
-          "description": "Free training for strategy and innovation leads, pre-sales consultants and forward-deployed engineers at AI, data and software firms. Two separate classes, English and Québec French, each with eight programs on enterprise deals and RFPs, business cases, AI hype versus impact, data, modernization and executive workshops, plus a five-question gap quiz, labs and verifiable certificates.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "EdTech, Consulting, Certification, Learning & guides",
-          "applicationCategory": "EducationalApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Dealcraft in about a minute",
-           "description": "Dealcraft is free, deeply researched business development training and certification: finding clients, growing into new markets, building partnerships and signing deals. Eight programs, sourced briefings, \"Smart move or red flag?\" drills, browser labs, real case files and exams with certificates anyone can verify.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/_32XRPkuZwM/hqdefault.jpg",
-           "uploadDate": "2026-12-07T02:05:02+00:00",
-           "embedUrl": "https://www.youtube.com/embed/_32XRPkuZwM",
-           "url": "https://www.youtube.com/watch?v=_32XRPkuZwM",
-           "duration": "PT1M18S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 49,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Sales Objections Trainer",
-          "url": "https://salesobjections.yourupskill.com",
-          "description": "A practice gym for people who sell software, SaaS, engineering services and contracts. 1,000 researched buyer objections, each with a model answer written for its situation and medium, from a phone call to RFP redlines. Users hear the buyer in a natural AI voice made locally, answer out loud and record it, hear what works, rate themselves and keep notes, while spaced repetition brings back the ones they miss. Ten objections are free; the other 990 are a paid pack.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "EdTech, Sales training, Audio, Learning & guides",
-          "applicationCategory": "EducationalApplication",
-          "operatingSystem": "Web"
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 50,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Spoken Miles",
-          "url": "https://spokenmiles.com",
-          "description": "Audio language lessons made for the car. Learners hear a phrase in English, say it out loud in Spanish, French or Italian, then hear the answer, with every phrase timed to come back just before it would be forgotten. 600 lessons in four courses, offline saving for drives with no signal, gift cards and lifetime checkout through Stripe.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "EdTech, Audio, E-commerce, Learning & guides",
-          "applicationCategory": "EducationalApplication",
-          "operatingSystem": "Web"
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 51,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Master Investor",
-          "url": "https://masterinvestor.yourupskill.com",
-          "description": "Free investing lessons from a first index fund to how quants work. Nine tracks and 54 short lessons cover valuing a company, where data comes from, portfolio risk, trading and factor models, each ending with question cards whose answers stay hidden until you reveal them, plus seven calculators and a library of data sources and GitHub projects.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "EdTech, Investing, Finance, Learning & guides",
-          "applicationCategory": "EducationalApplication",
-          "operatingSystem": "Web"
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 52,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Subsudo",
-          "url": "https://subsudo.com",
-          "description": "A virtual fight club. Shadow-box one round with your phone in your fist or in front of your laptop camera, send it as a sealed call-out to anyone in the world, and three automatic judges score the bout.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Game, Motion sensors, Computer vision, Engaging games",
-          "applicationCategory": "GameApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Subsudo in about a minute",
-           "description": "Subsudo is a free virtual fight club. Shadow-box one round with your phone in your fist or in front of your laptop camera, send it to anyone in the world, and let three judges decide.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/ECTqEf17FOg/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:08:26+00:00",
-           "embedUrl": "https://www.youtube.com/embed/ECTqEf17FOg",
-           "url": "https://www.youtube.com/watch?v=ECTqEf17FOg",
-           "duration": "PT1M12S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 53,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "QuickyBricks",
-          "url": "https://quickybricks.com",
-          "description": "A silly 3D game for kids and their grown-ups. Every character is a squishy cube that does something different on each of its six sides, and cubes that hold hands in the shared World grow a family.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "3D, Multiplayer, Kids, Engaging games",
-          "applicationCategory": "GameApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "QuickyBricks in about a minute",
-           "description": "QuickyBricks is a silly 3D cube game for kids, played with a grown-up. Roll your squishy cube and whatever lands on top happens: BOING! TOOT-TOOT! LOVEY-DOVEY! Free, with no ads, right in the browser.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/7AX1pujnTy0/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:09:27+00:00",
-           "embedUrl": "https://www.youtube.com/embed/7AX1pujnTy0",
-           "url": "https://www.youtube.com/watch?v=7AX1pujnTy0",
-           "duration": "PT1M11S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 54,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "ToonyLoony",
-          "url": "https://toonyloony.com",
-          "description": "A cartoon studio for kids, right in the browser. Build characters from parts on joints and sticks, animate them with keyframes, then hold and drag them across the stage to record a movie with voices, sound effects and music.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Kids, Animation, Creative tools, Engaging games",
-          "applicationCategory": "GameApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "ToonyLoony in about a minute",
-           "description": "ToonyLoony is a free cartoon studio in the browser for young creators and their grown-ups. Build a character, teach it moves, then press and hold it on the stage and drag it around: ToonyLoony records every step.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/mfsUukKdXQY/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:08:07+00:00",
-           "embedUrl": "https://www.youtube.com/embed/mfsUukKdXQY",
-           "url": "https://www.youtube.com/watch?v=mfsUukKdXQY",
-           "duration": "PT1M15S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 55,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "BusyBun",
-          "url": "https://busybun.com",
-          "description": "A gamified, slightly obsessive hunt for steamed-dumpling ingredients. Run errands, clear pests and fill your bun across 18 hand-built levels.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Game, Level editor, Canvas, Engaging games",
-          "applicationCategory": "GameApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "BusyBun in about a minute",
-           "description": "Busy Bun is a free, cosy adventure game you play right in your browser. You're a little bao bun: run errands for the neighbours, fill your bun with meat, Steam Dash through pests and smash their nests.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/mFIuuENN_nI/hqdefault.jpg",
-           "uploadDate": "2026-11-02T15:22:33+00:00",
-           "embedUrl": "https://www.youtube.com/embed/mFIuuENN_nI",
-           "url": "https://www.youtube.com/watch?v=mFIuuENN_nI",
-           "duration": "PT1M9S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 56,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "DoremiRoad",
-          "url": "https://doremiroad.com",
-          "description": "A game for the musically inclined: learn theory by conquering a map. Play with a MIDI keyboard, your computer keys or touch.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "EdTech, Web MIDI, Game, Engaging games",
-          "applicationCategory": "GameApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "DoremiRoad in about a minute",
-           "description": "Doremi Road is a free piano game that teaches music theory like a road trip: 9 territories and 42 levels across the Realm of Harmony, from your first C to the circle of fifths. Play as a guest, no account needed.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/RXNcbqR-jRs/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:12:39+00:00",
-           "embedUrl": "https://www.youtube.com/embed/RXNcbqR-jRs",
-           "url": "https://www.youtube.com/watch?v=RXNcbqR-jRs",
-           "duration": "PT1M15S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 57,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "City Fun Time",
-          "url": "https://cityfuntime.arvifun.com",
-          "description": "A life-sim game played on your real streets. Type your address and your neighbourhood is rebuilt in 3D from the map, then work your way up from $20 and a couch to friends, love, fifteen businesses and every block, across 153 missions.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "3D, Game, Maps, Engaging games",
-          "applicationCategory": "GameApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "City Fun Time in about a minute",
-           "description": "City Fun Time is a free life-sim game on your real streets. Type any address on Earth and the neighbourhood around it becomes a 3D city, built from OpenStreetMap, with missions at real cafés, bakeries and parks. No ads, no download.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/-Eenu0iTZXI/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:12:52+00:00",
-           "embedUrl": "https://www.youtube.com/embed/-Eenu0iTZXI",
-           "url": "https://www.youtube.com/watch?v=-Eenu0iTZXI",
-           "duration": "PT1M11S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 58,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Mafia Camp",
-          "url": "https://mafiacamp.arvifun.com",
-          "description": "Mafia on a video call, for three to ten friends. Everyone joins from the browser with no account, gets a secret role at Camp Moonlake, and the call follows the game: at night only the Mafia can see and hear each other.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Game, Live video, Multiplayer, Engaging games",
-          "applicationCategory": "GameApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Mafia Camp in about a minute",
-           "description": "Mafia Camp is a video party game for 3 to 10 friends. Everyone joins one video call in the browser, gets a secret role and plays Mafia (Werewolf) at Camp Moonlake. No accounts.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/gDPcBrwAhtI/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:11:06+00:00",
-           "embedUrl": "https://www.youtube.com/embed/gDPcBrwAhtI",
-           "url": "https://www.youtube.com/watch?v=gDPcBrwAhtI",
-           "duration": "PT1M9S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 59,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "PhotoHunt",
-          "url": "https://photohunt.arvifun.com",
-          "description": "A birthday photo treasure hunt, set up in five minutes. Snap things around the house, the kids join by scanning a QR code and race to find and photograph them, with voice riddles, 100 party tasks and photo bingo for the little ones.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Kids, Family, Image processing, Engaging games",
-          "applicationCategory": "GameApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "PhotoHunt in about a minute",
-           "description": "PhotoHunt turns your house into a photo treasure hunt for a kids' birthday party. Snap a few things with your phone, show the code, and the kids race around with a tablet to find and photograph them.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/FHK7txELJ58/hqdefault.jpg",
-           "uploadDate": "2026-11-08T18:32:30+00:00",
-           "embedUrl": "https://www.youtube.com/embed/FHK7txELJ58",
-           "url": "https://www.youtube.com/watch?v=FHK7txELJ58",
-           "duration": "PT1M7S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 60,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Campfire",
-          "url": "https://campfire.arvifun.com",
-          "description": "A campfire that never burns the same way twice. The flames come from a live fluid simulation, logs dry, char and fall in, and every crackle is made on the spot, across three campsites with their own night sounds and a sleep timer.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "GPU pipeline, Web Audio, No account needed, Engaging games",
-          "applicationCategory": "GameApplication",
-          "operatingSystem": "Web"
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 61,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "PowerPipes",
-          "url": "https://powerpipes.yourupskill.com",
-          "description": "Learn to sing on a road trip across America. Sing into the microphone and Pip the songbird flies on your voice: hit the notes to earn stars across 40 stops from Broadway to Hollywood, with 13 classic songs, a practice room and a daily warm-up.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Pitch detection, Web Audio, No account needed, Engaging games",
-          "applicationCategory": "GameApplication",
-          "operatingSystem": "Web"
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 62,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "Snackpuncher",
-          "url": "https://snackpuncher.arvifun.com",
-          "description": "A VR boxing quest against an army of googly-eyed fast food. Punch, duck and block your way across ten lands in a Meta Quest headset, free 41 villagers and collect 100 treasures, while a workout log counts every muscle you used.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "VR, Fitness, Game, VR & mixed reality",
-          "applicationCategory": "GameApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Snackpuncher in about a minute",
-           "description": "Snackpuncher is a free VR punching quest for Meta Quest: the Greasy Horde, cartoon fast food with googly eyes, has overrun the realm of Nourra, and every battle you fight is a workout. No install, no ads, nothing to buy.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/YsGjeRjVZMY/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:08:31+00:00",
-           "embedUrl": "https://www.youtube.com/embed/YsGjeRjVZMY",
-           "url": "https://www.youtube.com/watch?v=YsGjeRjVZMY",
-           "duration": "PT1M15S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 63,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "WallTracer",
-          "url": "https://walltracer.arvifun.com",
-          "description": "A virtual projector for tracing pictures onto real walls. Pin a picture to your wall at its true size in a Meta Quest headset, lock it in place and trace it with a pencil, then pinch your free hand to hide it and check your lines.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "Mixed reality, DIY, Image processing, VR & mixed reality",
-          "applicationCategory": "DesignApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "WallTracer in about a minute",
-           "description": "WallTracer turns your headset into a projector: pick a picture, pin it to your real wall in passthrough on a Meta Quest, lock it, and trace it with a pencil. Free, with no projector and no dark room.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/TavbKRtrFuw/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:07:50+00:00",
-           "embedUrl": "https://www.youtube.com/embed/TavbKRtrFuw",
-           "url": "https://www.youtube.com/watch?v=TavbKRtrFuw",
-           "duration": "PT1M16S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 64,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "MrBigStage",
-          "url": "https://mrbigstage.yourupskill.com",
-          "description": "Rehearse your talk in front of a 3D audience that reacts to you. Speak in VR or on a screen and get coached on pace, pauses, filler words, projection and eye contact, all blended into one confidence score.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "VR, Voice analysis, Coaching, VR & mixed reality",
-          "applicationCategory": "EducationalApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "MrBigStage in about a minute",
-           "description": "Rehearse your next talk on a real-feeling stage: give it to a 3D crowd that reacts, with a live coach, then get one Stage Confidence score.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/UuQabze-btg/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:10:29+00:00",
-           "embedUrl": "https://www.youtube.com/embed/UuQabze-btg",
-           "url": "https://www.youtube.com/watch?v=UuQabze-btg",
-           "duration": "PT1M13S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 65,
-         "item": {
-          "@type": "SoftwareApplication",
-          "name": "VRtoToon",
-          "url": "https://vrtotoon.arvifun.com",
-          "description": "A cartoon studio where one actor plays every role. Perform each character yourself in a VR headset or with the mouse, direct the takes on your computer, and export video, subtitles or a Blender kit.",
-          "creator": {
-           "@id": "https://addanapp.com/#org"
-          },
-          "keywords": "VR, Animation, Creative tools, VR & mixed reality",
-          "applicationCategory": "GameApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "VRtoToon in about a minute",
-           "description": "VRtoToon is a free cartoon studio in your browser where one actor plays every role. Put on a VR headset and your head, hands and voice drive a 3D toon; then play the next character while the first one acts around you.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/wXfPmsZW_tA/hqdefault.jpg",
-           "uploadDate": "2026-11-04T07:21:48+00:00",
-           "embedUrl": "https://www.youtube.com/embed/wXfPmsZW_tA",
-           "url": "https://www.youtube.com/watch?v=wXfPmsZW_tA",
-           "duration": "PT1M16S"
-          }
-         }
-        },
-        {
-         "@type": "ListItem",
-         "position": 66,
-         "item": {
-          "@type": "SoftwareApplication",
           "name": "Topameal",
           "url": "https://topameal.com",
           "description": "A shop-and-cook planner built around one fancy sauce over the rice, pasta and potatoes you already have. It writes one merged shopping list, orders the week so nothing spoils, and counts the dishes you will wash.",
           "creator": {
            "@id": "https://addanapp.com/#org"
           },
-          "keywords": "Mobile-first, Meal planning, Shared lists, Mobile-style apps",
+          "keywords": "Mobile-first, Meal planning, Shared lists, YourUpskill",
           "applicationCategory": "LifestyleApplication",
           "operatingSystem": "Web",
           "subjectOf": {
@@ -2544,59 +964,49 @@ native_deps:
         },
         {
          "@type": "ListItem",
-         "position": 67,
+         "position": 2,
          "item": {
           "@type": "SoftwareApplication",
-          "name": "Logsteps",
-          "url": "https://logsteps.com",
-          "description": "Walk slowly around a room with your phone and get a 3D model of it. Step back inside, replay your walk, measure walls, pin notes and share the room with a link.",
+          "name": "Twoinlove",
+          "url": "https://twoinlove.yourupskill.com",
+          "description": "A free relationship helper for adults 25 and over, in any couple. Find what keeps going wrong in plain words, take check-ups such as the four horsemen, learn short lessons, pack old hurts into sealed boxes, and grow together with small weekly habits.",
           "creator": {
            "@id": "https://addanapp.com/#org"
           },
-          "keywords": "Mobile-first, 3D, GPU pipeline, Mobile-style apps",
-          "applicationCategory": "LifestyleApplication",
-          "operatingSystem": "Web",
-          "subjectOf": {
-           "@type": "VideoObject",
-           "name": "Logsteps in about a minute",
-           "description": "Logsteps turns a slow walk around a room with your phone into a 3D model you can step back into, measure, pin notes on, share with a link and edit on your computer. Free, with no app to install.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/tLUZzG1_Jz0/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:11:13+00:00",
-           "embedUrl": "https://www.youtube.com/embed/tLUZzG1_Jz0",
-           "url": "https://www.youtube.com/watch?v=tLUZzG1_Jz0",
-           "duration": "PT1M5S"
-          }
+          "keywords": "Relationships, Self-help, Couples, YourUpskill",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web"
          }
         },
         {
          "@type": "ListItem",
-         "position": 68,
+         "position": 3,
          "item": {
           "@type": "SoftwareApplication",
-          "name": "PoundFighter",
-          "url": "https://poundfighter.com",
-          "description": "A quick exercise motivator. Micro-workouts become monster fights, and the microphone counts your reps: grunt, clap or shout \"HUP!\".",
+          "name": "MrBigStage",
+          "url": "https://mrbigstage.yourupskill.com",
+          "description": "Rehearse your talk in front of a 3D audience that reacts to you. Speak in VR or on a screen and get coached on pace, pauses, filler words, projection and eye contact, all blended into one confidence score.",
           "creator": {
            "@id": "https://addanapp.com/#org"
           },
-          "keywords": "Mobile-first, Voice, Fitness, Mobile-style apps",
-          "applicationCategory": "LifestyleApplication",
+          "keywords": "VR, Voice analysis, Coaching, YourUpskill",
+          "applicationCategory": "EducationalApplication",
           "operatingSystem": "Web",
           "subjectOf": {
            "@type": "VideoObject",
-           "name": "PoundFighter in about a minute",
-           "description": "PoundFighter turns micro workouts into a monster-collecting game. Do a one-minute fight in bed, at your desk or standing, count your reps by voice, and capture the monster you beat.",
-           "thumbnailUrl": "https://i.ytimg.com/vi/X7OTOzRsGy8/hqdefault.jpg",
-           "uploadDate": "2026-11-02T18:09:51+00:00",
-           "embedUrl": "https://www.youtube.com/embed/X7OTOzRsGy8",
-           "url": "https://www.youtube.com/watch?v=X7OTOzRsGy8",
+           "name": "MrBigStage in about a minute",
+           "description": "Rehearse your next talk on a real-feeling stage: give it to a 3D crowd that reacts, with a live coach, then get one Stage Confidence score.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/UuQabze-btg/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:10:29+00:00",
+           "embedUrl": "https://www.youtube.com/embed/UuQabze-btg",
+           "url": "https://www.youtube.com/watch?v=UuQabze-btg",
            "duration": "PT1M13S"
           }
          }
         },
         {
          "@type": "ListItem",
-         "position": 69,
+         "position": 4,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Parapeet",
@@ -2605,7 +1015,7 @@ native_deps:
           "creator": {
            "@id": "https://addanapp.com/#org"
           },
-          "keywords": "Mobile-first, Language learning, App rebuild, Mobile-style apps",
+          "keywords": "Mobile-first, Language learning, App rebuild, YourUpskill",
           "applicationCategory": "LifestyleApplication",
           "operatingSystem": "Web",
           "subjectOf": {
@@ -2622,7 +1032,1651 @@ native_deps:
         },
         {
          "@type": "ListItem",
+         "position": 5,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Marguru",
+          "url": "https://marguru.yourupskill.com",
+          "description": "Market your business the way an ad agency would. Describe the business in three minutes and get 25 to 35 copy-ready AI prompts, filled in and ordered stage by stage, from strategy and Google Maps to ads, content and measurement.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Marketing, Prompt playbooks, Small business, YourUpskill",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Marguru in about a minute",
+           "description": "Marguru is your pocket marketing agency for small business owners. Describe your business in about three minutes and get a step-by-step playbook of 25 to 35 copy-ready AI prompts, filled in with your details and ordered the way an agency does the work.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/bTpH6t4KN2o/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:10:42+00:00",
+           "embedUrl": "https://www.youtube.com/embed/bTpH6t4KN2o",
+           "url": "https://www.youtube.com/watch?v=bTpH6t4KN2o",
+           "duration": "PT1M14S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 6,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "C-Suite Coach",
+          "url": "https://csuitecoach.yourupskill.com",
+          "description": "Executive training for current and future C-suite leaders. Members study 24 real business cases, drill with spaced repetition, practise boardroom decisions in written challenges and earn certificates with public verification codes.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "EdTech, Coaching, Certification, YourUpskill",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "C-Suite Coach in about a minute",
+           "description": "C-Suite Coach is executive education and certification for current and aspiring C-suite leaders: seven programs, real boardroom cases, scenario challenges and spaced-repetition drills, with credentials anyone can verify.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/Z5MC3w_B89A/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:12:47+00:00",
+           "embedUrl": "https://www.youtube.com/embed/Z5MC3w_B89A",
+           "url": "https://www.youtube.com/watch?v=Z5MC3w_B89A",
+           "duration": "PT1M12S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 7,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Osinty",
+          "url": "https://osinty.yourupskill.com",
+          "description": "An open-source intelligence academy for private investigators. Twenty-four lessons in a noir detective's office, six fictional case files worked in a simulated search terminal, and a corkboard casebook of your own.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "EdTech, Simulations, Investigation, YourUpskill",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Osinty in about a minute",
+           "description": "Osinty is a free open-source intelligence (OSINT) academy styled like a private eye's office. Learn how investigators find answers in public information, then practise on fictional case files in a simulated search terminal. Legally, ethically, step by step.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/3AZprKF2iH0/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:10:17+00:00",
+           "embedUrl": "https://www.youtube.com/embed/3AZprKF2iH0",
+           "url": "https://www.youtube.com/watch?v=3AZprKF2iH0",
+           "duration": "PT1M12S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 8,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Business Buddy",
+          "url": "https://businessbuddy.yourupskill.com",
+          "description": "How to open a small business in Montréal, step by step. Guides for barbers, bakeries, cleaning services, food trucks and more cover permits, boroughs, taxes, real costs and the money maths, and members turn a guide into their own launch plan.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Reference, Small business, Planning, YourUpskill",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Business Buddy in about a minute",
+           "description": "Business Buddy is a free, step-by-step guide to opening a one- or two-person business in Montréal: the permits, the borough, the taxes, the real costs and the money maths, with links to the official sources. No ads.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/Yw346NsYCr0/hqdefault.jpg",
+           "uploadDate": "2026-11-02T15:22:26+00:00",
+           "embedUrl": "https://www.youtube.com/embed/Yw346NsYCr0",
+           "url": "https://www.youtube.com/watch?v=Yw346NsYCr0",
+           "duration": "PT1M15S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 9,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Jev Buddy",
+          "url": "https://jevbuddy.yourupskill.com",
+          "description": "A friendly developer guide to an AI decision model. It explains typed questions and calibrated answers with code examples, twelve business use cases, a live playground and a cost calculator.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Developer docs, AI, Reference, YourUpskill",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Jev Buddy in about a minute",
+           "description": "Jev Buddy is a free developer guide to Jev, TypeSafe AI's decision model: send state and typed questions, get typed answers with calibrated probabilities instead of text to parse.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/pGgzeKsxuk0/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:11:27+00:00",
+           "embedUrl": "https://www.youtube.com/embed/pGgzeKsxuk0",
+           "url": "https://www.youtube.com/watch?v=pGgzeKsxuk0",
+           "duration": "PT1M16S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 10,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "PowerPipes",
+          "url": "https://powerpipes.yourupskill.com",
+          "description": "Learn to sing on a road trip across America. Sing into the microphone and Pip the songbird flies on your voice: hit the notes to earn stars across 40 stops from Broadway to Hollywood, with 13 classic songs, a practice room and a daily warm-up.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Pitch detection, Web Audio, No account needed, YourUpskill",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 11,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "AI Expert",
+          "url": "https://aiexpert.yourupskill.com",
+          "description": "Free training for engineers who build AI that holds up in production. Seven programs cover context engineering, production RAG, agents, evals, security and LLMOps, with 252 drills, hands-on labs, 18 real incident files and certificates anyone can verify.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "EdTech, AI, Certification, YourUpskill",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "AI Expert in about a minute",
+           "description": "AI Expert is free training and certification for AI engineers who want their AI products to hold up in production, not just in a demo: seven programs, sourced briefings, drills, browser labs, real incident files and exams with certificates anyone can verify.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/bZcM4sIz4kQ/hqdefault.jpg",
+           "uploadDate": "2026-11-09T01:03:05-08:00",
+           "embedUrl": "https://www.youtube.com/embed/bZcM4sIz4kQ",
+           "url": "https://www.youtube.com/watch?v=bZcM4sIz4kQ",
+           "duration": "PT1M19S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 12,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "CAF Guide",
+          "url": "https://cafguide.yourupskill.com",
+          "description": "A free, unofficial study app for learning about the Canadian Armed Forces, made by a civilian. Applicants and recruits work through 37 modules on ranks, structure, training, doctrine and history, answer about 2,600 flashcards from memory, and see each card again just before they would forget it. It is not affiliated with or endorsed by the Department of National Defence or the Canadian Armed Forces.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "EdTech, Flashcards, Spaced repetition, YourUpskill",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 13,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Product Expert",
+          "url": "https://productexpert.yourupskill.com",
+          "description": "Free training for product managers ready to lead product. Eight programs cover strategy, discovery and experiments, metrics and pricing, the P&L, org design, executive influence and AI products, with 288 drills, in-browser labs, 22 real case files and certificates anyone can verify.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "EdTech, Product leadership, Certification, YourUpskill",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Product Expert in about a minute",
+           "description": "Product Expert is free, senior-level training and certification for product managers preparing to become a Director of Product: eight programs, sourced briefings, \"Director's call?\" drills, browser labs, real case files and exams with certificates anyone can verify.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/wPLbvs9qoKU/hqdefault.jpg",
+           "uploadDate": "2026-11-09T01:03:12-08:00",
+           "embedUrl": "https://www.youtube.com/embed/wPLbvs9qoKU",
+           "url": "https://www.youtube.com/watch?v=wPLbvs9qoKU",
+           "duration": "PT1M34S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 14,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "QA Mastery",
+          "url": "https://qamastery.yourupskill.com",
+          "description": "Free training for software testers and quality engineers in the AI era. Eight programs go from bug reports and test automation to testing LLM products, prompt injection, accessibility and leading quality, with 288 drills, five in-browser labs, 24 real case files, a bug report clinic and certificates anyone can verify.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "EdTech, Software testing, Certification, YourUpskill",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "QA Mastery in about a minute",
+           "description": "QA Mastery is free training and certification for software testers and quality engineers in the AI era: eight programs, sourced briefings, green-or-red drills, browser labs, real case files, a bug report clinic and exams with certificates anyone can verify.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/IpJGW0sR5jI/hqdefault.jpg",
+           "uploadDate": "2026-11-28T04:40:23+00:00",
+           "embedUrl": "https://www.youtube.com/embed/IpJGW0sR5jI",
+           "url": "https://www.youtube.com/watch?v=IpJGW0sR5jI",
+           "duration": "PT1M25S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 15,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Dealcraft",
+          "url": "https://dealcraft.yourupskill.com",
+          "description": "Free business development training for founders, reps and consultants. Eight programs go from finding the right clients and cold outreach to discovery, negotiation, contracts, partnerships and market expansion, with 288 drills, labs and verifiable certificates.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "EdTech, Business development, Certification, YourUpskill",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Dealcraft in about a minute",
+           "description": "Dealcraft is free, deeply researched business development training and certification: finding clients, growing into new markets, building partnerships and signing deals. Eight programs, sourced briefings, \"Smart move or red flag?\" drills, browser labs, real case files and exams with certificates anyone can verify.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/_32XRPkuZwM/hqdefault.jpg",
+           "uploadDate": "2026-12-07T02:05:02+00:00",
+           "embedUrl": "https://www.youtube.com/embed/_32XRPkuZwM",
+           "url": "https://www.youtube.com/watch?v=_32XRPkuZwM",
+           "duration": "PT1M18S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 16,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Innovation Lead",
+          "url": "https://innovation.yourupskill.com",
+          "description": "Free training for strategy and innovation leads, pre-sales consultants and forward-deployed engineers at AI, data and software firms. Two separate classes, English and Québec French, each with eight programs on enterprise deals and RFPs, business cases, AI hype versus impact, data, modernization and executive workshops, plus a five-question gap quiz, labs and verifiable certificates.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "EdTech, Consulting, Certification, YourUpskill",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 17,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Sales Objections Trainer",
+          "url": "https://salesobjections.yourupskill.com",
+          "description": "A practice gym for people who sell software, SaaS, engineering services and contracts. 1,000 researched buyer objections, each with a model answer written for its situation and medium, from a phone call to RFP redlines. Users hear the buyer in a natural AI voice made locally, answer out loud and record it, hear what works, rate themselves and keep notes, while spaced repetition brings back the ones they miss. Ten objections are free; the other 990 are a paid pack.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "EdTech, Sales training, Audio, YourUpskill",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 18,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Spoken Miles",
+          "url": "https://spokenmiles.com",
+          "description": "Audio language lessons made for the car. Learners hear a phrase in English, say it out loud in Spanish, French or Italian, then hear the answer, with every phrase timed to come back just before it would be forgotten. 600 lessons in four courses, offline saving for drives with no signal, gift cards and lifetime checkout through Stripe.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "EdTech, Audio, E-commerce, YourUpskill",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 19,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Master Investor",
+          "url": "https://masterinvestor.yourupskill.com",
+          "description": "Free investing lessons from a first index fund to how quants work. Nine tracks and 54 short lessons cover valuing a company, where data comes from, portfolio risk, trading and factor models, each ending with question cards whose answers stay hidden until you reveal them, plus seven calculators and a library of data sources and GitHub projects.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "EdTech, Investing, Finance, YourUpskill",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 20,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Subsudo",
+          "url": "https://subsudo.com",
+          "description": "A virtual fight club. Shadow-box one round with your phone in your fist or in front of your laptop camera, send it as a sealed call-out to anyone in the world, and three automatic judges score the bout.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Game, Motion sensors, Computer vision, ArviFun",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Subsudo in about a minute",
+           "description": "Subsudo is a free virtual fight club. Shadow-box one round with your phone in your fist or in front of your laptop camera, send it to anyone in the world, and let three judges decide.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/ECTqEf17FOg/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:08:26+00:00",
+           "embedUrl": "https://www.youtube.com/embed/ECTqEf17FOg",
+           "url": "https://www.youtube.com/watch?v=ECTqEf17FOg",
+           "duration": "PT1M12S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 21,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "QuickyBricks",
+          "url": "https://quickybricks.com",
+          "description": "A silly 3D game for kids and their grown-ups. Every character is a squishy cube that does something different on each of its six sides, and cubes that hold hands in the shared World grow a family.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "3D, Multiplayer, Kids, ArviFun",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "QuickyBricks in about a minute",
+           "description": "QuickyBricks is a silly 3D cube game for kids, played with a grown-up. Roll your squishy cube and whatever lands on top happens: BOING! TOOT-TOOT! LOVEY-DOVEY! Free, with no ads, right in the browser.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/7AX1pujnTy0/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:09:27+00:00",
+           "embedUrl": "https://www.youtube.com/embed/7AX1pujnTy0",
+           "url": "https://www.youtube.com/watch?v=7AX1pujnTy0",
+           "duration": "PT1M11S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 22,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "ToonyLoony",
+          "url": "https://toonyloony.com",
+          "description": "A cartoon studio for kids, right in the browser. Build characters from parts on joints and sticks, animate them with keyframes, then hold and drag them across the stage to record a movie with voices, sound effects and music.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Kids, Animation, Creative tools, ArviFun",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "ToonyLoony in about a minute",
+           "description": "ToonyLoony is a free cartoon studio in the browser for young creators and their grown-ups. Build a character, teach it moves, then press and hold it on the stage and drag it around: ToonyLoony records every step.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/mfsUukKdXQY/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:08:07+00:00",
+           "embedUrl": "https://www.youtube.com/embed/mfsUukKdXQY",
+           "url": "https://www.youtube.com/watch?v=mfsUukKdXQY",
+           "duration": "PT1M15S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 23,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Plan Friday",
+          "url": "https://planfriday.com",
+          "description": "The easy way to plan a weekend dinner with any group of friends. Send one link: friends pick the slots that suit them and say what they are bringing, with no account, and the host locks in the best night.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Social, Group planning, No account needed, ArviFun",
+          "applicationCategory": "LifestyleApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Plan Friday in about a minute",
+           "description": "Plan Friday is the quickest way to throw a last-minute weekend dinner party: make a party page, send one link, and your friends say which day suits them and what they're bringing. No accounts for guests.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/d7Gj5GCfeOc/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:09:59+00:00",
+           "embedUrl": "https://www.youtube.com/embed/d7Gj5GCfeOc",
+           "url": "https://www.youtube.com/watch?v=d7Gj5GCfeOc",
+           "duration": "PT1M9S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 24,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "OScreenplay",
+          "url": "https://oscreenplay.com",
+          "description": "A screenwriting studio that takes you from a half-formed idea to properly formatted pages. Pull a story spark, build characters who react like real people, then write while a script doctor flags what is missing.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Creative tools, Rich editor, Rule engine, ArviFun",
+          "applicationCategory": "DesignApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "OScreenplay in about a minute",
+           "description": "OScreenplay is a free screenwriting studio for one writer: from half an idea to properly formatted pages. Pull a story spark, build characters who react like people, plan your scenes and write in a real screenplay editor. No AI writes for you.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/niJntt5oVNU/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:10:22+00:00",
+           "embedUrl": "https://www.youtube.com/embed/niJntt5oVNU",
+           "url": "https://www.youtube.com/watch?v=niJntt5oVNU",
+           "duration": "PT1M10S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 25,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Yabanana",
+          "url": "https://yabanana.com",
+          "description": "A song-writing community for rappers, poets and pop writers. Write lyrics over twelve beats with rhymes, similes and metaphors one click away, then share them to a stage where others upvote, review and remix.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Community, Web Audio, Gamification, ArviFun",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Yabanana in about a minute",
+           "description": "Yabanana is a free songwriting app for rappers, poets and pop writers. Write your lyrics over real beats, with rhymes, similes and metaphors one click away. No ads, and no AI writing your lines.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/TwZemZxbquE/hqdefault.jpg",
+           "uploadDate": "2026-11-02T04:17:48+00:00",
+           "embedUrl": "https://www.youtube.com/embed/TwZemZxbquE",
+           "url": "https://www.youtube.com/watch?v=TwZemZxbquE",
+           "duration": "PT1M13S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 26,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Adorable Science",
+          "url": "https://adorablescience.com",
+          "description": "A multi-user science blog with a real editorial workflow. Writers draft, editors review and nothing is published until it has been approved.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "CMS, Roles & moderation, Publishing, ArviFun",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Adorable Science in about a minute",
+           "description": "Adorable Science is fuzzy-hearted, well-sourced science news written by the community. Anyone can write an article, and a Lab Director reviews every one before it's published.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/eoGeoGcAmg8/hqdefault.jpg",
+           "uploadDate": "2026-11-02T15:22:06+00:00",
+           "embedUrl": "https://www.youtube.com/embed/eoGeoGcAmg8",
+           "url": "https://www.youtube.com/watch?v=eoGeoGcAmg8",
+           "duration": "PT1M11S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 27,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "FunToPlan",
+          "url": "https://funtoplan.com",
+          "description": "A family to-do list where chores earn brownie points. Parents set the tasks, kids tick them off, and everyone can see who is ahead this week.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Family, Gamification, Productivity, ArviFun",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "FunToPlan in about a minute",
+           "description": "Fun To Plan is one shared board for families of 2 to 4: chores, plans and wish lists on sticky notes that look like your fridge door. Finish a task, earn brownie points, and let the points do the nagging.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/qWP3bxxPTWE/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:12:18+00:00",
+           "embedUrl": "https://www.youtube.com/embed/qWP3bxxPTWE",
+           "url": "https://www.youtube.com/watch?v=qWP3bxxPTWE",
+           "duration": "PT1M11S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 28,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "BusyBun",
+          "url": "https://busybun.com",
+          "description": "A gamified, slightly obsessive hunt for steamed-dumpling ingredients. Run errands, clear pests and fill your bun across 18 hand-built levels.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Game, Level editor, Canvas, ArviFun",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "BusyBun in about a minute",
+           "description": "Busy Bun is a free, cosy adventure game you play right in your browser. You're a little bao bun: run errands for the neighbours, fill your bun with meat, Steam Dash through pests and smash their nests.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/mFIuuENN_nI/hqdefault.jpg",
+           "uploadDate": "2026-11-02T15:22:33+00:00",
+           "embedUrl": "https://www.youtube.com/embed/mFIuuENN_nI",
+           "url": "https://www.youtube.com/watch?v=mFIuuENN_nI",
+           "duration": "PT1M9S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 29,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "DoremiRoad",
+          "url": "https://doremiroad.com",
+          "description": "A game for the musically inclined: learn theory by conquering a map. Play with a MIDI keyboard, your computer keys or touch.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "EdTech, Web MIDI, Game, ArviFun",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "DoremiRoad in about a minute",
+           "description": "Doremi Road is a free piano game that teaches music theory like a road trip: 9 territories and 42 levels across the Realm of Harmony, from your first C to the circle of fifths. Play as a guest, no account needed.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/RXNcbqR-jRs/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:12:39+00:00",
+           "embedUrl": "https://www.youtube.com/embed/RXNcbqR-jRs",
+           "url": "https://www.youtube.com/watch?v=RXNcbqR-jRs",
+           "duration": "PT1M15S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 30,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Snackpuncher",
+          "url": "https://snackpuncher.arvifun.com",
+          "description": "A VR boxing quest against an army of googly-eyed fast food. Punch, duck and block your way across ten lands in a Meta Quest headset, free 41 villagers and collect 100 treasures, while a workout log counts every muscle you used.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "VR, Fitness, Game, ArviFun",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Snackpuncher in about a minute",
+           "description": "Snackpuncher is a free VR punching quest for Meta Quest: the Greasy Horde, cartoon fast food with googly eyes, has overrun the realm of Nourra, and every battle you fight is a workout. No install, no ads, nothing to buy.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/YsGjeRjVZMY/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:08:31+00:00",
+           "embedUrl": "https://www.youtube.com/embed/YsGjeRjVZMY",
+           "url": "https://www.youtube.com/watch?v=YsGjeRjVZMY",
+           "duration": "PT1M15S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 31,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "WallTracer",
+          "url": "https://walltracer.arvifun.com",
+          "description": "A virtual projector for tracing pictures onto real walls. Pin a picture to your wall at its true size in a Meta Quest headset, lock it in place and trace it with a pencil, then pinch your free hand to hide it and check your lines.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Mixed reality, DIY, Image processing, ArviFun",
+          "applicationCategory": "DesignApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "WallTracer in about a minute",
+           "description": "WallTracer turns your headset into a projector: pick a picture, pin it to your real wall in passthrough on a Meta Quest, lock it, and trace it with a pencil. Free, with no projector and no dark room.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/TavbKRtrFuw/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:07:50+00:00",
+           "embedUrl": "https://www.youtube.com/embed/TavbKRtrFuw",
+           "url": "https://www.youtube.com/watch?v=TavbKRtrFuw",
+           "duration": "PT1M16S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 32,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "PoundFighter",
+          "url": "https://poundfighter.com",
+          "description": "A quick exercise motivator. Micro-workouts become monster fights, and the microphone counts your reps: grunt, clap or shout \"HUP!\".",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Mobile-first, Voice, Fitness, ArviFun",
+          "applicationCategory": "LifestyleApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "PoundFighter in about a minute",
+           "description": "PoundFighter turns micro workouts into a monster-collecting game. Do a one-minute fight in bed, at your desk or standing, count your reps by voice, and capture the monster you beat.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/X7OTOzRsGy8/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:09:51+00:00",
+           "embedUrl": "https://www.youtube.com/embed/X7OTOzRsGy8",
+           "url": "https://www.youtube.com/watch?v=X7OTOzRsGy8",
+           "duration": "PT1M13S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 33,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Reelstuber",
+          "url": "https://reelstuber.arvifun.com",
+          "description": "One long video in, a week of reels out. Reelstuber finds the best moments, reframes them to 9:16, adds word-by-word captions and exports MP4s, all inside the browser, so the video is never uploaded.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Video, On-device AI, Creative tools, ArviFun",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Reelstuber in about a minute",
+           "description": "Reelstuber turns one long video into a week of short reels for Instagram Reels, TikTok and YouTube Shorts, right in your browser. Your video is never uploaded.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/pjALr5WpIvM/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:09:15+00:00",
+           "embedUrl": "https://www.youtube.com/embed/pjALr5WpIvM",
+           "url": "https://www.youtube.com/watch?v=pjALr5WpIvM",
+           "duration": "PT1M14S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 34,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "VideoBlog Buddy",
+          "url": "https://videoblog.arvifun.com",
+          "description": "Record, edit and publish videos about what you build. Capture your screen and camera, trim pauses, zoom on clicks, add captions and music, then get a thumbnail, chapters and a direct YouTube upload, while recordings stay on your computer.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Video, Creative tools, YouTube, ArviFun",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "VideoBlog Buddy in about a minute",
+           "description": "VideoBlog Buddy is a free screen and camera recorder and video editor that runs in your browser, made for people who build apps. Record a demo, edit it, and publish it to YouTube, Shorts or Reels. Your recordings never leave your computer.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/Olt2yMqA_TI/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:07:57+00:00",
+           "embedUrl": "https://www.youtube.com/embed/Olt2yMqA_TI",
+           "url": "https://www.youtube.com/watch?v=Olt2yMqA_TI",
+           "duration": "PT1M8S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 35,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "ImgNovella",
+          "url": "https://imgnovella.arvifun.com",
+          "description": "A visual novel maker with no scripting. Build branching stories with characters, expressions, choices and multiple endings, then share a link or download a standalone game to sell on itch.io.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Creative tools, Game, No-code, ArviFun",
+          "applicationCategory": "DesignApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "ImgNovella in about a minute",
+           "description": "ImgNovella is a visual novel maker you use online: scenes, characters, branching choices and multiple endings, with no code to learn. Share your novel with a link, or package it as a game and sell it.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/TV4J74A9QkE/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:11:46+00:00",
+           "embedUrl": "https://www.youtube.com/embed/TV4J74A9QkE",
+           "url": "https://www.youtube.com/watch?v=TV4J74A9QkE",
+           "duration": "PT1M13S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 36,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Hookline",
+          "url": "https://hookline.arvifun.com",
+          "description": "A free LinkedIn writing studio. Write in your own voice, get the hook past the see-more fold, plan a calm posting rhythm and learn from your own analytics, with optional AI on your own key.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Marketing, Social, AI, ArviFun",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Hookline in about a minute",
+           "description": "Hookline is a free LinkedIn writing studio. Write posts in your own voice, see exactly where \"see more\" cuts them, and fix the hook before anyone scrolls past. No paid plan, no browser extension, and nothing posts without you.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/rgkcyhKM1T8/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:12:01+00:00",
+           "embedUrl": "https://www.youtube.com/embed/rgkcyhKM1T8",
+           "url": "https://www.youtube.com/watch?v=rgkcyhKM1T8",
+           "duration": "PT1M16S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 37,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "PerfectCast",
+          "url": "https://perfectcast.arvifun.com",
+          "description": "Fan-casting for romantasy readers. Every new book is listed with its characters, tropes and spice level; fans build celebrity collages for each role, swoon over each other's picks, and every character shows the fandom's favourite.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Community, Books, Social, ArviFun",
+          "applicationCategory": "SocialNetworkingApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "PerfectCast in about a minute",
+           "description": "PerfectCast is a free fan-casting site for romantasy readers. Pick a new release, cast its characters as a photo collage of the stars you'd choose, and watch the fandom crown its favourites. No ads.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/_pmaxTfTg38/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:10:09+00:00",
+           "embedUrl": "https://www.youtube.com/embed/_pmaxTfTg38",
+           "url": "https://www.youtube.com/watch?v=_pmaxTfTg38",
+           "duration": "PT1M8S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 38,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Make Your Own Clothes",
+          "url": "https://clothes.arvifun.com",
+          "description": "A tailor's shop for making your own clothes. It drafts real sewing patterns from your measurements, lets you redraw them, sews the pieces in 3D on a mannequin your size and writes a step-by-step making book.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "3D, DIY, Simulations, ArviFun",
+          "applicationCategory": "DesignApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Make Your Own Clothes in about a minute",
+           "description": "Make Your Own Clothes drafts real sewing patterns from your own measurements, the way tailors do, sews them together in 3D on a mannequin built from your numbers, and writes you a step-by-step making book.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/KHZVGQ4Py7M/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:10:48+00:00",
+           "embedUrl": "https://www.youtube.com/embed/KHZVGQ4Py7M",
+           "url": "https://www.youtube.com/watch?v=KHZVGQ4Py7M",
+           "duration": "PT1M16S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 39,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Tai Chi Please",
+          "url": "https://taichiplease.arvifun.com",
+          "description": "Gentle morning tai chi with a 3D teacher. Guided tai chi, qigong and lymph self-massage sessions in a bamboo forest, a path through the 24-step form and a practice journal, with no sign-up needed to start.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Fitness, Animation, Wellness, ArviFun",
+          "applicationCategory": "HealthApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Tai Chi Please in about a minute",
+           "description": "Tai Chi Please is a gentle morning practice in a bamboo forest: guided tai chi, qigong and lymphatic self-massage with a calm 3D teacher. Free, no ads, and no sign-up to try.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/arxqoGf9PlM/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:08:17+00:00",
+           "embedUrl": "https://www.youtube.com/embed/arxqoGf9PlM",
+           "url": "https://www.youtube.com/watch?v=arxqoGf9PlM",
+           "duration": "PT1M15S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 40,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Little Hero Books",
+          "url": "https://littleheroapp.com",
+          "description": "Picture books that star your child. Parents design a cartoon look-alike, pick one of twelve classic fairy tales retold for ages 3 to 6, and the child is drawn into every page, ready to read aloud, colour in, repaint in six art styles or download as a print-ready PDF.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Kids, Books, PDF, ArviFun",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Little Hero Books in about a minute",
+           "description": "Little Hero Books makes picture books starring your child. Design a cartoon look-alike of your little one, pick a classic fairy tale, and read it on screen or print it.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/lpY_f2LUTdI/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:11:19+00:00",
+           "embedUrl": "https://www.youtube.com/embed/lpY_f2LUTdI",
+           "url": "https://www.youtube.com/watch?v=lpY_f2LUTdI",
+           "duration": "PT1M15S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 41,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "City Fun Time",
+          "url": "https://cityfuntime.arvifun.com",
+          "description": "A life-sim game played on your real streets. Type your address and your neighbourhood is rebuilt in 3D from the map, then work your way up from $20 and a couch to friends, love, fifteen businesses and every block, across 153 missions.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "3D, Game, Maps, ArviFun",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "City Fun Time in about a minute",
+           "description": "City Fun Time is a free life-sim game on your real streets. Type any address on Earth and the neighbourhood around it becomes a 3D city, built from OpenStreetMap, with missions at real cafés, bakeries and parks. No ads, no download.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/-Eenu0iTZXI/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:12:52+00:00",
+           "embedUrl": "https://www.youtube.com/embed/-Eenu0iTZXI",
+           "url": "https://www.youtube.com/watch?v=-Eenu0iTZXI",
+           "duration": "PT1M11S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 42,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Mafia Camp",
+          "url": "https://mafiacamp.arvifun.com",
+          "description": "Mafia on a video call, for three to ten friends. Everyone joins from the browser with no account, gets a secret role at Camp Moonlake, and the call follows the game: at night only the Mafia can see and hear each other.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Game, Live video, Multiplayer, ArviFun",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Mafia Camp in about a minute",
+           "description": "Mafia Camp is a video party game for 3 to 10 friends. Everyone joins one video call in the browser, gets a secret role and plays Mafia (Werewolf) at Camp Moonlake. No accounts.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/gDPcBrwAhtI/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:11:06+00:00",
+           "embedUrl": "https://www.youtube.com/embed/gDPcBrwAhtI",
+           "url": "https://www.youtube.com/watch?v=gDPcBrwAhtI",
+           "duration": "PT1M9S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 43,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Humbeat",
+          "url": "https://humbeat.arvifun.com",
+          "description": "Hum a tune and it becomes a song. Pick one of 18 styles from hopecore to heavy metal for a full arrangement, record your voice with auto-tune, and turn a hummed melody into any of 26 instruments, all in the browser.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Creative tools, Web Audio, Voice, ArviFun",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Humbeat in about a minute",
+           "description": "Humbeat is a free music studio in your browser for people who have never made a song. Pick a style, sing with auto-tune, and hum a melody that turns into any instrument.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/YKVGdvY_VAk/hqdefault.jpg",
+           "uploadDate": "2026-11-06T19:29:42+00:00",
+           "embedUrl": "https://www.youtube.com/embed/YKVGdvY_VAk",
+           "url": "https://www.youtube.com/watch?v=YKVGdvY_VAk",
+           "duration": "PT1M13S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 44,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "PhotoHunt",
+          "url": "https://photohunt.arvifun.com",
+          "description": "A birthday photo treasure hunt, set up in five minutes. Snap things around the house, the kids join by scanning a QR code and race to find and photograph them, with voice riddles, 100 party tasks and photo bingo for the little ones.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Kids, Family, Image processing, ArviFun",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "PhotoHunt in about a minute",
+           "description": "PhotoHunt turns your house into a photo treasure hunt for a kids' birthday party. Snap a few things with your phone, show the code, and the kids race around with a tablet to find and photograph them.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/FHK7txELJ58/hqdefault.jpg",
+           "uploadDate": "2026-11-08T18:32:30+00:00",
+           "embedUrl": "https://www.youtube.com/embed/FHK7txELJ58",
+           "url": "https://www.youtube.com/watch?v=FHK7txELJ58",
+           "duration": "PT1M7S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 45,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Photobooth",
+          "url": "https://photobooth.arvifun.com",
+          "description": "A free online photobooth for parties, weddings and work events. Bunny ears, Santa hats and crowns follow each face, and guests take strips, GIFs and boomerangs that the host approves for a live photo wall. No app, no props box, no hire fee.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Party, Camera, Events, ArviFun",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 46,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Campfire",
+          "url": "https://campfire.arvifun.com",
+          "description": "A campfire that never burns the same way twice. The flames come from a live fluid simulation, logs dry, char and fall in, and every crackle is made on the spot, across three campsites with their own night sounds and a sleep timer.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "GPU pipeline, Web Audio, No account needed, ArviFun",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 47,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "VRtoToon",
+          "url": "https://vrtotoon.arvifun.com",
+          "description": "A cartoon studio where one actor plays every role. Perform each character yourself in a VR headset or with the mouse, direct the takes on your computer, and export video, subtitles or a Blender kit.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "VR, Animation, Creative tools, ArviFun",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "VRtoToon in about a minute",
+           "description": "VRtoToon is a free cartoon studio in your browser where one actor plays every role. Put on a VR headset and your head, hands and voice drive a 3D toon; then play the next character while the first one acts around you.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/wXfPmsZW_tA/hqdefault.jpg",
+           "uploadDate": "2026-11-04T07:21:48+00:00",
+           "embedUrl": "https://www.youtube.com/embed/wXfPmsZW_tA",
+           "url": "https://www.youtube.com/watch?v=wXfPmsZW_tA",
+           "duration": "PT1M16S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 48,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "PlanPlate",
+          "url": "https://planplate.com",
+          "description": "A restaurant reservation and content API platform. Managers run bookings for every location from one portal, and guests book straight from the restaurant's own website.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "SaaS, Public API, Admin portal, ArviOffice",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "PlanPlate in about a minute",
+           "description": "PlanPlate runs the front of house for restaurant owners with one restaurant or ten: bookings that confirm themselves, opening hours, a drag-and-drop floor plan, menu, specials, events, and a website made from one form.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/4KcdhVtqgNQ/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:09:10+00:00",
+           "embedUrl": "https://www.youtube.com/embed/4KcdhVtqgNQ",
+           "url": "https://www.youtube.com/watch?v=4KcdhVtqgNQ",
+           "duration": "PT1M11S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 49,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Prepsto",
+          "url": "https://prepsto.com",
+          "description": "A feedback inbox that turns what users say into user stories. Drop one script tag on any site, triage everything on a board, then export ready-to-build stories to Jira, Gherkin or an AI-ready bundle.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "SaaS, Embeddable widget, Rule engine, ArviOffice",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Prepsto in about a minute",
+           "description": "Prepsto is a customer-feedback plug-in for indie makers, product managers and small SaaS teams. Drop one link or one script tag on your site, then turn what your users say into user stories, with their own words attached.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/CehQC_0r93A/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:09:43+00:00",
+           "embedUrl": "https://www.youtube.com/embed/CehQC_0r93A",
+           "url": "https://www.youtube.com/watch?v=CehQC_0r93A",
+           "duration": "PT1M6S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 50,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "VitalRPA",
+          "url": "https://vitalrpa.com",
+          "description": "Robots that watch every website you run, around the clock. They check uptime, certificates, domains and security headers with no code on the site, a tiny optional beacon adds real visitors and JavaScript errors, and playbooks email, ping Slack or recheck the moment something breaks.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "SaaS, Monitoring, Automation, ArviOffice",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "VitalRPA in about a minute",
+           "description": "VitalRPA puts robots on every website you run: uptime, response time, a keyword on the page, TLS certificates, domain expiry and security headers, with no code on your sites. When something breaks, your playbooks act.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/W0yKLujjtPk/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:07:54+00:00",
+           "embedUrl": "https://www.youtube.com/embed/W0yKLujjtPk",
+           "url": "https://www.youtube.com/watch?v=W0yKLujjtPk",
+           "duration": "PT1M14S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 51,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "ArviStay",
+          "url": "https://arvistay.com",
+          "description": "Hotel websites that sell the stay, not just the room. An owner types the address, and ArviStay maps the neighbourhood, drafts the texts and builds a phone-first site with rooms, 360° tours, a 3D map and an hour-by-hour stay plan for each kind of guest.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "SaaS, Website builder, 3D maps, ArviOffice",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "ArviStay in about a minute",
+           "description": "ArviStay builds a beautiful Art Nouveau website for your small hotel, B&B or guesthouse from one address: it maps the neighbourhood, drafts the texts and plans each guest's stay hour by hour.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/2Gm5T_OHFl0/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:08:55+00:00",
+           "embedUrl": "https://www.youtube.com/embed/2Gm5T_OHFl0",
+           "url": "https://www.youtube.com/watch?v=2Gm5T_OHFl0",
+           "duration": "PT1M10S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 52,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "RoboIntern",
+          "url": "https://robointern.com",
+          "description": "A field guide to machine-learning models, with the Python included. Paste your column headers, mark what you want to predict, and get the models that fit, ranked and explained, plus ready-to-run training code.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Machine learning, Code generator, Reference, ArviOffice",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "RoboIntern in about a minute",
+           "description": "RoboIntern is a free field guide to machine-learning models for predicting from historical data, with the Python included. Paste your table's header row, and it ranks the models that fit, explains the maths, and writes the code.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/-ZsVXlSr6tI/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:09:03+00:00",
+           "embedUrl": "https://www.youtube.com/embed/-ZsVXlSr6tI",
+           "url": "https://www.youtube.com/watch?v=-ZsVXlSr6tI",
+           "duration": "PT1M16S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 53,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "ArviBook",
+          "url": "https://arvibook.com",
+          "description": "One account for every yoga studio in the city. Students find and book classes, pick their mat and keep every pass in one wallet, while each studio runs its schedule, passes, subs and teacher pay with no commission.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Marketplace, Multi-tenant, Booking, ArviOffice",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "ArviBook in about a minute",
+           "description": "Health Booker is one account for every independent yoga studio in Montréal. Find a class, pick your mat and book, with no booking fees. Studios get a calm back office with no commission and no contract.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/4BjAXdLkvMY/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:12:05+00:00",
+           "embedUrl": "https://www.youtube.com/embed/4BjAXdLkvMY",
+           "url": "https://www.youtube.com/watch?v=4BjAXdLkvMY",
+           "duration": "PT1M16S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 54,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "AutoAgile",
+          "url": "https://autoagile.arvioffice.com",
+          "description": "An agile board for crews of people and AI developers. Teams start in Kanban and unlock sprints, forecasts and a roadmap as their data matures, while AI agents pull, claim and hand in cards through an API for human review.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "SaaS, AI agents, Productivity, ArviOffice",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "AutoAgile in about a minute",
+           "description": "AutoAgile is an agile board for crews of humans and AI developers. AI agents pull cards, log their work and hand it in through an API, and humans approve what ships.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/iJ6mNTshQPg/hqdefault.jpg",
+           "uploadDate": "2026-11-02T15:22:11+00:00",
+           "embedUrl": "https://www.youtube.com/embed/iJ6mNTshQPg",
+           "url": "https://www.youtube.com/watch?v=iJ6mNTshQPg",
+           "duration": "PT1M7S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 55,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Good Landlord",
+          "url": "https://goodlandlord.arvioffice.com",
+          "description": "Rental numbers and fair tenant records for small landlords. Track rent and every claimable expense, see cash flow, equity and long-term profit, and give each tenant a private, tamper-evident log of messages and repairs.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "SaaS, Finance, Property, ArviOffice",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Good Landlord in about a minute",
+           "description": "Good Landlord is a free app for small landlords who want to know their numbers and treat their tenants fairly. Track rent and every claimable expense, see your cash flow and what you'd make if you sold, and give each tenant a private record of messages and repairs.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/qv8jRRY0KG0/hqdefault.jpg",
+           "uploadDate": "2026-11-02T15:22:37+00:00",
+           "embedUrl": "https://www.youtube.com/embed/qv8jRRY0KG0",
+           "url": "https://www.youtube.com/watch?v=qv8jRRY0KG0",
+           "duration": "PT1M16S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 56,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "HR Platform",
+          "url": "https://hr.arvioffice.com",
+          "description": "An HR workspace for companies of 5 to 500 people. Employee records with effective-dated history, an org chart that draws itself, time off, hiring with a public careers page, onboarding and offboarding, reviews, goals, kudos, anonymous eNPS, policies and payroll-ready reports, with one-click full export.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "SaaS, HR, Role-based access, ArviOffice",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "HR Platform in about a minute",
+           "description": "HR Platform keeps your people records, time off, hiring, onboarding, reviews, policies and reports in one calm workspace for small and mid-size companies. HR, managers and every employee use the same record per person.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/C9M-e-trEo0/hqdefault.jpg",
+           "uploadDate": "2026-11-28T03:26:43+00:00",
+           "embedUrl": "https://www.youtube.com/embed/C9M-e-trEo0",
+           "url": "https://www.youtube.com/watch?v=C9M-e-trEo0",
+           "duration": "PT1M22S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 57,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Sheetsmith",
+          "url": "https://sheetsmith.arvioffice.com",
+          "description": "Turns an Excel workbook into a web app. Upload the file with its tables, formulas, validation rules and VBA macros, adjust the app in a studio, and download a one-file Python server the whole office can share over Wi-Fi.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Code generator, Spreadsheets, Automation, ArviOffice",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Sheetsmith in about a minute",
+           "description": "Sheetsmith turns an Excel workbook, with its tables, formulas, validation rules, conditional colours and VBA macros, into a web app plus a tiny Python server that runs on any computer on your network. Everyone on the same Wi-Fi shares one app and the same live data.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/KvFAg0fOglU/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:08:38+00:00",
+           "embedUrl": "https://www.youtube.com/embed/KvFAg0fOglU",
+           "url": "https://www.youtube.com/watch?v=KvFAg0fOglU",
+           "duration": "PT1M12S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 58,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Fillfox",
+          "url": "https://fillfox.arvioffice.com",
+          "description": "A free form builder you write like a document. Share one link or embed it, and see every answer plus exactly where people stopped, with logic, quizzes, signatures and teammates included at no cost.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Forms, Analytics, Productivity, ArviOffice",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Fillfox in about a minute",
+           "description": "Fillfox is a free form builder: write a form like a document, share one link, and see every answer plus exactly where people gave up. There is no paid plan.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/1T24l_1OT_k/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:12:27+00:00",
+           "embedUrl": "https://www.youtube.com/embed/1T24l_1OT_k",
+           "url": "https://www.youtube.com/watch?v=1T24l_1OT_k",
+           "duration": "PT1M9S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 59,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "ML Showcase",
+          "url": "https://ml.arvioffice.com",
+          "description": "A museum of what machine learning can take off your hands. 52 working exhibits in 10 halls run right in the page on a saved sample, your camera, microphone and photos, or your own Claude key: face tracking, private transcripts, voices, background removal, receipt reading, meaning search and agents, each with install steps and a starter script.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Machine learning, In the browser, No account needed, ArviOffice",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 60,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Ticker Desk",
+          "url": "https://tickerdesk.arvioffice.com",
+          "description": "A free market terminal in the browser, driven by a command line. Type a ticker for its chart with moving averages and RSI, WEI for world markets, a backtest command to test a trading rule, or PORT for portfolio risk, beta and value at risk.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Finance, Data, Terminal, ArviOffice",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 61,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Clearstone",
+          "url": "https://appclearstone.com",
+          "description": "A compliance and QA plan that takes a health-AI app from working demo to signed off by a hospital or pharma buyer. Eight questions show which frameworks apply and why, from SOC 2 and ISO 27001 to HIPAA, Law 25 and medical device rules, then the team works one plan of 41 checklists and 459 detailed items with sign-offs, a buyer question map and an audit trail.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "SaaS, Compliance, Role-based access, ArviOffice",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 62,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Logsteps",
+          "url": "https://logsteps.com",
+          "description": "Walk slowly around a room with your phone and get a 3D model of it. Step back inside, replay your walk, measure walls, pin notes and share the room with a link.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Mobile-first, 3D, GPU pipeline, Arkvital",
+          "applicationCategory": "LifestyleApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Logsteps in about a minute",
+           "description": "Logsteps turns a slow walk around a room with your phone into a 3D model you can step back into, measure, pin notes on, share with a link and edit on your computer. Free, with no app to install.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/tLUZzG1_Jz0/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:11:13+00:00",
+           "embedUrl": "https://www.youtube.com/embed/tLUZzG1_Jz0",
+           "url": "https://www.youtube.com/watch?v=tLUZzG1_Jz0",
+           "duration": "PT1M5S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 63,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "MonShop",
+          "url": "https://monshop.ca",
+          "description": "A two-way local marketplace. Vendors post their latest arrivals, specials and updates, and shoppers discover them on a live map of their neighbourhood.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Marketplace, Maps, Two-sided, Arkvital",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "MonShop in about a minute",
+           "description": "MonShop is a live map of the independent shops, cafés and restaurants near you, with photos of what's on their shelves right now. Bookmark the places you love and get 5% off every time you go back. Free for everyone, no ads.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/7hR4RnsYm2M/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:10:36+00:00",
+           "embedUrl": "https://www.youtube.com/embed/7hR4RnsYm2M",
+           "url": "https://www.youtube.com/watch?v=7hR4RnsYm2M",
+           "duration": "PT1M8S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 64,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "CityCrossers",
+          "url": "https://citycrossers.com",
+          "description": "Tinder for walking groups. Swipe on group walks, plan routes with snack stops on a live map, and meet people who would rather stroll 20 km than sprint 5.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Social, Maps, Gamification, Arkvital",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "CityCrossers in about a minute",
+           "description": "CityCrossers is a free walking club app for people who'd rather stroll 20 km than sprint 5. Swipe on group walks near you, plan routes with café and food stops, and meet new people on foot.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/iIDuAWF-BzI/hqdefault.jpg",
+           "uploadDate": "2026-11-03T05:14:06+00:00",
+           "embedUrl": "https://www.youtube.com/embed/iIDuAWF-BzI",
+           "url": "https://www.youtube.com/watch?v=iIDuAWF-BzI",
+           "duration": "PT1M14S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 65,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Service Request",
+          "url": "https://servicerequest.arkvital.com",
+          "description": "A neighbourhood bounty board for small paid jobs. Post leaves, snow, junk or moving from $20, pick an offer from someone nearby, get photo proof, and pay them directly with an optional quality bonus.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Marketplace, Maps, Two-sided, Arkvital",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Service Request in about a minute",
+           "description": "Service Request is a neighbourhood bounty board. Post a small job (raking leaves, shovelling snow, hauling junk, moving a couch, walking a dog) from $20, and people nearby send offers. Pay cash or by Interac e-Transfer once the work checks out, with a bonus for great work.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/_Qj7nniw9cw/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:08:41+00:00",
+           "embedUrl": "https://www.youtube.com/embed/_Qj7nniw9cw",
+           "url": "https://www.youtube.com/watch?v=_Qj7nniw9cw",
+           "duration": "PT1M12S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 66,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Better Than Marketplace",
+          "url": "https://marketplace.arkvital.com",
+          "description": "Sell what you don't need in thirty seconds. Snap a photo, give it a name, and it's listed for neighbours nearby: no categories, no forms and no fees, with chat, saved items and reserved or sold in one tap.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Marketplace, Mobile-first, Maps, Arkvital",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Better Than Marketplace in about a minute",
+           "description": "Better Than Marketplace is a free local marketplace where selling takes about 30 seconds: snap a photo with your phone, give it a name, done. No categories, no forms, no fees, no ads.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/X374nwXR8Qs/hqdefault.jpg",
+           "uploadDate": "2026-11-02T15:22:16+00:00",
+           "embedUrl": "https://www.youtube.com/embed/X374nwXR8Qs",
+           "url": "https://www.youtube.com/watch?v=X374nwXR8Qs",
+           "duration": "PT1M9S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 67,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Agent Studio",
+          "url": "https://agentstudio.arkvital.com",
+          "description": "Build a talking, bilingual agent from one expert's notes. The expert uploads their sources, every answer is drafted from them and approved by the expert before it goes live, and visitors talk to a face that answers in English or French, with versions and rollback.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "AI agents, Knowledge base, Bilingual, Arkvital",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 68,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Faves Buddy",
+          "url": "https://favesbuddy.arkvital.com",
+          "description": "One home for the tabs, pins and screenshots you mean to come back to. Faves Buddy sorts them for you without AI, puts places on a map with what's open now, and finds more you will love.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Productivity, Maps, Browser extension, Arkvital",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Faves Buddy in about a minute",
+           "description": "Faves Buddy keeps everything you mean to come back to: open tabs, Google Maps pins, screenshots, notes and ideas, sorted for you without AI.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/LKq6NHGjgdc/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:12:33+00:00",
+           "embedUrl": "https://www.youtube.com/embed/LKq6NHGjgdc",
+           "url": "https://www.youtube.com/watch?v=LKq6NHGjgdc",
+           "duration": "PT1M15S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 69,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Add a Robot",
+          "url": "https://addarobot.com",
+          "description": "Build a camera robot and drive it from any browser. Use a Raspberry Pi, an Arduino or an old phone, install it with one command, and steer with live peer-to-peer video, a joystick and a pan-tilt head.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Robotics, Live video, Hardware, Arkvital",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Add a Robot in about a minute",
+           "description": "Add a Robot turns a Raspberry Pi, a Pi plus an Arduino, or an old phone into a camera robot on wheels that you drive live from any browser. Free: you only pay for your parts.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/-c7CiXm_WjE/hqdefault.jpg",
+           "uploadDate": "2026-11-02T18:08:48+00:00",
+           "embedUrl": "https://www.youtube.com/embed/-c7CiXm_WjE",
+           "url": "https://www.youtube.com/watch?v=-c7CiXm_WjE",
+           "duration": "PT1M13S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
          "position": 70,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Brain Mechanic",
+          "url": "https://brainmechanic.arkvital.com",
+          "description": "An owner's manual for the mind, written like a car repair guide. Look up what you're going through in plain words, run free self-checks, and explore how upbringing wires people, with 41 tools to work on it. For reflection, not medical advice.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Wellness, Reference, Self-checks, Arkvital",
+          "applicationCategory": "HealthApplication",
+          "operatingSystem": "Web",
+          "subjectOf": {
+           "@type": "VideoObject",
+           "name": "Brain Mechanic in about a minute",
+           "description": "Brain Mechanic is the owner's manual for your mind, written like a car repair manual. Look up what you're going through in plain words, tick the warning lights you notice, and leave with practical tools and a work order for a real professional.",
+           "thumbnailUrl": "https://i.ytimg.com/vi/5BWx9DjbcDs/hqdefault.jpg",
+           "uploadDate": "2026-11-02T15:22:20+00:00",
+           "embedUrl": "https://www.youtube.com/embed/5BWx9DjbcDs",
+           "url": "https://www.youtube.com/watch?v=5BWx9DjbcDs",
+           "duration": "PT1M14S"
+          }
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 71,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "CarChoice",
+          "url": "https://carchoice.arkvital.com",
+          "description": "Hundreds of cars narrowed down to your five. Filter 268 models from 52 brands by price, power, range, cargo, seats and towing, compare a shortlist side by side, then search the marketplaces and check whether a listing is priced fairly.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Reference, Analytics, No account needed, Arkvital",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 72,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "HappenTown",
+          "url": "https://happentown.arkvital.com",
+          "description": "Someone finally reads every page the city publishes. HappenTown reads Montréal and Riga council minutes, permit registers, zoning changes and public notices, files each item on a map with its original sentence highlighted, and stamps the ones that reach your street, restaurant, building or hotel: Affects you, Worth a look or For the record. The record, the map and the hearings calendar are open to everyone, and letters to the clerk come ready in English, French or Latvian.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Civic tech, Maps, AI, Arkvital",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 73,
+         "item": {
+          "@type": "SoftwareApplication",
+          "name": "Varnote",
+          "url": "https://varnote-offline.web.app",
+          "description": "A faster note-taking app built around inline tagging. Type #tags as you write, then slice thousands of notes down to the ones you need in a keystroke.",
+          "creator": {
+           "@id": "https://addanapp.com/#org"
+          },
+          "keywords": "Productivity, Offline-first, PWA, Other work",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Web"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 74,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Dilettante",
@@ -2631,14 +2685,14 @@ native_deps:
           "creator": {
            "@id": "https://addanapp.com/#org"
           },
-          "keywords": "Website, API integration, Hospitality, Websites",
+          "keywords": "Website, API integration, Hospitality, Other work",
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "Web"
          }
         },
         {
          "@type": "ListItem",
-         "position": 71,
+         "position": 75,
          "item": {
           "@type": "SoftwareApplication",
           "name": "Arkvital",
@@ -2647,7 +2701,7 @@ native_deps:
           "creator": {
            "@id": "https://addanapp.com/#org"
           },
-          "keywords": "Website, Personal brand, Consulting, Websites",
+          "keywords": "Website, Personal brand, Consulting, Other work",
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "Web"
          }
