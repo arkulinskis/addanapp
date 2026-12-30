@@ -1912,7 +1912,7 @@ native_deps:
          "item": {
           "@type": "SoftwareApplication",
           "name": "City Fun Time",
-          "url": "https://cityfuntime.arvifun.com",
+          "url": "https://cityfuntime.com",
           "description": "A life-sim game played on your real streets. Type your address and your neighbourhood is rebuilt in 3D from the map, then work your way up from $20 and a couch to friends, love, fifteen businesses and every block, across 153 missions.",
           "creator": {
            "@id": "https://addanapp.com/#org"

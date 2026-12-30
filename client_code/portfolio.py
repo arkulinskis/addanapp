@@ -388,7 +388,7 @@ PROJECTS: list = [  # each project: a dict of plain values (see the first one)
     'tags': ['Kids', 'Books', 'PDF'], 'color': '#EF5A36', 'bg': '#FFF8EC', 'art': 'shot',
   },
   {
-    'key': 'cityfuntime', 'name': 'City Fun Time', 'domain': 'cityfuntime.arvifun.com', 'cat': 'games',
+    'key': 'cityfuntime', 'name': 'City Fun Time', 'domain': 'cityfuntime.com', 'cat': 'games',
     'blurb': 'A life-sim game played on your real streets. Type your address and your neighbourhood is rebuilt in 3D from the map, then work your way up from $20 and a couch to friends, love, fifteen businesses and every block, across 153 missions.',
     'built': ['3D neighbourhood built live from OpenStreetMap', '153 missions at real places near the player', 'Shops, rides, homes, businesses, turf and a family'],
     'tags': ['3D', 'Game', 'Maps'], 'color': '#774CA0', 'bg': '#FFF6E9', 'art': 'shot',
@@ -1796,7 +1796,7 @@ def art(p):
 # Addresses still waiting for their HTTPS certificate (APP_MAKER/cert_pending.json, made by dns/certs_pending.py on
 # 2026-12-15). Shown as "Certificate pending" so visitors know why the link doesn't open yet. Refresh this set when
 # certificates arrive.
-CERT_PENDING = set()  # every address has its certificate (2026-12-18); refill from APP_MAKER/cert_pending.json
+CERT_PENDING = {'cityfuntime.com'}  # moved 2026-12-30; refill from APP_MAKER/cert_pending.json
 PENDING_NOTE = tp('This new address is waiting for its security certificate. It should open within a few days.')
 
 
